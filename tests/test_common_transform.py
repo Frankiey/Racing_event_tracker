@@ -77,4 +77,7 @@ class RealignSessionsTests(unittest.TestCase):
         s = [{"type": "FP1", "startTimeUTC": "2026-11-13T10:45:00Z"}, {"type": "Race", "startTimeUTC": "2026-11-15T13:00:00Z"}]
         out = r(s, "2026-11-20", "PT", "NOT-STARTED")
         self.assertEqual([x["startTimeUTC"] for x in out], ["2026-11-20T10:45:00Z", "2026-11-22T13:00:00Z"])
-        self.assertEqual(r(s, "2026-11-20", "PT", "FINISHED"), s)
+        self.assertEqual(r(s, "2026-11-20", "PT", None), s)
+        # Valencia 2026: sessions stay a week stale after the event goes CURRENT/FINISHED
+        for status in ("CURRENT", "FINISHED"):
+            self.assertEqual(r(s, "2026-11-20", "PT", status)[0]["startTimeUTC"], "2026-11-20T10:45:00Z")
