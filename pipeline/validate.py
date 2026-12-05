@@ -2,7 +2,7 @@
 
 import re
 import sys
-from datetime import date
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from pipeline.config import SILVER_DIR, GOLD_DIR, SEED_DIR, SERIES_IDS
@@ -178,6 +178,45 @@ def validate_series_calendar(events: list, name: str) -> list[str]:
     return errors
 
 
+SUPPORT_SERIES = {"f2", "f3"}
+
+
+def validate_track_clashes(events: list, name: str) -> list[str]:
+    """F2/F3 share the track with F1, so a support session can't start while an F1
+    session is running. Placeholder seed times broke this (F2 Abu Dhabi 2026 sprint
+    sat exactly on F1 FP3) and nothing else could catch it: each file was fine alone.
+
+    ponytail: fixed window (30m before to 60m after an F1 start) rather than real
+    durations, since sessions carry no end time. Tighten if a real clash slips through.
+    """
+    errors: list[str] = []
+    f1_starts: dict[str, list[datetime]] = {}
+    for e in events:
+        if isinstance(e, dict) and e.get("seriesId") == "f1" and e.get("circuit"):
+            key = e["circuit"].get("name", "")
+            for s in e.get("sessions", []):
+                t = s.get("startTimeUTC", "")
+                if ISO_RE.match(t) and not PLACEHOLDER_RE.match(t):
+                    f1_starts.setdefault(key, []).append(datetime.fromisoformat(t.replace("Z", "+00:00")))
+    for e in events:
+        if not isinstance(e, dict) or e.get("seriesId") not in SUPPORT_SERIES:
+            continue
+        starts = f1_starts.get((e.get("circuit") or {}).get("name", ""), [])
+        for s in e.get("sessions", []):
+            t = s.get("startTimeUTC", "")
+            if not ISO_RE.match(t) or PLACEHOLDER_RE.match(t):
+                continue
+            st = datetime.fromisoformat(t.replace("Z", "+00:00"))
+            for f in starts:
+                if timedelta(minutes=-30) <= st - f < timedelta(minutes=60):
+                    errors.append(
+                        f"ERROR {name}[{e.get('id')}]: {s.get('type')} at {t} clashes with an"
+                        f" F1 session at {f:%Y-%m-%dT%H:%MZ} on the same track — times are"
+                        f" almost certainly placeholders; check the official timetable"
+                    )
+    return errors
+
+
 def validate_file(filepath: Path) -> list[str]:
     """Validate a single JSON file containing an event array or gold envelope."""
     import json
@@ -210,6 +249,8 @@ def validate_file(filepath: Path) -> list[str]:
 
     if filepath.parent.name == "seed":
         errors.extend(validate_series_calendar(events, name))
+    if name == "calendar.json":
+        errors.extend(validate_track_clashes(events, name))
 
     return errors
 

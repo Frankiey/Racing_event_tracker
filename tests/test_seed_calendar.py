@@ -95,5 +95,20 @@ class CalendarStructure(unittest.TestCase):
         self.assertEqual(validate_series_calendar(self.base(), "f3.json"), [])
 
 
+class TrackClashTest(unittest.TestCase):
+    def test_support_session_clashing_with_f1_is_an_error(self):
+        from pipeline.validate import validate_track_clashes
+
+        circuit = {"name": "Yas Marina Circuit"}
+        f1 = {"id": "f1-x", "seriesId": "f1", "circuit": circuit,
+              "sessions": [{"type": "FP3", "startTimeUTC": "2026-12-05T10:30:00Z"}]}
+        f2 = {"id": "f2-x", "seriesId": "f2", "circuit": circuit,
+              "sessions": [{"type": "Sprint Race", "startTimeUTC": "2026-12-05T10:30:00Z"}]}
+        errors = validate_track_clashes([f1, f2], "calendar.json")
+        self.assertTrue(any(e.startswith("ERROR") for e in errors))
+        f2["sessions"][0]["startTimeUTC"] = "2026-12-05T12:15:00Z"
+        self.assertEqual(validate_track_clashes([f1, f2], "calendar.json"), [])
+
+
 if __name__ == "__main__":
     unittest.main()
