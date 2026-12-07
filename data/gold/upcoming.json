@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T04:10:59Z",
+  "generated": "2026-12-07T04:13:06Z",
   "season": 2026,
-  "eventCount": 2,
+  "eventCount": 0,
   "sources": [
     "dtm",
     "f1",
@@ -21,86 +21,5 @@
     "wec",
     "wsbk"
   ],
-  "events": [
-    {
-      "id": "f2-2026-r14",
-      "seriesId": "f2",
-      "eventName": "Abu Dhabi",
-      "round": 14,
-      "circuit": {
-        "name": "Yas Marina Circuit",
-        "city": "Abu Dhabi",
-        "country": "United Arab Emirates",
-        "countryCode": "AE",
-        "lat": 24.4672,
-        "lng": 54.6031,
-        "lengthKm": 5.281,
-        "lapRecord": {
-          "time": "1:25.637",
-          "driver": "Kevin Magnussen",
-          "car": "Haas VF-24",
-          "year": 2024
-        }
-      },
-      "sessions": [
-        {
-          "type": "Practice",
-          "startTimeUTC": "2026-12-04T07:05:00Z"
-        },
-        {
-          "type": "Qualifying",
-          "startTimeUTC": "2026-12-04T11:00:00Z"
-        },
-        {
-          "type": "Sprint Race",
-          "startTimeUTC": "2026-12-05T12:15:00Z"
-        },
-        {
-          "type": "Feature Race",
-          "startTimeUTC": "2026-12-06T09:15:00Z"
-        }
-      ],
-      "dateStart": "2026-12-04",
-      "dateEnd": "2026-12-06"
-    },
-    {
-      "id": "f1-2026-r23",
-      "seriesId": "f1",
-      "eventName": "Abu Dhabi Grand Prix",
-      "round": 23,
-      "circuit": {
-        "name": "Yas Marina Circuit",
-        "city": "Abu Dhabi",
-        "country": "UAE",
-        "countryCode": "AE",
-        "lat": 24.4672,
-        "lng": 54.6031
-      },
-      "sessions": [
-        {
-          "type": "FP1",
-          "startTimeUTC": "2026-12-04T09:30:00Z"
-        },
-        {
-          "type": "FP2",
-          "startTimeUTC": "2026-12-04T13:00:00Z"
-        },
-        {
-          "type": "FP3",
-          "startTimeUTC": "2026-12-05T10:30:00Z"
-        },
-        {
-          "type": "Qualifying",
-          "startTimeUTC": "2026-12-05T14:00:00Z"
-        },
-        {
-          "type": "Race",
-          "startTimeUTC": "2026-12-06T13:00:00Z"
-        }
-      ],
-      "dateStart": "2026-12-04",
-      "dateEnd": "2026-12-06",
-      "circuitImage": null
-    }
-  ]
+  "events": []
 }
