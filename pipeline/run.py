@@ -40,7 +40,7 @@ from pipeline.transforms.gold import build_calendar, build_upcoming
 
 # Series that have API fetchers
 API_SERIES = {
-    "f1":    (f1_fetcher.fetch,    f1_transform.transform),
+    "f1":    (f1_fetcher.fetch,    f1_transform.transform_seasons),
     "motogp": (motogp_fetcher.fetch, motogp_transform.transform),
     "moto2": (lambda: moto_support_fetcher.fetch("moto2"), lambda data: moto_support_transform.transform(data, "moto2")),
     "moto3": (lambda: moto_support_fetcher.fetch("moto3"), lambda data: moto_support_transform.transform(data, "moto3")),

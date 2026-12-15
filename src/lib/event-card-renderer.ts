@@ -74,7 +74,7 @@ export function renderClientEventCard(event: RaceEvent, options: RenderClientEve
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-2 mb-1 flex-wrap">
           <span class="text-xs font-bold px-2 py-0.5 rounded text-white uppercase tracking-wide" style="background-color:${meta.color}">${escapeHtml(meta.shortLabel)}</span>
-          <span class="text-[11px] text-zinc-500 font-mono">Rd ${event.round}</span>
+          <span class="text-[11px] text-zinc-500 font-mono">${event.round ? `Rd ${event.round}` : 'Testing'}</span>
           ${spanLabel}
         </div>
         <h3 class="font-bold text-sm ${past ? 'text-zinc-500' : 'text-zinc-100'} mb-1">${escapeHtml(event.eventName)}</h3>
@@ -96,7 +96,7 @@ export function renderClientEventCard(event: RaceEvent, options: RenderClientEve
       <div class="flex items-start justify-between gap-3 mb-2">
         <div class="flex items-center gap-2 flex-wrap">
           <span class="inline-block rounded font-bold uppercase tracking-wide text-white text-xs px-2 py-0.5" style="background-color:${meta.color}">${escapeHtml(meta.shortLabel)}</span>
-          <span class="text-[11px] text-zinc-500 font-mono">Rd ${event.round}</span>
+          <span class="text-[11px] text-zinc-500 font-mono">${event.round ? `Rd ${event.round}` : 'Testing'}</span>
           ${past ? '<span class="text-[10px] px-1.5 py-0.5 rounded-full bg-zinc-800 text-zinc-600 font-semibold uppercase tracking-widest">Done</span>' : ''}
         </div>
         <div class="flex items-center gap-2 shrink-0">

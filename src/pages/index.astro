@@ -15,7 +15,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const now = new Date();
 const SEASON_YEAR = now.getFullYear();
 const upcoming = (upcomingData as EventFeed).events;
+// Season stats cover the feed's season only; next season's early calendar is excluded.
 const allEvents = (calendarData as EventFeed).events;
+const seasonEvents = (calendarData as EventFeed).events.filter(e => e.dateStart.startsWith(String((calendarData as EventFeed).season)));
 
 // Find the next race session across all series
 const nextRace = getNextRaceMatch(upcoming, now);
@@ -27,7 +29,7 @@ const fallbackHero = nextRace
 
 // Season stats per series: total rounds and rounds completed
 const seasonStats = new Map<string, { total: number; done: number }>();
-for (const e of allEvents) {
+for (const e of seasonEvents) {
   const s = seasonStats.get(e.seriesId) ?? { total: 0, done: 0 };
   s.total++;
   if (isPastEvent(e.dateEnd, e.sessions)) s.done++;
@@ -35,15 +37,15 @@ for (const e of allEvents) {
 }
 
 // Aggregate season stats
-const totalEvents = allEvents.length;
-const totalDone = allEvents.filter(e => isPastEvent(e.dateEnd, e.sessions)).length;
+const totalEvents = seasonEvents.length;
+const totalDone = seasonEvents.filter(e => isPastEvent(e.dateEnd, e.sessions)).length;
 const totalUpcoming = totalEvents - totalDone;
 const totalSeries = seasonStats.size;
-const allCountries = new Set(allEvents.map(e => e.circuit.countryCode).filter(Boolean));
+const allCountries = new Set(seasonEvents.map(e => e.circuit.countryCode).filter(Boolean));
 
 // Busiest month
 const monthCounts = new Map<string, number>();
-for (const e of allEvents) {
+for (const e of seasonEvents) {
   const m = new Date(e.dateStart + 'T12:00:00Z').toLocaleDateString('en', { month: 'long' });
   monthCounts.set(m, (monthCounts.get(m) ?? 0) + 1);
 }
@@ -51,7 +53,7 @@ const busiestMonth = [...monthCounts.entries()].sort((a, b) => b[1] - a[1])[0];
 
 // Busiest weekend (Fri-Sun window)
 const weekendCounts = new Map<string, { count: number; series: Set<string> }>();
-for (const e of allEvents) {
+for (const e of seasonEvents) {
   const d = new Date(e.dateStart + 'T12:00:00Z');
   // Snap to the Friday of the week
   const dow = d.getUTCDay();
@@ -151,7 +153,7 @@ const nextRaceMeta = fallbackHero ? getSeriesMeta(fallbackHero.event.seriesId) :
                 >
                   {nextRaceMeta?.shortLabel ?? fallbackHero.event.seriesId}
                 </span>
-                <span data-hero-round class="text-xs text-zinc-500 font-mono">Round {fallbackHero.event.round}</span>
+                <span data-hero-round class="text-xs text-zinc-500 font-mono">{fallbackHero.event.round ? `Round ${fallbackHero.event.round}` : 'Testing'}</span>
                 <span
                   data-hero-status
                   class="text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-widest"
@@ -321,7 +323,7 @@ const nextRaceMeta = fallbackHero ? getSeriesMeta(fallbackHero.event.seriesId) :
             badge.textContent = meta.shortLabel;
             badge.style.backgroundColor = color;
           }
-          if (round) round.textContent = `Round ${candidate.event.round}`;
+          if (round) round.textContent = candidate.event.round ? `Round ${candidate.event.round}` : 'Testing';
           if (status) {
             status.textContent = candidate.mode === 'live' ? 'Live Now' : 'Next Race';
             status.style.backgroundColor = `${color}20`;

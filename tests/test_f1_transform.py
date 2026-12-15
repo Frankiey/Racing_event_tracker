@@ -151,3 +151,42 @@ class TestF1Transform(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestF1TransformSeasons(unittest.TestCase):
+    """OpenF1 fallback (season not on Jolpica yet) + pre-season testing."""
+
+    def test_openf1_fallback_and_testing(self):
+        from pipeline.transforms.f1 import transform_seasons
+
+        current = _make_bronze([_make_race(locality="Melbourne")])
+        current["year"] = 2026
+        meetings = [
+            {"meeting_key": 1, "meeting_name": "Pre-Season Testing", "location": "Sakhir",
+             "country_code": "BRN", "country_name": "Bahrain", "circuit_short_name": "Sakhir",
+             "date_start": "2027-02-24T04:00:00+00:00", "date_end": "2027-02-27T12:00:00+00:00"},
+            {"meeting_key": 2, "meeting_name": "Australian Grand Prix", "location": "Melbourne",
+             "country_code": "AUS", "country_name": "Australia", "circuit_short_name": "Melbourne",
+             "date_start": "2027-04-02T01:30:00+00:00", "date_end": "2027-04-04T06:00:00+00:00"},
+        ]
+        sessions = [
+            {"meeting_key": 1, "session_name": "Day 1", "date_start": "2027-02-24T04:00:00+00:00",
+             "date_end": "2027-02-24T12:00:00+00:00"},
+            {"meeting_key": 2, "session_name": "Practice 1", "date_start": "2027-04-02T01:30:00+00:00"},
+            {"meeting_key": 2, "session_name": "Race", "date_start": "2027-04-04T04:00:00+00:00"},
+        ]
+        nxt = {"year": 2027, "jolpica": {"MRData": {"RaceTable": {"Races": []}}},
+               "openf1_meetings": meetings, "openf1_sessions": sessions}
+
+        events = {e["id"]: e for e in transform_seasons([current, nxt])}
+
+        self.assertIn("f1-2026-r01", events)
+        race = events["f1-2027-r01"]
+        self.assertEqual([s["type"] for s in race["sessions"]], ["FP1", "Race"])
+        # Known venue reuses the Jolpica circuit (canonical name + coords)
+        self.assertEqual(race["circuit"]["name"], "Albert Park Grand Prix Circuit")
+        test = events["f1-2027-test"]
+        self.assertEqual(test["round"], 0)
+        self.assertEqual(test["sessions"][0], {"type": "Test Day 1", "startTimeUTC": "2027-02-24T04:00:00Z",
+                                               "endTimeUTC": "2027-02-24T12:00:00Z"})
+        self.assertEqual(test["circuit"]["countryCode"], "BH")

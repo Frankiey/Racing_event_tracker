@@ -27,7 +27,7 @@ export function renderPassportEventPanel(
     <div class="w-full">
       <div class="flex items-center gap-2 mb-3">
         <span class="inline-block rounded font-bold uppercase tracking-wide text-white text-xs px-2 py-0.5" style="background:${color}">${escapeHtml(shortLabel)}</span>
-        <span class="text-xs text-zinc-500 font-mono">Round ${event.round}</span>
+        <span class="text-xs text-zinc-500 font-mono">${event.round ? `Round ${event.round}` : 'Testing'}</span>
         <span class="text-xs px-2 py-0.5 rounded-full font-semibold ${statusClass}" ${!event.isPast ? `style="background:${color}20;color:${color}"` : ''}>${status}</span>
       </div>
       <h3 class="text-xl font-black text-zinc-100 tracking-tight leading-tight mb-2">${escapeHtml(event.name)}</h3>

@@ -2,6 +2,7 @@
 
 from pipeline.config import SEASON_YEAR
 from pipeline.session_taxonomy import get_session_type_map
+from pipeline.utils import to_iso
 
 from .common import build_circuit, build_event, derive_event_dates
 
@@ -13,6 +14,7 @@ ALPHA3_TO_ALPHA2: dict[str, str] = {
     "NED": "NL", "ITA": "IT", "AZE": "AZ", "SGP": "SG", "USA": "US",
     "MEX": "MX", "BRA": "BR", "QAT": "QA", "ARE": "AE", "CAN": "CA",
     "BEL": "BE", "BRN": "BH",  # OpenF1 uses non-standard "BRN" for Bahrain
+    "KSA": "SA", "POR": "PT", "TUR": "TR", "UAE": "AE",  # more OpenF1 non-standard codes
 }
 
 # Fallback: Jolpica country name → alpha-2 (for events with no OpenF1 match)
@@ -100,4 +102,117 @@ def transform(bronze: dict) -> list[dict]:
             )
         )
 
+    return events
+
+
+# OpenF1 session_name → silver session type. "Day N" is pre-season testing.
+OPENF1_SESSION_MAP = {
+    "Practice 1": "FP1", "Practice 2": "FP2", "Practice 3": "FP3",
+    "Qualifying": "Qualifying", "Sprint Qualifying": "Sprint Qualifying",
+    "Sprint Shootout": "Sprint Qualifying", "Sprint": "Sprint", "Race": "Race",
+}
+
+
+# OpenF1 location → Jolpica locality, where they spell the same venue differently.
+OPENF1_LOCATION_ALIASES = {
+    "miami gardens": "miami", "montréal": "montreal",
+    "spa-francorchamps": "spa", "yas marina": "abu dhabi",
+}
+
+# OpenF1 circuit_short_name → canonical circuit name, for venues absent from the
+# current Jolpica season (canonical names get coords from pipeline/circuits.py).
+OPENF1_CIRCUIT_NAMES = {
+    "Sakhir": "Bahrain International Circuit",
+    "Jeddah": "Jeddah Corniche Circuit",
+    "Algarve International Circuit": "Autódromo Internacional do Algarve",
+    "Istanbul": "Istanbul Park",
+}
+
+
+def _is_testing(meeting: dict) -> bool:
+    return "testing" in (meeting.get("meeting_name") or "").lower()
+
+
+def _openf1_event(meeting: dict, sessions: list[dict], year, round_number: int,
+                  known_circuits: dict[str, dict], event_id: str | None = None) -> dict:
+    """Build a silver event from an OpenF1 meeting and its sessions."""
+    silver_sessions = sorted(
+        (
+            {
+                "type": OPENF1_SESSION_MAP.get(s.get("session_name", ""),
+                                               f"Test {s['session_name']}" if _is_testing(meeting) else s.get("session_name", "")),
+                "startTimeUTC": to_iso(s["date_start"]),
+                **({"endTimeUTC": to_iso(s["date_end"])} if s.get("date_end") else {}),
+            }
+            for s in sessions
+            if s.get("date_start") and not s.get("is_cancelled")
+        ),
+        key=lambda s: s["startTimeUTC"],
+    )
+    raw_cc = meeting.get("country_code", "")
+    country_code = ALPHA3_TO_ALPHA2.get(raw_cc) or COUNTRY_NAME_TO_ALPHA2.get(meeting.get("country_name", ""), "")
+    # Reuse the Jolpica circuit (canonical name + coords) when we've seen the venue before.
+    location = (meeting.get("location") or "").lower()
+    short_name = meeting.get("circuit_short_name", "")
+    circuit = known_circuits.get(OPENF1_LOCATION_ALIASES.get(location, location)) or build_circuit(
+        name=OPENF1_CIRCUIT_NAMES.get(short_name, short_name),
+        city=meeting.get("location", ""),
+        country=meeting.get("country_name", ""),
+        country_code=country_code,
+    )
+    date_start, date_end = derive_event_dates(
+        silver_sessions, meeting.get("date_start", "")[:10], meeting.get("date_end", "")[:10],
+        country_code=country_code,
+    )
+    event = build_event(
+        series_id="f1",
+        year=year,
+        round_number=round_number,
+        event_name=meeting.get("meeting_name", ""),
+        circuit=dict(circuit),
+        circuitImage=meeting.get("circuit_image"),
+        sessions=silver_sessions,
+        date_start=date_start,
+        date_end=date_end,
+    )
+    if event_id:
+        event["id"] = event_id
+    return event
+
+
+def transform_seasons(seasons: list[dict]) -> list[dict]:
+    """Transform one or more fetched seasons (see fetchers.f1.fetch).
+
+    Jolpica stays the source for race weekends; OpenF1 fills in when Jolpica has not
+    published a season yet, and always supplies pre-season testing (Jolpica has none).
+    Testing gets round 0 with a "-test" id.
+    """
+    events: list[dict] = []
+    known_circuits: dict[str, dict] = {}
+    for bronze in seasons:
+        year = bronze.get("year", SEASON_YEAR)
+        meetings = bronze.get("openf1_meetings") or []
+        sessions_by_meeting: dict = {}
+        for s in bronze.get("openf1_sessions") or []:
+            sessions_by_meeting.setdefault(s.get("meeting_key"), []).append(s)
+
+        if bronze.get("jolpica", {}).get("MRData", {}).get("RaceTable", {}).get("Races"):
+            season_events = transform(bronze)
+            for ev in season_events:
+                known_circuits.setdefault(ev["circuit"]["city"].lower(), ev["circuit"])
+        else:
+            race_meetings = sorted((m for m in meetings if not _is_testing(m)), key=lambda m: m.get("date_start", ""))
+            season_events = [
+                _openf1_event(m, sessions_by_meeting.get(m.get("meeting_key"), []), year, i, known_circuits)
+                for i, m in enumerate(race_meetings, start=1)
+            ]
+
+        tests = sorted((m for m in meetings if _is_testing(m)), key=lambda m: m.get("date_start", ""))
+        for i, m in enumerate(tests, start=1):
+            suffix = "" if len(tests) == 1 else f"{i}"
+            season_events.append(_openf1_event(
+                m, sessions_by_meeting.get(m.get("meeting_key"), []), year, 0, known_circuits,
+                event_id=f"f1-{year}-test{suffix}",
+            ))
+        events.extend(season_events)
     return events

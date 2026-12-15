@@ -30,6 +30,11 @@ CIRCUIT_COORDS: dict[str, tuple[float, float, str]] = {
     "Autódromo Internacional do Algarve":                   (37.2294, -8.6267, "Portimão"),
     "Circuit Ricardo Tormo":                                (39.4886, -0.6268, "Cheste"),
 
+    # ── F1 circuits not in the current Jolpica season (OpenF1-sourced) ──
+    "Bahrain International Circuit":                        (26.0325, 50.5106, "Sakhir"),
+    "Jeddah Corniche Circuit":                              (21.6319, 39.1044, "Jeddah"),
+    "Istanbul Park":                                        (40.9517, 29.4050, "Istanbul"),
+
     # ── NASCAR circuits ──
     "Bowman Gray Stadium":                                  (36.0920, -80.2680, "Winston-Salem"),
     "Daytona International Speedway":                       (29.1872, -81.0711, "Daytona Beach"),

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T04:13:04Z",
+  "generated": "2026-12-15T20:14:52Z",
   "season": 2026,
-  "eventCount": 253,
+  "eventCount": 280,
   "sources": [
     "dtm",
     "f1",
@@ -190,6 +190,40 @@
       "dateEnd": "2026-02-04"
     },
     {
+      "id": "f1-2026-test1",
+      "seriesId": "f1",
+      "eventName": "Pre-Season Testing",
+      "round": 0,
+      "circuit": {
+        "name": "Bahrain International Circuit",
+        "city": "Bahrain",
+        "country": "Bahrain",
+        "countryCode": "BH",
+        "lat": 26.0325,
+        "lng": 50.5106
+      },
+      "sessions": [
+        {
+          "type": "Test Day 1",
+          "startTimeUTC": "2026-02-11T07:00:00Z",
+          "endTimeUTC": "2026-02-11T16:00:00Z"
+        },
+        {
+          "type": "Test Day 2",
+          "startTimeUTC": "2026-02-12T07:00:00Z",
+          "endTimeUTC": "2026-02-12T16:00:00Z"
+        },
+        {
+          "type": "Test Day 3",
+          "startTimeUTC": "2026-02-13T07:00:00Z",
+          "endTimeUTC": "2026-02-13T16:00:00Z"
+        }
+      ],
+      "dateStart": "2026-02-11",
+      "dateEnd": "2026-02-13",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Bahrain%20carbon.png"
+    },
+    {
       "id": "nascar-2026-r02",
       "seriesId": "nascar",
       "eventName": "America 250 Florida Duel at DAYTONA",
@@ -328,6 +362,40 @@
       ],
       "dateStart": "2026-02-15",
       "dateEnd": "2026-02-15"
+    },
+    {
+      "id": "f1-2026-test2",
+      "seriesId": "f1",
+      "eventName": "Pre-Season Testing",
+      "round": 0,
+      "circuit": {
+        "name": "Bahrain International Circuit",
+        "city": "Bahrain",
+        "country": "Bahrain",
+        "countryCode": "BH",
+        "lat": 26.0325,
+        "lng": 50.5106
+      },
+      "sessions": [
+        {
+          "type": "Test Day 1",
+          "startTimeUTC": "2026-02-18T07:00:00Z",
+          "endTimeUTC": "2026-02-18T16:00:00Z"
+        },
+        {
+          "type": "Test Day 2",
+          "startTimeUTC": "2026-02-19T07:00:00Z",
+          "endTimeUTC": "2026-02-19T16:00:00Z"
+        },
+        {
+          "type": "Test Day 3",
+          "startTimeUTC": "2026-02-20T07:00:00Z",
+          "endTimeUTC": "2026-02-20T16:00:00Z"
+        }
+      ],
+      "dateStart": "2026-02-18",
+      "dateEnd": "2026-02-20",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Bahrain%20carbon.png"
     },
     {
       "id": "wsbk-2026-r01",
@@ -10144,6 +10212,1101 @@
       "dateStart": "2026-12-04",
       "dateEnd": "2026-12-06",
       "circuitImage": null
+    },
+    {
+      "id": "f1-2027-test",
+      "seriesId": "f1",
+      "eventName": "Pre-Season Testing",
+      "round": 0,
+      "circuit": {
+        "name": "Bahrain International Circuit",
+        "city": "Sakhir",
+        "country": "Bahrain",
+        "countryCode": "BH",
+        "lat": 26.0325,
+        "lng": 50.5106
+      },
+      "sessions": [
+        {
+          "type": "Test Day 1",
+          "startTimeUTC": "2027-02-24T04:00:00Z",
+          "endTimeUTC": "2027-02-24T12:00:00Z"
+        },
+        {
+          "type": "Test Day 2",
+          "startTimeUTC": "2027-02-25T04:00:00Z",
+          "endTimeUTC": "2027-02-25T12:00:00Z"
+        },
+        {
+          "type": "Test Day 3",
+          "startTimeUTC": "2027-02-26T04:00:00Z",
+          "endTimeUTC": "2027-02-26T12:00:00Z"
+        },
+        {
+          "type": "Test Day 4",
+          "startTimeUTC": "2027-02-27T04:00:00Z",
+          "endTimeUTC": "2027-02-27T12:00:00Z"
+        }
+      ],
+      "dateStart": "2027-02-24",
+      "dateEnd": "2027-02-27",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Bahrain%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r01",
+      "seriesId": "f1",
+      "eventName": "Bahrain Grand Prix",
+      "round": 1,
+      "circuit": {
+        "name": "Bahrain International Circuit",
+        "city": "Bahrain",
+        "country": "Bahrain",
+        "countryCode": "BH",
+        "lat": 26.0325,
+        "lng": 50.5106
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-03-12T11:30:00Z",
+          "endTimeUTC": "2027-03-12T12:30:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-03-12T15:30:00Z",
+          "endTimeUTC": "2027-03-12T16:14:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-03-13T12:00:00Z",
+          "endTimeUTC": "2027-03-13T13:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-03-13T16:00:00Z",
+          "endTimeUTC": "2027-03-13T17:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-03-14T15:00:00Z",
+          "endTimeUTC": "2027-03-14T17:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-12",
+      "dateEnd": "2027-03-14",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Bahrain%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r02",
+      "seriesId": "f1",
+      "eventName": "Saudi Arabian Grand Prix",
+      "round": 2,
+      "circuit": {
+        "name": "Jeddah Corniche Circuit",
+        "city": "Jeddah",
+        "country": "Saudi Arabia",
+        "countryCode": "SA",
+        "lat": 21.6319,
+        "lng": 39.1044
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-03-19T13:30:00Z",
+          "endTimeUTC": "2027-03-19T14:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-03-19T17:00:00Z",
+          "endTimeUTC": "2027-03-19T18:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-03-20T13:30:00Z",
+          "endTimeUTC": "2027-03-20T14:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-03-20T17:00:00Z",
+          "endTimeUTC": "2027-03-20T18:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-03-21T18:00:00Z",
+          "endTimeUTC": "2027-03-21T20:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-19",
+      "dateEnd": "2027-03-21",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Saudi Arabia%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r03",
+      "seriesId": "f1",
+      "eventName": "Australian Grand Prix",
+      "round": 3,
+      "circuit": {
+        "name": "Albert Park Grand Prix Circuit",
+        "city": "Melbourne",
+        "country": "Australia",
+        "countryCode": "AU",
+        "lat": -37.8497,
+        "lng": 144.968
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-04-02T02:30:00Z",
+          "endTimeUTC": "2027-04-02T03:30:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-04-02T06:30:00Z",
+          "endTimeUTC": "2027-04-02T07:14:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-04-03T02:00:00Z",
+          "endTimeUTC": "2027-04-03T03:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-04-03T06:00:00Z",
+          "endTimeUTC": "2027-04-03T07:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-04-04T05:00:00Z",
+          "endTimeUTC": "2027-04-04T07:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-02",
+      "dateEnd": "2027-04-04",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Australia%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r04",
+      "seriesId": "f1",
+      "eventName": "Japanese Grand Prix",
+      "round": 4,
+      "circuit": {
+        "name": "Suzuka Circuit",
+        "city": "Suzuka",
+        "country": "Japan",
+        "countryCode": "JP",
+        "lat": 34.8431,
+        "lng": 136.541
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-04-09T02:30:00Z",
+          "endTimeUTC": "2027-04-09T03:30:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-04-09T06:30:00Z",
+          "endTimeUTC": "2027-04-09T07:14:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-04-10T02:00:00Z",
+          "endTimeUTC": "2027-04-10T03:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-04-10T06:00:00Z",
+          "endTimeUTC": "2027-04-10T07:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-04-11T06:00:00Z",
+          "endTimeUTC": "2027-04-11T08:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-09",
+      "dateEnd": "2027-04-11",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Japan%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r05",
+      "seriesId": "f1",
+      "eventName": "Chinese Grand Prix",
+      "round": 5,
+      "circuit": {
+        "name": "Shanghai International Circuit",
+        "city": "Shanghai",
+        "country": "China",
+        "countryCode": "CN",
+        "lat": 31.3389,
+        "lng": 121.22
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-04-16T05:30:00Z",
+          "endTimeUTC": "2027-04-16T06:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-04-16T09:00:00Z",
+          "endTimeUTC": "2027-04-16T10:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-04-17T04:30:00Z",
+          "endTimeUTC": "2027-04-17T05:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-04-17T08:00:00Z",
+          "endTimeUTC": "2027-04-17T09:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-04-18T07:00:00Z",
+          "endTimeUTC": "2027-04-18T09:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-16",
+      "dateEnd": "2027-04-18",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/China%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r06",
+      "seriesId": "f1",
+      "eventName": "Miami Grand Prix",
+      "round": 6,
+      "circuit": {
+        "name": "Miami International Autodrome",
+        "city": "Miami",
+        "country": "USA",
+        "countryCode": "US",
+        "lat": 25.9581,
+        "lng": -80.2389
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-04-30T17:30:00Z",
+          "endTimeUTC": "2027-04-30T18:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-04-30T21:00:00Z",
+          "endTimeUTC": "2027-04-30T22:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-05-01T16:30:00Z",
+          "endTimeUTC": "2027-05-01T17:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-05-01T20:00:00Z",
+          "endTimeUTC": "2027-05-01T21:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-05-02T20:00:00Z",
+          "endTimeUTC": "2027-05-02T22:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-30",
+      "dateEnd": "2027-05-02",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Miami%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r07",
+      "seriesId": "f1",
+      "eventName": "Canadian Grand Prix",
+      "round": 7,
+      "circuit": {
+        "name": "Circuit Gilles Villeneuve",
+        "city": "Montreal",
+        "country": "Canada",
+        "countryCode": "CA",
+        "lat": 45.5,
+        "lng": -73.5228
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-05-21T16:30:00Z",
+          "endTimeUTC": "2027-05-21T17:30:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-05-21T20:30:00Z",
+          "endTimeUTC": "2027-05-21T21:14:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-05-22T16:00:00Z",
+          "endTimeUTC": "2027-05-22T17:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-05-22T20:00:00Z",
+          "endTimeUTC": "2027-05-22T21:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-05-23T19:00:00Z",
+          "endTimeUTC": "2027-05-23T21:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-21",
+      "dateEnd": "2027-05-23",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Canada%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r08",
+      "seriesId": "f1",
+      "eventName": "Monaco Grand Prix",
+      "round": 8,
+      "circuit": {
+        "name": "Circuit de Monaco",
+        "city": "Monte Carlo",
+        "country": "Monaco",
+        "countryCode": "MC",
+        "lat": 43.7347,
+        "lng": 7.42056
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-06-04T10:30:00Z",
+          "endTimeUTC": "2027-06-04T11:30:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-06-04T14:30:00Z",
+          "endTimeUTC": "2027-06-04T15:14:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-06-05T10:00:00Z",
+          "endTimeUTC": "2027-06-05T11:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-06-05T14:00:00Z",
+          "endTimeUTC": "2027-06-05T15:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-06-06T13:00:00Z",
+          "endTimeUTC": "2027-06-06T15:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-04",
+      "dateEnd": "2027-06-06",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Monaco%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r09",
+      "seriesId": "f1",
+      "eventName": "Portuguese Grand Prix",
+      "round": 9,
+      "circuit": {
+        "name": "Autódromo Internacional do Algarve",
+        "city": "Portimão",
+        "country": "Portugal",
+        "countryCode": "PT",
+        "lat": 37.2294,
+        "lng": -8.6267
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-06-18T12:30:00Z",
+          "endTimeUTC": "2027-06-18T13:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-06-18T16:00:00Z",
+          "endTimeUTC": "2027-06-18T17:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-06-19T11:30:00Z",
+          "endTimeUTC": "2027-06-19T12:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-06-19T15:00:00Z",
+          "endTimeUTC": "2027-06-19T16:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-06-20T14:00:00Z",
+          "endTimeUTC": "2027-06-20T16:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-18",
+      "dateEnd": "2027-06-20",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Portugal%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r10",
+      "seriesId": "f1",
+      "eventName": "British Grand Prix",
+      "round": 10,
+      "circuit": {
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "UK",
+        "countryCode": "GB",
+        "lat": 52.0786,
+        "lng": -1.01694
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-07-02T11:30:00Z",
+          "endTimeUTC": "2027-07-02T12:30:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-07-02T15:30:00Z",
+          "endTimeUTC": "2027-07-02T16:14:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-07-03T11:00:00Z",
+          "endTimeUTC": "2027-07-03T12:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-07-03T15:00:00Z",
+          "endTimeUTC": "2027-07-03T16:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-07-04T14:00:00Z",
+          "endTimeUTC": "2027-07-04T16:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-02",
+      "dateEnd": "2027-07-04",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Great Britain%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r11",
+      "seriesId": "f1",
+      "eventName": "Austrian Grand Prix",
+      "round": 11,
+      "circuit": {
+        "name": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "countryCode": "AT",
+        "lat": 47.2197,
+        "lng": 14.7647
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-07-09T11:30:00Z",
+          "endTimeUTC": "2027-07-09T12:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-07-09T15:00:00Z",
+          "endTimeUTC": "2027-07-09T16:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-07-10T10:30:00Z",
+          "endTimeUTC": "2027-07-10T11:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-07-10T14:00:00Z",
+          "endTimeUTC": "2027-07-10T15:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-07-11T13:00:00Z",
+          "endTimeUTC": "2027-07-11T15:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-09",
+      "dateEnd": "2027-07-11",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Austria%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r12",
+      "seriesId": "f1",
+      "eventName": "Belgian Grand Prix",
+      "round": 12,
+      "circuit": {
+        "name": "Circuit de Spa-Francorchamps",
+        "city": "Spa",
+        "country": "Belgium",
+        "countryCode": "BE",
+        "lat": 50.4372,
+        "lng": 5.97139
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-07-23T11:30:00Z",
+          "endTimeUTC": "2027-07-23T12:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-07-23T15:00:00Z",
+          "endTimeUTC": "2027-07-23T16:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-07-24T10:30:00Z",
+          "endTimeUTC": "2027-07-24T11:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-07-24T14:00:00Z",
+          "endTimeUTC": "2027-07-24T15:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-07-25T13:00:00Z",
+          "endTimeUTC": "2027-07-25T15:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-23",
+      "dateEnd": "2027-07-25",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Belgium%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r13",
+      "seriesId": "f1",
+      "eventName": "Hungarian Grand Prix",
+      "round": 13,
+      "circuit": {
+        "name": "Hungaroring",
+        "city": "Budapest",
+        "country": "Hungary",
+        "countryCode": "HU",
+        "lat": 47.5789,
+        "lng": 19.2486
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-07-30T11:30:00Z",
+          "endTimeUTC": "2027-07-30T12:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-07-30T15:00:00Z",
+          "endTimeUTC": "2027-07-30T16:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-07-31T10:30:00Z",
+          "endTimeUTC": "2027-07-31T11:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-07-31T14:00:00Z",
+          "endTimeUTC": "2027-07-31T15:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-08-01T13:00:00Z",
+          "endTimeUTC": "2027-08-01T15:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-30",
+      "dateEnd": "2027-08-01",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Hungary%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r14",
+      "seriesId": "f1",
+      "eventName": "Italian Grand Prix",
+      "round": 14,
+      "circuit": {
+        "name": "Autodromo Nazionale di Monza",
+        "city": "Monza",
+        "country": "Italy",
+        "countryCode": "IT",
+        "lat": 45.6156,
+        "lng": 9.28111
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-09-03T10:30:00Z",
+          "endTimeUTC": "2027-09-03T11:30:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-09-03T14:30:00Z",
+          "endTimeUTC": "2027-09-03T15:14:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-09-04T10:00:00Z",
+          "endTimeUTC": "2027-09-04T11:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-09-04T14:00:00Z",
+          "endTimeUTC": "2027-09-04T15:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-09-05T13:00:00Z",
+          "endTimeUTC": "2027-09-05T15:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-03",
+      "dateEnd": "2027-09-05",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Italy%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r15",
+      "seriesId": "f1",
+      "eventName": "Spanish Grand Prix",
+      "round": 15,
+      "circuit": {
+        "name": "Madring",
+        "city": "Madrid",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 40.46528,
+        "lng": -3.61528
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-09-10T11:30:00Z",
+          "endTimeUTC": "2027-09-10T12:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-09-10T15:00:00Z",
+          "endTimeUTC": "2027-09-10T16:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-09-11T10:30:00Z",
+          "endTimeUTC": "2027-09-11T11:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-09-11T14:00:00Z",
+          "endTimeUTC": "2027-09-11T15:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-09-12T13:00:00Z",
+          "endTimeUTC": "2027-09-12T15:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-10",
+      "dateEnd": "2027-09-12",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Spain%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r16",
+      "seriesId": "f1",
+      "eventName": "Azerbaijan Grand Prix",
+      "round": 16,
+      "circuit": {
+        "name": "Baku City Circuit",
+        "city": "Baku",
+        "country": "Azerbaijan",
+        "countryCode": "AZ",
+        "lat": 40.3725,
+        "lng": 49.8533
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-09-24T08:30:00Z",
+          "endTimeUTC": "2027-09-24T09:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-09-24T12:00:00Z",
+          "endTimeUTC": "2027-09-24T13:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-09-25T08:30:00Z",
+          "endTimeUTC": "2027-09-25T09:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-09-25T12:00:00Z",
+          "endTimeUTC": "2027-09-25T13:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-09-26T11:00:00Z",
+          "endTimeUTC": "2027-09-26T13:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-24",
+      "dateEnd": "2027-09-26",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Azerbaijan%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r17",
+      "seriesId": "f1",
+      "eventName": "Turkish Grand Prix",
+      "round": 17,
+      "circuit": {
+        "name": "Istanbul Park",
+        "city": "Istanbul",
+        "country": "Turkey",
+        "countryCode": "TR",
+        "lat": 40.9517,
+        "lng": 29.405
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-10-01T10:30:00Z",
+          "endTimeUTC": "2027-10-01T11:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-10-01T14:00:00Z",
+          "endTimeUTC": "2027-10-01T15:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-10-02T09:30:00Z",
+          "endTimeUTC": "2027-10-02T10:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-10-02T13:00:00Z",
+          "endTimeUTC": "2027-10-02T14:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-10-03T12:00:00Z",
+          "endTimeUTC": "2027-10-03T14:00:00Z"
+        }
+      ],
+      "dateStart": "2027-10-01",
+      "dateEnd": "2027-10-03",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Türkiye%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r18",
+      "seriesId": "f1",
+      "eventName": "Singapore Grand Prix",
+      "round": 18,
+      "circuit": {
+        "name": "Marina Bay Street Circuit",
+        "city": "Marina Bay",
+        "country": "Singapore",
+        "countryCode": "SG",
+        "lat": 1.2914,
+        "lng": 103.864
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-10-08T09:30:00Z",
+          "endTimeUTC": "2027-10-08T10:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-10-08T13:00:00Z",
+          "endTimeUTC": "2027-10-08T14:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-10-09T09:30:00Z",
+          "endTimeUTC": "2027-10-09T10:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-10-09T13:00:00Z",
+          "endTimeUTC": "2027-10-09T14:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-10-10T12:00:00Z",
+          "endTimeUTC": "2027-10-10T14:00:00Z"
+        }
+      ],
+      "dateStart": "2027-10-08",
+      "dateEnd": "2027-10-10",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Singapore%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r19",
+      "seriesId": "f1",
+      "eventName": "United States Grand Prix",
+      "round": 19,
+      "circuit": {
+        "name": "Circuit of the Americas",
+        "city": "Austin",
+        "country": "USA",
+        "countryCode": "US",
+        "lat": 30.1328,
+        "lng": -97.6411
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-10-22T17:30:00Z",
+          "endTimeUTC": "2027-10-22T18:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-10-22T21:00:00Z",
+          "endTimeUTC": "2027-10-22T22:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-10-23T17:30:00Z",
+          "endTimeUTC": "2027-10-23T18:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-10-23T21:00:00Z",
+          "endTimeUTC": "2027-10-23T22:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-10-24T20:00:00Z",
+          "endTimeUTC": "2027-10-24T22:00:00Z"
+        }
+      ],
+      "dateStart": "2027-10-22",
+      "dateEnd": "2027-10-24",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/United States%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r20",
+      "seriesId": "f1",
+      "eventName": "Mexican Grand Prix",
+      "round": 20,
+      "circuit": {
+        "name": "Autódromo Hermanos Rodríguez",
+        "city": "Mexico City",
+        "country": "Mexico",
+        "countryCode": "MX",
+        "lat": 19.4042,
+        "lng": -99.0907
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-10-29T17:30:00Z",
+          "endTimeUTC": "2027-10-29T18:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-10-29T21:00:00Z",
+          "endTimeUTC": "2027-10-29T21:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-10-30T17:30:00Z",
+          "endTimeUTC": "2027-10-30T18:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-10-30T21:00:00Z",
+          "endTimeUTC": "2027-10-30T22:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-10-31T20:00:00Z",
+          "endTimeUTC": "2027-10-31T22:00:00Z"
+        }
+      ],
+      "dateStart": "2027-10-29",
+      "dateEnd": "2027-10-31",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Mexico%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r21",
+      "seriesId": "f1",
+      "eventName": "São Paulo Grand Prix",
+      "round": 21,
+      "circuit": {
+        "name": "Autódromo José Carlos Pace",
+        "city": "São Paulo",
+        "country": "Brazil",
+        "countryCode": "BR",
+        "lat": -23.7036,
+        "lng": -46.6997
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-11-05T14:30:00Z",
+          "endTimeUTC": "2027-11-05T15:30:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-11-05T18:30:00Z",
+          "endTimeUTC": "2027-11-05T19:14:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-11-06T14:00:00Z",
+          "endTimeUTC": "2027-11-06T15:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-11-06T18:00:00Z",
+          "endTimeUTC": "2027-11-06T19:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-11-07T17:00:00Z",
+          "endTimeUTC": "2027-11-07T19:00:00Z"
+        }
+      ],
+      "dateStart": "2027-11-05",
+      "dateEnd": "2027-11-07",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Brazil%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r22",
+      "seriesId": "f1",
+      "eventName": "Las Vegas Grand Prix",
+      "round": 22,
+      "circuit": {
+        "name": "Las Vegas Strip Street Circuit",
+        "city": "Las Vegas",
+        "country": "USA",
+        "countryCode": "US",
+        "lat": 36.1147,
+        "lng": -115.173
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-11-19T00:30:00Z",
+          "endTimeUTC": "2027-11-19T01:30:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-11-19T04:00:00Z",
+          "endTimeUTC": "2027-11-19T05:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-11-20T00:30:00Z",
+          "endTimeUTC": "2027-11-20T01:30:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-11-20T04:00:00Z",
+          "endTimeUTC": "2027-11-20T05:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-11-21T04:00:00Z",
+          "endTimeUTC": "2027-11-21T06:00:00Z"
+        }
+      ],
+      "dateStart": "2027-11-18",
+      "dateEnd": "2027-11-20",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Las Vegas%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r23",
+      "seriesId": "f1",
+      "eventName": "Qatar Grand Prix",
+      "round": 23,
+      "circuit": {
+        "name": "Lusail International Circuit",
+        "city": "Lusail",
+        "country": "Qatar",
+        "countryCode": "QA",
+        "lat": 25.49,
+        "lng": 51.4542
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-12-03T13:30:00Z",
+          "endTimeUTC": "2027-12-03T14:30:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-12-03T17:30:00Z",
+          "endTimeUTC": "2027-12-03T18:14:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-12-04T14:00:00Z",
+          "endTimeUTC": "2027-12-04T15:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-12-04T18:00:00Z",
+          "endTimeUTC": "2027-12-04T19:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-12-05T16:00:00Z",
+          "endTimeUTC": "2027-12-05T18:00:00Z"
+        }
+      ],
+      "dateStart": "2027-12-03",
+      "dateEnd": "2027-12-05",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Qatar%20carbon.png"
+    },
+    {
+      "id": "f1-2027-r24",
+      "seriesId": "f1",
+      "eventName": "Abu Dhabi Grand Prix",
+      "round": 24,
+      "circuit": {
+        "name": "Yas Marina Circuit",
+        "city": "Abu Dhabi",
+        "country": "UAE",
+        "countryCode": "AE",
+        "lat": 24.4672,
+        "lng": 54.6031
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-12-10T09:30:00Z",
+          "endTimeUTC": "2027-12-10T10:30:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-12-10T13:30:00Z",
+          "endTimeUTC": "2027-12-10T14:14:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-12-11T10:00:00Z",
+          "endTimeUTC": "2027-12-11T11:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-12-11T14:00:00Z",
+          "endTimeUTC": "2027-12-11T15:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-12-12T13:00:00Z",
+          "endTimeUTC": "2027-12-12T15:00:00Z"
+        }
+      ],
+      "dateStart": "2027-12-10",
+      "dateEnd": "2027-12-12",
+      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Abu Dhabi%20carbon.png"
     }
   ]
 }

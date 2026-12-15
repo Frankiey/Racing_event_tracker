@@ -196,6 +196,7 @@ export function resolveKioskEvent(
 /** "Round 12 / 14" — total is the SEASON's round count (calendar), never the number of
  * events left in the feed. Falls back to "Round 12" when the total is unknown or implausible. */
 export function formatKioskRound(round: number, total: number | undefined): string {
+  if (!round) return 'Pre-season testing';
   return total && total >= round ? `Round ${round} / ${total}` : `Round ${round}`;
 }
 

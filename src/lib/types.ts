@@ -35,5 +35,6 @@ export interface RaceEvent {
 }
 
 export interface EventFeed<T = RaceEvent> {
+  season?: number;
   events: T[];
 }

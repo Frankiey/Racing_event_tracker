@@ -262,7 +262,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     badge.style.backgroundColor = meta.color;
 
     // Round
-    (document.getElementById('modal-round') as HTMLElement).textContent = `Round ${event.round}`;
+    (document.getElementById('modal-round') as HTMLElement).textContent = event.round ? `Round ${event.round}` : 'Pre-season testing';
 
     // Title
     (document.getElementById('modal-title') as HTMLElement).textContent = event.eventName;

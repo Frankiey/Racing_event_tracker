@@ -1,6 +1,10 @@
 {
   "defaultDurationMinutes": 120,
   "sessionTypes": {
+    "Test Day 1": { "abbr": "T1", "label": "Test Day 1", "durationMinutes": 480, "isRace": false },
+    "Test Day 2": { "abbr": "T2", "label": "Test Day 2", "durationMinutes": 480, "isRace": false },
+    "Test Day 3": { "abbr": "T3", "label": "Test Day 3", "durationMinutes": 480, "isRace": false },
+    "Test Day 4": { "abbr": "T4", "label": "Test Day 4", "durationMinutes": 480, "isRace": false },
     "Practice": { "abbr": "Practice", "label": "Practice", "durationMinutes": 60, "isRace": false },
     "Practice 1": { "abbr": "FP1", "label": "FP1", "durationMinutes": 60, "isRace": false },
     "Practice 2": { "abbr": "FP2", "label": "FP2", "durationMinutes": 60, "isRace": false },

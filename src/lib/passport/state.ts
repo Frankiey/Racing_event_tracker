@@ -75,7 +75,7 @@ export function renderPassportTooltip(event: PassportEvent, meta: PassportSeries
     <div class="flex items-center gap-1.5 mb-1">
       <span class="w-2 h-2 rounded-full" style="background:${color}"></span>
       <span class="text-[10px] font-bold uppercase tracking-wide" style="color:${color}">${label}</span>
-      <span class="text-[10px] text-zinc-600 font-mono">R${event.round}</span>
+      <span class="text-[10px] text-zinc-600 font-mono">${event.round ? `R${event.round}` : 'T'}</span>
     </div>
     <p class="text-sm font-semibold text-zinc-100">${event.name}</p>
     <p class="text-xs text-zinc-400">${event.circuit}</p>

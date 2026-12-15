@@ -68,7 +68,7 @@ const seriesSet = new Set(recentEvents.map(e => e.seriesId));
                   <div class="flex items-start justify-between gap-3 mb-2">
                     <div class="flex items-center gap-2 flex-wrap">
                       <SeriesBadge seriesId={event.seriesId} />
-                      <span class="text-[11px] text-zinc-500 font-mono">Rd {event.round}</span>
+                      <span class="text-[11px] text-zinc-500 font-mono">{event.round ? `Rd ${event.round}` : 'Testing'}</span>
                       <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-zinc-800 text-zinc-600 font-semibold uppercase tracking-widest">
                         Done
                       </span>

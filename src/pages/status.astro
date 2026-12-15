@@ -32,7 +32,9 @@ const heroSessions = nextEvent
 // Season round totals per series come from the full calendar (upcoming.json only holds the
 // events still to run, so counting it gives "Round 12 / 3"). Only this tiny map is embedded.
 const roundTotals: Record<string, number> = {};
-for (const e of (calendarData as EventFeed).events) roundTotals[e.seriesId] = (roundTotals[e.seriesId] ?? 0) + 1;
+// Keyed per season: the feed can carry next season's calendar too. Testing (round 0) isn't a round.
+const roundKey = (e: { seriesId: string; dateStart: string }) => `${e.seriesId}-${e.dateStart.slice(0, 4)}`;
+for (const e of (calendarData as EventFeed).events) if (e.round) roundTotals[roundKey(e)] = (roundTotals[roundKey(e)] ?? 0) + 1;
 
 // Off-season hint for the empty state: first calendar event that hasn't finished yet at build time
 // (the client only shows it if it's still ahead). Tiny object — the calendar itself is not embedded.
@@ -139,7 +141,7 @@ const nextCalendarHint = nextCalendarEvent
             id="kiosk-round-badge"
             class="text-sm font-mono tabular-nums px-2 py-0.5 rounded-md bg-zinc-900/80 border border-zinc-800 text-zinc-400"
           >
-            {nextEvent ? formatKioskRound(nextEvent.round, roundTotals[nextEvent.seriesId]) : ''}
+            {nextEvent ? formatKioskRound(nextEvent.round, roundTotals[roundKey(nextEvent)]) : ''}
           </span>
           <span
             id="kiosk-weekend-badge"
@@ -637,7 +639,7 @@ const nextCalendarHint = nextCalendarEvent
       // Round badge
       const roundBadge = document.getElementById('kiosk-round-badge');
       if (roundBadge) {
-        roundBadge.textContent = formatKioskRound(event.round, roundTotals[event.seriesId]);
+        roundBadge.textContent = formatKioskRound(event.round, roundTotals[`${event.seriesId}-${event.dateStart.slice(0, 4)}`]);
         roundBadge.style.display = mode === 'weekend' ? 'none' : '';
       }
       const weekendBadge = document.getElementById('kiosk-weekend-badge');
