@@ -4,7 +4,9 @@ import { defineConfig, devices } from '@playwright/test';
  * Playwright E2E config — RaceTrack "Layer 5" (see docs/test-strategy.md).
  *
  * Runs against a production build served by `astro preview`, not `astro dev`,
- * so tests see exactly what ships to GitHub Pages (base path included).
+ * so tests see what ships to GitHub Pages (base path included), except that
+ * events come from a fixed sample season so results don't vary by time of year.
+ * Real data is covered by tests/smoke.test.mjs and the pipeline tests.
  *
  * IMPORTANT: `astro preview` (Astro 7) daemonizes itself — the CLI process
  * returns almost immediately while the server keeps running in the
@@ -13,7 +15,8 @@ import { defineConfig, devices } from '@playwright/test';
  * the launched process to stay attached); the server is expected to already
  * be running before `playwright test` is invoked:
  *
- *   npm run build
+ *   export SAMPLE_DATA=1 # fixed sample events (tests/fixtures/sample-gold.mjs)
+ *   npm run build        # writes dist-sample/, not dist/
  *   npm run preview      # starts the background preview daemon
  *   npx playwright test
  *   npx astro preview stop   # optional cleanup

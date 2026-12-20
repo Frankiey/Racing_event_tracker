@@ -73,12 +73,13 @@ assert(indexHtml.includes('data-countdown'), 'Contains countdown timer');
 assert(indexHtml.includes('series-filter'), 'Contains series filter');
 assert(indexHtml.includes('data-series='), 'Contains event cards with data-series');
 
-// Check F1 is specifically present on the dashboard
-assert(indexHtml.includes('data-series="f1"'), 'Dashboard contains F1 events (data-series="f1")');
-
-// Check multiple series are represented (not just one)
+// Every series with upcoming events must be on the dashboard. Compared with the data
+// rather than a fixed count, since only one or two series are upcoming in the off-season.
+const upcoming = JSON.parse(readFileSync(resolve(ROOT, 'data/gold/upcoming.json'), 'utf-8')).events;
+const upcomingSeries = [...new Set(upcoming.map(e => e.seriesId))];
 const dashboardSeries = new Set(indexHtml.match(/data-series="(\w+)"/g)?.map(m => m.match(/"(\w+)"/)[1]) ?? []);
-assert(dashboardSeries.size >= 4, `Dashboard shows ${dashboardSeries.size} different series (expected ≥4)`);
+const missingSeries = upcomingSeries.filter(id => !dashboardSeries.has(id));
+assert(missingSeries.length === 0, `Dashboard shows all ${upcomingSeries.length} upcoming series${missingSeries.length ? ` (missing: ${missingSeries.join(', ')})` : ''}`);
 
 // Check nav links use base path
 assert(indexHtml.includes('/Racing_event_tracker/calendar'), 'Nav links use base path for calendar');

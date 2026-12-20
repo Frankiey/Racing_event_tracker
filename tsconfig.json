@@ -3,5 +3,5 @@
   "compilerOptions": {
     "resolveJsonModule": true
   },
-  "exclude": ["dist", "tmp"]
+  "exclude": ["dist", "dist-sample", "tmp"]
 }

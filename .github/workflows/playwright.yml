@@ -16,6 +16,8 @@ concurrency:
 jobs:
   e2e:
     runs-on: ubuntu-latest
+    env:
+      SAMPLE_DATA: 1 # fixed sample events, see tests/fixtures/sample-gold.mjs
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

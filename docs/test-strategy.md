@@ -83,7 +83,7 @@ Validates the *current committed gold files* reflect correct real-world state. T
 **Location:** `tests/smoke.test.mjs`  
 **Run:** `npm run test:smoke`
 
-Exists and covers: build succeeds, key pages present, multiple series on dashboard, no 1900 placeholder times in HTML.
+Exists and covers: build succeeds, key pages present, every upcoming series on dashboard, no 1900 placeholder times in HTML.
 
 **Gaps to fill:**
 - `watchlist/index.html` and `recap/index.html` exist
@@ -96,7 +96,7 @@ Exists and covers: build succeeds, key pages present, multiple series on dashboa
 ### Layer 5 — Playwright E2E Tests (slow, ~60s)
 **Location:** `tests/e2e/`  
 **Run:** `npx playwright test`  
-**Against:** `npm run preview` (production build, local server)
+**Against:** `npm run preview` (production build, local server), both build and preview run with `SAMPLE_DATA=1` so events come from `tests/fixtures/sample-gold.mjs` instead of `data/gold/`
 
 This is the confidence layer. It runs in a real browser, triggers LocalTime hydration, and validates what the user actually sees.
 
@@ -152,7 +152,7 @@ trigger: push to main, PR to main
 steps:
   1. npm ci
   2. npx playwright install --with-deps chromium
-  3. npm run build
+  3. npm run build  (SAMPLE_DATA=1 for the whole job)
   4. npm run preview &  (start static server in background)
   5. npx playwright test
   6. Upload playwright-report/ as artifact on failure
