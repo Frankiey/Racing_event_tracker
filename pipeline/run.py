@@ -25,7 +25,6 @@ from pipeline.fetchers import f1 as f1_fetcher
 from pipeline.fetchers import moto_support as moto_support_fetcher
 from pipeline.fetchers import motogp as motogp_fetcher
 from pipeline.fetchers import nascar as nascar_fetcher
-from pipeline.fetchers import wsbk as wsbk_fetcher
 from pipeline.fetchers.seed import load as load_seed
 
 # Transforms (silver)
@@ -33,24 +32,45 @@ from pipeline.transforms import f1 as f1_transform
 from pipeline.transforms import moto_support_api as moto_support_transform
 from pipeline.transforms import motogp as motogp_transform
 from pipeline.transforms import nascar as nascar_transform
-from pipeline.transforms import wsbk as wsbk_transform
 
 # Gold
 from pipeline.transforms.gold import build_calendar, build_upcoming
 
+def _two_seasons(fetch, transform):
+    """Pair a per-year fetch/transform into one that covers this season and the next.
+
+    Next season is best-effort. No events for this season is an error, so a source that
+    hasn't rolled over yet can't replace good silver data with an empty file.
+    """
+    def fetch_both() -> list[tuple[int, list | dict]]:
+        seasons = [(SEASON_YEAR, fetch(SEASON_YEAR))]
+        try:
+            seasons.append((SEASON_YEAR + 1, fetch(SEASON_YEAR + 1)))
+        except Exception as e:
+            print(f"  {SEASON_YEAR + 1} not available yet: {e}")
+        return seasons
+
+    def transform_both(seasons: list[tuple[int, list | dict]]) -> list[dict]:
+        current, *upcoming = [transform(data, year) for year, data in seasons]
+        if not current:
+            raise ValueError(f"no events for {SEASON_YEAR}, keeping existing data")
+        return current + [event for season in upcoming for event in season]
+
+    return fetch_both, transform_both
+
+
 # Series that have API fetchers
 API_SERIES = {
     "f1":    (f1_fetcher.fetch,    f1_transform.transform_seasons),
-    "motogp": (motogp_fetcher.fetch, motogp_transform.transform),
-    "moto2": (lambda: moto_support_fetcher.fetch("moto2"), lambda data: moto_support_transform.transform(data, "moto2")),
-    "moto3": (lambda: moto_support_fetcher.fetch("moto3"), lambda data: moto_support_transform.transform(data, "moto3")),
-    "nascar": (nascar_fetcher.fetch, nascar_transform.transform),
-    "wsbk":  (wsbk_fetcher.fetch,  wsbk_transform.transform),
+    "motogp": _two_seasons(motogp_fetcher.fetch, motogp_transform.transform),
+    "moto2": _two_seasons(lambda year: moto_support_fetcher.fetch("moto2", year), lambda data, year: moto_support_transform.transform(data, "moto2", year)),
+    "moto3": _two_seasons(lambda year: moto_support_fetcher.fetch("moto3", year), lambda data, year: moto_support_transform.transform(data, "moto3", year)),
+    "nascar": _two_seasons(nascar_fetcher.fetch, nascar_transform.transform),
 }
 
 # Series loaded from seed files (no API)
 SEED_SERIES = ["f2", "f3", "fe", "indycar", "wec",
-               "imsa", "dtm", "gtworld", "nls", "superformula", "iomtt"]
+               "imsa", "dtm", "gtworld", "nls", "wsbk", "superformula", "iomtt"]
 
 
 def validate_series_configuration() -> None:

@@ -8,6 +8,10 @@ CIRCUIT_COORDS: dict[str, tuple[float, float, str]] = {
     # ── MotoGP / Moto2 / Moto3 circuits ──
     "Chang International Circuit":                          (14.9618, 103.0851, "Buriram"),
     "Autódromo Internacional de Goiânia - Ayrton Senna":    (-16.7186, -49.2456, "Goiânia"),
+    "Autódromo Internacional de Goiânia – Ayrton Senna":    (-16.7186, -49.2456, "Goiânia"),  # en dash: events API spelling
+    "Autódromo Oscar y Juan Gálvez":                        (-34.6943, -58.4593, "Buenos Aires"),
+    "Adelaide Street Circuit":                              (-34.9275, 138.6172, "Adelaide"),
+    "Pertamina Mandalika International Circuit":            (-8.8950, 116.2975, "Lombok"),
     "Circuit Of The Americas":                              (30.1328, -97.6411, "Austin"),
     "Circuito de Jerez - Ángel Nieto":                      (36.7083, -6.0340, "Jerez de la Frontera"),
     "Le Mans":                                              (47.9560, 0.2075, "Le Mans"),

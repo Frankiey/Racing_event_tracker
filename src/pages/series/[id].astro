@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import EventCard from '../../components/EventCard.astro';
 import SeriesBadge from '../../components/SeriesBadge.astro';
 import { SERIES_LIST, getSeriesMeta } from '../../lib/series';
-import { getNextRaceMatch, isPastEvent } from '../../lib/time';
+import { getNextRaceMatch, isPastEvent, seasonOf } from '../../lib/time';
 
 import type { EventFeed } from '../../lib/types';
 import calendarData from '../../../data/gold/calendar.json';
@@ -16,7 +16,10 @@ const { id } = Astro.params;
 const meta = getSeriesMeta(id);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
-const allEvents = (calendarData as EventFeed).events.filter(e => e.seriesId === id);
+const seriesEvents = (calendarData as EventFeed).events.filter(e => e.seriesId === id);
+// One season at a time: the one still running, or the next one once this one is finished.
+const season = seasonOf(seriesEvents.find(e => !isPastEvent(e.dateEnd, e.sessions)) ?? seriesEvents.at(-1) ?? { id: '' });
+const allEvents = seriesEvents.filter(e => seasonOf(e) === season);
 
 const doneEvents = allEvents.filter(e => isPastEvent(e.dateEnd, e.sessions));
 const upcomingEvents = allEvents.filter(e => !isPastEvent(e.dateEnd, e.sessions));
@@ -59,7 +62,7 @@ const previousEventPreview = [...doneEvents].slice(-4).reverse();
             <SeriesBadge seriesId={id} size="md" />
           </div>
           <h1 class="text-3xl font-bold tracking-tight mb-1">{meta.label}</h1>
-          <p class="text-zinc-400 text-sm">2026 Season Schedule</p>
+          <p class="text-zinc-400 text-sm">{season} Season Schedule</p>
         </div>
 
         <!-- Season progress -->
@@ -83,6 +86,7 @@ const previousEventPreview = [...doneEvents].slice(-4).reverse();
             class="mt-3 w-full text-xs text-zinc-500 hover:text-zinc-300 transition-colors border border-zinc-800 hover:border-zinc-600 rounded-lg px-3 py-1.5 flex items-center justify-center gap-1.5"
             data-series-id={id}
             data-series-label={meta.label}
+            data-season={season}
           >
             <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" />
@@ -214,7 +218,7 @@ const previousEventPreview = [...doneEvents].slice(-4).reverse();
   if (btn) {
     btn.addEventListener('click', () => {
       const label = btn.dataset.seriesLabel ?? 'Series';
-      exportEventsIcs(`RaceTrack ${label} 2026`, events);
+      exportEventsIcs(`RaceTrack ${label} ${btn.dataset.season}`, events);
     });
   }
 

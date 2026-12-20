@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { isPlaceholderTime } from '../lib/time';
 import type { EventFeed } from '../lib/types';
 import calendarData from '../../data/gold/calendar.json';
 
@@ -8,20 +9,27 @@ const events = (calendarData as EventFeed).events;
 const totalSeries = new Set(events.map((e) => e.seriesId)).size;
 
 // Build heatmap data: session count per day for the entire year
-const heatmapYear = 2026;
+const heatmapYear = (calendarData as EventFeed).season ?? new Date().getFullYear();
 const heatmapStart = new Date(heatmapYear, 0, 1); // Jan 1
 const heatmapEnd = new Date(heatmapYear, 11, 31); // Dec 31
 
 // Count sessions per day
 const daySessions = new Map<string, { count: number; labels: string[] }>();
+function countDay(dayKey: string, label: string) {
+  const entry = daySessions.get(dayKey) ?? { count: 0, labels: [] };
+  daySessions.set(dayKey, entry);
+  entry.count++;
+  if (entry.labels.length < 5) entry.labels.push(label);
+}
 for (const event of events) {
-  for (const session of event.sessions) {
-    if (session.startTimeUTC.startsWith('1900-')) continue;
-    const dayKey = session.startTimeUTC.slice(0, 10); // YYYY-MM-DD
-    if (!daySessions.has(dayKey)) daySessions.set(dayKey, { count: 0, labels: [] });
-    const entry = daySessions.get(dayKey)!;
-    entry.count++;
-    if (entry.labels.length < 5) entry.labels.push(`${event.seriesId.toUpperCase()} ${session.type}`);
+  const timed = event.sessions.filter(s => !isPlaceholderTime(s.startTimeUTC));
+  for (const session of timed) {
+    countDay(session.startTimeUTC.slice(0, 10), `${event.seriesId.toUpperCase()} ${session.type}`);
+  }
+  if (timed.length > 0) continue;
+  // Times TBC: count each event day once, so next season doesn't look empty.
+  for (const d = new Date(event.dateStart + 'T12:00:00Z'); d.toISOString().slice(0, 10) <= event.dateEnd; d.setUTCDate(d.getUTCDate() + 1)) {
+    countDay(d.toISOString().slice(0, 10), `${event.seriesId.toUpperCase()} (times TBC)`);
   }
 }
 
@@ -63,7 +71,7 @@ const todayKey = new Date().toISOString().slice(0, 10);
     <!-- Header -->
     <div class="mb-6 flex items-end justify-between gap-4 flex-wrap">
       <div>
-        <h1 class="text-2xl font-bold mb-1">2026 Calendar</h1>
+        <h1 class="text-2xl font-bold mb-1">{heatmapYear} Calendar</h1>
         <p class="text-zinc-400 text-sm">{events.length} events · {totalSeries} series</p>
       </div>
       <button

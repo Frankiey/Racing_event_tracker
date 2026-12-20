@@ -206,5 +206,213 @@
     ],
     "dateStart": "2026-10-03",
     "dateEnd": "2026-10-05"
+  },
+  {
+    "id": "dtm-2027-r01",
+    "seriesId": "dtm",
+    "eventName": "DTM Red Bull Ring",
+    "round": 1,
+    "circuit": {
+      "name": "Red Bull Ring",
+      "city": "Spielberg",
+      "country": "Austria",
+      "countryCode": "AT",
+      "lat": 47.2197,
+      "lng": 14.7647,
+      "lengthKm": 4.326,
+      "lapRecord": { "time": "1:07.924", "driver": "Oscar Piastri", "car": "McLaren MCL39", "year": 2025 }
+    },
+    "sessions": [
+      { "type": "Practice 1",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",       "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",       "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-04-23",
+    "dateEnd": "2027-04-25"
+  },
+  {
+    "id": "dtm-2027-r02",
+    "seriesId": "dtm",
+    "eventName": "DTM Oschersleben",
+    "round": 2,
+    "circuit": {
+      "name": "Motorsport Arena Oschersleben",
+      "city": "Oschersleben",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 52.0278,
+      "lng": 11.2794,
+      "lengthKm": 3.696,
+      "lapRecord": { "time": "1:18.846", "driver": "Sergey Afanasyev", "car": "Lola B05/52 (Auto GP)", "year": 2011 }
+    },
+    "sessions": [
+      { "type": "Practice 1",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",       "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",       "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-05-07",
+    "dateEnd": "2027-05-09"
+  },
+  {
+    "id": "dtm-2027-r03",
+    "seriesId": "dtm",
+    "eventName": "DTM Lausitzring",
+    "round": 3,
+    "circuit": {
+      "name": "Dekra Lausitzring",
+      "city": "Klettwitz",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 51.5233,
+      "lng": 13.9361,
+      "lengthKm": 4.345,
+      "lapRecord": { "time": "1:32.059", "driver": "Scott Mansell", "car": "Benetton B197 (EuroBOSS)", "year": 2004 }
+    },
+    "sessions": [
+      { "type": "Practice 1",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",       "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",       "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-20"
+  },
+  {
+    "id": "dtm-2027-r04",
+    "seriesId": "dtm",
+    "eventName": "DTM Norisring",
+    "round": 4,
+    "circuit": {
+      "name": "Norisring",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 49.4478,
+      "lng": 11.0553,
+      "lengthKm": 2.3,
+      "lapRecord": { "time": "0:46.618", "driver": "Nico Müller", "car": "Audi RS5 Turbo DTM", "year": 2019 }
+    },
+    "sessions": [
+      { "type": "Practice 1",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",       "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",       "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-07-02",
+    "dateEnd": "2027-07-04"
+  },
+  {
+    "id": "dtm-2027-r05",
+    "seriesId": "dtm",
+    "eventName": "DTM Zandvoort",
+    "round": 5,
+    "circuit": {
+      "name": "Circuit Zandvoort",
+      "city": "Zandvoort",
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "lat": 52.3888,
+      "lng": 4.5409,
+      "lengthKm": 4.259,
+      "lapRecord": { "time": "1:11.097", "driver": "Lewis Hamilton", "car": "Mercedes-AMG F1 W12 E Performance", "year": 2021 }
+    },
+    "sessions": [
+      { "type": "Practice 1",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",       "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",       "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-08-06",
+    "dateEnd": "2027-08-08"
+  },
+  {
+    "id": "dtm-2027-r06",
+    "seriesId": "dtm",
+    "eventName": "DTM Nürburgring",
+    "round": 6,
+    "circuit": {
+      "name": "Nürburgring",
+      "city": "Nürburg",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 50.3356,
+      "lng": 6.9475,
+      "lengthKm": 5.148,
+      "lapRecord": { "time": "1:28.139", "driver": "Max Verstappen", "car": "Red Bull Racing RB16", "year": 2020 }
+    },
+    "sessions": [
+      { "type": "Practice 1",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",       "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",       "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-08-20",
+    "dateEnd": "2027-08-22"
+  },
+  {
+    "id": "dtm-2027-r07",
+    "seriesId": "dtm",
+    "eventName": "DTM Sachsenring",
+    "round": 7,
+    "circuit": {
+      "name": "Sachsenring",
+      "city": "Hohenstein-Ernstthal",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 50.7897,
+      "lng": 12.6869,
+      "lengthKm": 3.671,
+      "lapRecord": { "time": "1:13.714", "driver": "Frédéric Vervisch", "car": "Dallara F306 (Formula Three)", "year": 2008 }
+    },
+    "sessions": [
+      { "type": "Practice 1",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",       "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",       "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-09-24",
+    "dateEnd": "2027-09-26"
+  },
+  {
+    "id": "dtm-2027-r08",
+    "seriesId": "dtm",
+    "eventName": "DTM Hockenheim",
+    "round": 8,
+    "circuit": {
+      "name": "Hockenheimring",
+      "city": "Hockenheim",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 49.3278,
+      "lng": 8.5656,
+      "lengthKm": 4.574,
+      "lapRecord": { "time": "1:13.780", "driver": "Kimi Räikkönen", "car": "McLaren MP4-19B", "year": 2004 }
+    },
+    "sessions": [
+      { "type": "Practice 1",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",   "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",       "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",       "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-10-08",
+    "dateEnd": "2027-10-10"
   }
 ]

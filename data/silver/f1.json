@@ -2036,23 +2036,19 @@
     "sessions": [
       {
         "type": "Test Day 1",
-        "startTimeUTC": "2027-02-24T04:00:00Z",
-        "endTimeUTC": "2027-02-24T12:00:00Z"
+        "startTimeUTC": "1900-01-01T00:00:00Z"
       },
       {
         "type": "Test Day 2",
-        "startTimeUTC": "2027-02-25T04:00:00Z",
-        "endTimeUTC": "2027-02-25T12:00:00Z"
+        "startTimeUTC": "1900-01-01T00:00:00Z"
       },
       {
         "type": "Test Day 3",
-        "startTimeUTC": "2027-02-26T04:00:00Z",
-        "endTimeUTC": "2027-02-26T12:00:00Z"
+        "startTimeUTC": "1900-01-01T00:00:00Z"
       },
       {
         "type": "Test Day 4",
-        "startTimeUTC": "2027-02-27T04:00:00Z",
-        "endTimeUTC": "2027-02-27T12:00:00Z"
+        "startTimeUTC": "1900-01-01T00:00:00Z"
       }
     ],
     "dateStart": "2027-02-24",

@@ -23,6 +23,8 @@ def build_upcoming(all_events: list[dict], limit: int = 200, sources: list[str] 
 
         # Event is upcoming if its last session hasn't passed yet
         last_session_time = max(_normalize_time(s.get("startTimeUTC", "")) for s in sessions)
+        if last_session_time.startswith(_PLACEHOLDER_PREFIX):  # date confirmed, times TBC
+            last_session_time = f"{event.get('dateEnd', '')}T23:59:59Z"
         if last_session_time >= now:
             upcoming.append(event)
 
@@ -54,8 +56,9 @@ def _normalize_time(t: str) -> str:
 _PLACEHOLDER_PREFIX = "1900-"
 
 
-def _sort_key(event: dict) -> str:
-    """Sort key: earliest real (non-placeholder) session time, falling back to dateStart."""
+def _sort_key(event: dict) -> tuple[str, str]:
+    """Sort key: dateStart, then earliest real (non-placeholder) session time."""
+    date_start = event.get("dateStart", "9999")
     sessions = event.get("sessions", [])
     if sessions:
         real_times = [
@@ -64,5 +67,5 @@ def _sort_key(event: dict) -> str:
             if not s.get("startTimeUTC", "").startswith(_PLACEHOLDER_PREFIX)
         ]
         if real_times:
-            return min(real_times)
-    return event.get("dateStart", "9999")
+            return date_start, min(real_times)
+    return date_start, ""

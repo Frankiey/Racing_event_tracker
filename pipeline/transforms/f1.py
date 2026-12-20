@@ -4,7 +4,7 @@ from pipeline.config import SEASON_YEAR
 from pipeline.session_taxonomy import get_session_type_map
 from pipeline.utils import to_iso
 
-from .common import build_circuit, build_event, derive_event_dates
+from .common import PLACEHOLDER_TIME, build_circuit, build_event, derive_event_dates
 
 
 # OpenF1 returns ISO 3166-1 alpha-3 codes; convert to alpha-2
@@ -133,6 +133,16 @@ def _is_testing(meeting: dict) -> bool:
     return "testing" in (meeting.get("meeting_name") or "").lower()
 
 
+def _has_filler_times(test: dict, meetings: list[dict]) -> bool:
+    """Until testing hours are announced OpenF1 fills in made-up ones, recognisable by a UTC
+    offset that disagrees with the same circuit's race weekend (2027 Bahrain: +4 vs +3)."""
+    return any(
+        m.get("gmt_offset") != test.get("gmt_offset")
+        for m in meetings
+        if not _is_testing(m) and m.get("circuit_key") == test.get("circuit_key")
+    )
+
+
 def _openf1_event(meeting: dict, sessions: list[dict], year, round_number: int,
                   known_circuits: dict[str, dict], event_id: str | None = None) -> dict:
     """Build a silver event from an OpenF1 meeting and its sessions."""
@@ -190,6 +200,9 @@ def transform_seasons(seasons: list[dict]) -> list[dict]:
     events: list[dict] = []
     known_circuits: dict[str, dict] = {}
     for bronze in seasons:
+        if bronze.get("circuits_only"):
+            known_circuits.update((ev["circuit"]["city"].lower(), ev["circuit"]) for ev in transform(bronze))
+            continue
         year = bronze.get("year", SEASON_YEAR)
         meetings = bronze.get("openf1_meetings") or []
         sessions_by_meeting: dict = {}
@@ -199,7 +212,7 @@ def transform_seasons(seasons: list[dict]) -> list[dict]:
         if bronze.get("jolpica", {}).get("MRData", {}).get("RaceTable", {}).get("Races"):
             season_events = transform(bronze)
             for ev in season_events:
-                known_circuits.setdefault(ev["circuit"]["city"].lower(), ev["circuit"])
+                known_circuits[ev["circuit"]["city"].lower()] = ev["circuit"]
         else:
             race_meetings = sorted((m for m in meetings if not _is_testing(m)), key=lambda m: m.get("date_start", ""))
             season_events = [
@@ -214,5 +227,8 @@ def transform_seasons(seasons: list[dict]) -> list[dict]:
                 m, sessions_by_meeting.get(m.get("meeting_key"), []), year, 0, known_circuits,
                 event_id=f"f1-{year}-test{suffix}",
             ))
+            if _has_filler_times(m, meetings):
+                test = season_events[-1]
+                test["sessions"] = [{"type": s["type"], "startTimeUTC": PLACEHOLDER_TIME} for s in test["sessions"]]
         events.extend(season_events)
     return events

@@ -425,5 +425,441 @@
     ],
     "dateStart": "2026-09-30",
     "dateEnd": "2026-10-03"
+  },
+  {
+    "id": "imsa-2027-r01",
+    "seriesId": "imsa",
+    "eventName": "Rolex 24 At Daytona",
+    "round": 1,
+    "circuit": {
+      "name": "Daytona International Speedway",
+      "city": "Daytona Beach",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 29.1847,
+      "lng": -81.0717,
+      "lengthKm": 5.729,
+      "lapRecord": {
+        "time": "1:33.724",
+        "driver": "Álex Palou",
+        "car": "Cadillac DPi-V.R",
+        "year": 2022
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice 1",
+        "startTimeUTC": "2027-01-28T14:55:00Z",
+        "endTimeUTC": "2027-01-28T16:25:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "2027-01-28T19:10:00Z",
+        "endTimeUTC": "2027-01-28T20:25:00Z"
+      },
+      {
+        "type": "Practice 2",
+        "startTimeUTC": "2027-01-28T23:15:00Z",
+        "endTimeUTC": "2027-01-29T00:45:00Z"
+      },
+      {
+        "type": "Practice 3",
+        "startTimeUTC": "2027-01-29T16:20:00Z",
+        "endTimeUTC": "2027-01-29T17:20:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "2027-01-30T18:40:00Z",
+        "endTimeUTC": "2027-01-31T18:40:00Z"
+      }
+    ],
+    "dateStart": "2027-01-28",
+    "dateEnd": "2027-01-30"
+  },
+  {
+    "id": "imsa-2027-r02",
+    "seriesId": "imsa",
+    "eventName": "Mobil 1 Twelve Hours of Sebring",
+    "round": 2,
+    "circuit": {
+      "name": "Sebring International Raceway",
+      "city": "Sebring",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 27.4542,
+      "lng": -81.349,
+      "lengthKm": 6.019,
+      "lapRecord": {
+        "time": "1:41.800",
+        "driver": "Kamui Kobayashi",
+        "car": "Toyota TS050 Hybrid",
+        "year": 2019
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice 1",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Practice 2",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-03-17",
+    "dateEnd": "2027-03-20"
+  },
+  {
+    "id": "imsa-2027-r03",
+    "seriesId": "imsa",
+    "eventName": "Acura Grand Prix of Long Beach",
+    "round": 3,
+    "circuit": {
+      "name": "Streets of Long Beach",
+      "city": "Long Beach",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 33.7623,
+      "lng": -118.1876,
+      "lengthKm": 3.167,
+      "lapRecord": {
+        "time": "1:07.2359",
+        "driver": "Álex Palou",
+        "car": "Dallara DW12",
+        "year": 2022
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-04-16",
+    "dateEnd": "2027-04-17"
+  },
+  {
+    "id": "imsa-2027-r04",
+    "seriesId": "imsa",
+    "eventName": "StubHub Monterey SportsCar Championship",
+    "round": 4,
+    "circuit": {
+      "name": "WeatherTech Raceway Laguna Seca",
+      "city": "Salinas",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 36.5841,
+      "lng": -121.7544,
+      "lengthKm": 3.602,
+      "lapRecord": {
+        "time": "1:14.196",
+        "driver": "Sébastien Bourdais",
+        "car": "Cadillac V-Series.R (LMDh)",
+        "year": 2024
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-04-30",
+    "dateEnd": "2027-05-02"
+  },
+  {
+    "id": "imsa-2027-r05",
+    "seriesId": "imsa",
+    "eventName": "Chevrolet Detroit Sports Car Classic",
+    "round": 5,
+    "circuit": {
+      "name": "Detroit Grand Prix Street Circuit",
+      "city": "Detroit",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 42.3314,
+      "lng": -83.0458,
+      "lengthKm": 2.647,
+      "lapRecord": {
+        "time": "1:01.9410",
+        "driver": "Kyle Kirkwood",
+        "car": "Dallara DW12",
+        "year": 2023
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-06-04",
+    "dateEnd": "2027-06-05"
+  },
+  {
+    "id": "imsa-2027-r06",
+    "seriesId": "imsa",
+    "eventName": "Sahlen's Six Hours of The Glen",
+    "round": 6,
+    "circuit": {
+      "name": "Watkins Glen International",
+      "city": "Watkins Glen",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 42.3369,
+      "lng": -76.9271,
+      "lengthKm": 5.552,
+      "lapRecord": {
+        "time": "1:29.657",
+        "driver": "Olivier Pla",
+        "car": "Mazda RT24-P (DPi)",
+        "year": 2019
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice 1",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Practice 2",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-06-24",
+    "dateEnd": "2027-06-27"
+  },
+  {
+    "id": "imsa-2027-r07",
+    "seriesId": "imsa",
+    "eventName": "Chevrolet Grand Prix",
+    "round": 7,
+    "circuit": {
+      "name": "Canadian Tire Motorsport Park",
+      "city": "Bowmanville",
+      "country": "Canada",
+      "countryCode": "CA",
+      "lat": 43.9444,
+      "lng": -78.6733,
+      "lengthKm": 3.957,
+      "lapRecord": {
+        "time": "1:05.823",
+        "driver": "Marco Werner",
+        "car": "Audi R10 TDI (LMP1)",
+        "year": 2008
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-07-09",
+    "dateEnd": "2027-07-11"
+  },
+  {
+    "id": "imsa-2027-r08",
+    "seriesId": "imsa",
+    "eventName": "Motul SportsCar Endurance Grand Prix",
+    "round": 8,
+    "circuit": {
+      "name": "Road America",
+      "city": "Elkhart Lake",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 43.7975,
+      "lng": -87.99,
+      "lengthKm": 6.515,
+      "lapRecord": {
+        "time": "1:49.676",
+        "driver": "Filipe Albuquerque",
+        "car": "Acura ARX-06 (LMDh)",
+        "year": 2023
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice 1",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Practice 2",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-08-05",
+    "dateEnd": "2027-08-08"
+  },
+  {
+    "id": "imsa-2027-r09",
+    "seriesId": "imsa",
+    "eventName": "Michelin GT Challenge at VIR",
+    "round": 9,
+    "circuit": {
+      "name": "Virginia International Raceway",
+      "city": "Alton",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 36.5487,
+      "lng": -79.2082,
+      "lengthKm": 5.262,
+      "lapRecord": {
+        "time": "1:36.112",
+        "driver": "Lucas Luhr",
+        "car": "HPD ARX-03a (LMP1)",
+        "year": 2012
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-08-20",
+    "dateEnd": "2027-08-22"
+  },
+  {
+    "id": "imsa-2027-r10",
+    "seriesId": "imsa",
+    "eventName": "TireRack.com Battle On The Bricks",
+    "round": 10,
+    "circuit": {
+      "name": "Indianapolis Motor Speedway",
+      "city": "Indianapolis",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 39.795,
+      "lng": -86.2352,
+      "lengthKm": 4.023,
+      "lapRecord": {
+        "time": "0:37.895",
+        "driver": "Arie Luyendyk",
+        "car": "Reynard 95I-Ford Cosworth",
+        "year": 1996
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-09-17",
+    "dateEnd": "2027-09-19"
+  },
+  {
+    "id": "imsa-2027-r11",
+    "seriesId": "imsa",
+    "eventName": "Motul Petit Le Mans",
+    "round": 11,
+    "circuit": {
+      "name": "Michelin Raceway Road Atlanta",
+      "city": "Braselton",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 34.1497,
+      "lng": -83.8157,
+      "lengthKm": 4.088,
+      "lapRecord": {
+        "time": "1:07.056",
+        "driver": "Christian Klien",
+        "car": "Peugeot 908 HDi FAP (LMP1)",
+        "year": 2008
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice 1",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Practice 2",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-10-06",
+    "dateEnd": "2027-10-09"
   }
 ]

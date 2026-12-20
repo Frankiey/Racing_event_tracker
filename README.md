@@ -31,7 +31,7 @@ RaceTrack fixes that. One URL, every series, your local times, your watchlist. T
 | | |
 |---|---|
 | **Dashboard** | Upcoming events across all series (lazy-loaded, capped per series) with live countdown |
-| **Full Calendar** | Complete 2026 season grouped by month, jump-to-today |
+| **Full Calendar** | Complete season grouped by month, jump-to-today |
 | **Series Pages** | Per-series schedule with season progress bar |
 | **Event Modal** | Full session breakdown with local times on click |
 | **Watchlist** | Star events you care about — stored locally, no account needed |

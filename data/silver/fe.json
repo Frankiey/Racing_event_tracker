@@ -633,5 +633,761 @@
     ],
     "dateStart": "2026-08-16",
     "dateEnd": "2026-08-16"
+  },
+  {
+    "id": "fe-2027-r01",
+    "seriesId": "fe",
+    "eventName": "Mexico City E-Prix",
+    "round": 1,
+    "circuit": {
+      "name": "Autódromo Hermanos Rodríguez",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "countryCode": "MX",
+      "lat": 19.4042,
+      "lng": -99.0907
+    },
+    "sessions": [
+      {
+        "type": "Practice 1",
+        "startTimeUTC": "2027-01-15T22:15:00Z",
+        "endTimeUTC": "2027-01-15T23:00:00Z"
+      },
+      {
+        "type": "Practice 2",
+        "startTimeUTC": "2027-01-16T13:30:00Z",
+        "endTimeUTC": "2027-01-16T14:15:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "2027-01-16T16:00:00Z",
+        "endTimeUTC": "2027-01-16T17:14:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "2027-01-16T21:05:00Z",
+        "endTimeUTC": "2027-01-16T22:00:00Z"
+      }
+    ],
+    "dateStart": "2027-01-15",
+    "dateEnd": "2027-01-16"
+  },
+  {
+    "id": "fe-2027-r02",
+    "seriesId": "fe",
+    "eventName": "Austin E-Prix",
+    "round": 2,
+    "circuit": {
+      "name": "Circuit of the Americas",
+      "city": "Austin",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 30.1328,
+      "lng": -97.6411
+    },
+    "sessions": [
+      {
+        "type": "Practice 1",
+        "startTimeUTC": "2027-02-05T22:15:00Z",
+        "endTimeUTC": "2027-02-05T23:00:00Z"
+      },
+      {
+        "type": "Practice 2",
+        "startTimeUTC": "2027-02-06T13:30:00Z",
+        "endTimeUTC": "2027-02-06T14:15:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "2027-02-06T16:00:00Z",
+        "endTimeUTC": "2027-02-06T17:10:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "2027-02-06T21:00:00Z",
+        "endTimeUTC": "2027-02-06T22:00:00Z"
+      }
+    ],
+    "dateStart": "2027-02-05",
+    "dateEnd": "2027-02-06"
+  },
+  {
+    "id": "fe-2027-r03",
+    "seriesId": "fe",
+    "eventName": "Miami E-Prix",
+    "round": 3,
+    "circuit": {
+      "name": "Miami International Autodrome",
+      "city": "Miami",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 25.9581,
+      "lng": -80.2389
+    },
+    "sessions": [
+      {
+        "type": "Practice 1",
+        "startTimeUTC": "2027-02-19T21:15:00Z",
+        "endTimeUTC": "2027-02-19T22:00:00Z"
+      },
+      {
+        "type": "Practice 2",
+        "startTimeUTC": "2027-02-20T12:30:00Z",
+        "endTimeUTC": "2027-02-20T13:15:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "2027-02-20T15:00:00Z",
+        "endTimeUTC": "2027-02-20T16:10:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "2027-02-20T20:00:00Z",
+        "endTimeUTC": "2027-02-20T21:00:00Z"
+      }
+    ],
+    "dateStart": "2027-02-19",
+    "dateEnd": "2027-02-20"
+  },
+  {
+    "id": "fe-2027-r04",
+    "seriesId": "fe",
+    "eventName": "São Paulo E-Prix",
+    "round": 4,
+    "circuit": {
+      "name": "São Paulo Street Circuit",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "countryCode": "BR",
+      "lat": -23.522,
+      "lng": -46.628,
+      "lengthKm": 2.933,
+      "lapRecord": {
+        "time": "1:12.239",
+        "driver": "Norman Nato",
+        "car": "Nissan e-4ORCE 05",
+        "year": 2025
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice 1",
+        "startTimeUTC": "2027-03-12T19:15:00Z",
+        "endTimeUTC": "2027-03-12T20:00:00Z"
+      },
+      {
+        "type": "Practice 2",
+        "startTimeUTC": "2027-03-13T10:30:00Z",
+        "endTimeUTC": "2027-03-13T11:15:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "2027-03-13T13:00:00Z",
+        "endTimeUTC": "2027-03-13T14:10:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "2027-03-13T18:00:00Z",
+        "endTimeUTC": "2027-03-13T19:00:00Z"
+      }
+    ],
+    "dateStart": "2027-03-12",
+    "dateEnd": "2027-03-13"
+  },
+  {
+    "id": "fe-2027-r05",
+    "seriesId": "fe",
+    "eventName": "Sanya E-Prix",
+    "round": 5,
+    "circuit": {
+      "name": "Sanya Street Circuit",
+      "city": "Sanya",
+      "country": "China",
+      "countryCode": "CN",
+      "lat": 18.355,
+      "lng": 109.7369,
+      "lengthKm": 2.52,
+      "lapRecord": {
+        "time": "1:08.455",
+        "driver": "Nyck de Vries",
+        "car": "Mahindra M12Electro",
+        "year": 2026
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-04-03",
+    "dateEnd": "2027-04-03"
+  },
+  {
+    "id": "fe-2027-r06",
+    "seriesId": "fe",
+    "eventName": "Jeddah E-Prix",
+    "round": 6,
+    "circuit": {
+      "name": "Jeddah Corniche Circuit",
+      "city": "Jeddah",
+      "country": "Saudi Arabia",
+      "countryCode": "SA",
+      "lat": 21.5169,
+      "lng": 39.1364,
+      "lengthKm": 3.001,
+      "lapRecord": {
+        "time": "1:15.653",
+        "driver": "Jake Dennis",
+        "car": "Porsche 99X Electric",
+        "year": 2026
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-04-16",
+    "dateEnd": "2027-04-16"
+  },
+  {
+    "id": "fe-2027-r07",
+    "seriesId": "fe",
+    "eventName": "Jeddah E-Prix II",
+    "round": 7,
+    "circuit": {
+      "name": "Jeddah Corniche Circuit",
+      "city": "Jeddah",
+      "country": "Saudi Arabia",
+      "countryCode": "SA",
+      "lat": 21.5169,
+      "lng": 39.1364,
+      "lengthKm": 3.001,
+      "lapRecord": {
+        "time": "1:15.653",
+        "driver": "Jake Dennis",
+        "car": "Porsche 99X Electric",
+        "year": 2026
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-04-17",
+    "dateEnd": "2027-04-17"
+  },
+  {
+    "id": "fe-2027-r08",
+    "seriesId": "fe",
+    "eventName": "Monaco E-Prix",
+    "round": 8,
+    "circuit": {
+      "name": "Circuit de Monaco",
+      "city": "Monte Carlo",
+      "country": "Monaco",
+      "countryCode": "MC",
+      "lat": 43.7347,
+      "lng": 7.4206,
+      "lengthKm": 3.337,
+      "lapRecord": {
+        "time": "1:12.909",
+        "driver": "Lewis Hamilton",
+        "car": "Mercedes-AMG F1 W12 E Performance",
+        "year": 2021
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "2027-05-01T05:30:00Z",
+        "endTimeUTC": "2027-05-01T06:15:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "2027-05-01T08:00:00Z",
+        "endTimeUTC": "2027-05-01T09:10:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "2027-05-01T13:00:00Z",
+        "endTimeUTC": "2027-05-01T14:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-01",
+    "dateEnd": "2027-05-01"
+  },
+  {
+    "id": "fe-2027-r09",
+    "seriesId": "fe",
+    "eventName": "Monaco E-Prix II",
+    "round": 9,
+    "circuit": {
+      "name": "Circuit de Monaco",
+      "city": "Monte Carlo",
+      "country": "Monaco",
+      "countryCode": "MC",
+      "lat": 43.7347,
+      "lng": 7.4206,
+      "lengthKm": 3.337,
+      "lapRecord": {
+        "time": "1:12.909",
+        "driver": "Lewis Hamilton",
+        "car": "Mercedes-AMG F1 W12 E Performance",
+        "year": 2021
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z",
+        "endTimeUTC": "2027-05-02T06:15:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z",
+        "endTimeUTC": "2027-05-02T09:10:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-02",
+    "dateEnd": "2027-05-02"
+  },
+  {
+    "id": "fe-2027-r10",
+    "seriesId": "fe",
+    "eventName": "Berlin E-Prix",
+    "round": 10,
+    "circuit": {
+      "name": "Tempelhof Airport Street Circuit",
+      "city": "Berlin",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 52.4727,
+      "lng": 13.4039,
+      "lengthKm": 2.343,
+      "lapRecord": {
+        "time": "0:58.648",
+        "driver": "Pascal Wehrlein",
+        "car": "Porsche 99X Electric",
+        "year": 2026
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-08",
+    "dateEnd": "2027-05-08"
+  },
+  {
+    "id": "fe-2027-r11",
+    "seriesId": "fe",
+    "eventName": "Berlin E-Prix II",
+    "round": 11,
+    "circuit": {
+      "name": "Tempelhof Airport Street Circuit",
+      "city": "Berlin",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 52.4727,
+      "lng": 13.4039,
+      "lengthKm": 2.343,
+      "lapRecord": {
+        "time": "0:58.648",
+        "driver": "Pascal Wehrlein",
+        "car": "Porsche 99X Electric",
+        "year": 2026
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-09",
+    "dateEnd": "2027-05-09"
+  },
+  {
+    "id": "fe-2027-r12",
+    "seriesId": "fe",
+    "eventName": "British E-Prix",
+    "round": 12,
+    "circuit": {
+      "name": "Brands Hatch",
+      "city": "West Kingsdown",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 51.3569,
+      "lng": 0.2631
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-29",
+    "dateEnd": "2027-05-29"
+  },
+  {
+    "id": "fe-2027-r13",
+    "seriesId": "fe",
+    "eventName": "British E-Prix II",
+    "round": 13,
+    "circuit": {
+      "name": "Brands Hatch",
+      "city": "West Kingsdown",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 51.3569,
+      "lng": 0.2631
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-30",
+    "dateEnd": "2027-05-30"
+  },
+  {
+    "id": "fe-2027-r14",
+    "seriesId": "fe",
+    "eventName": "Zandvoort E-Prix",
+    "round": 14,
+    "circuit": {
+      "name": "Circuit Zandvoort",
+      "city": "Zandvoort",
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "lat": 52.3888,
+      "lng": 4.5409
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-18"
+  },
+  {
+    "id": "fe-2027-r15",
+    "seriesId": "fe",
+    "eventName": "Zandvoort E-Prix II",
+    "round": 15,
+    "circuit": {
+      "name": "Circuit Zandvoort",
+      "city": "Zandvoort",
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "lat": 52.3888,
+      "lng": 4.5409
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-06-19",
+    "dateEnd": "2027-06-19"
+  },
+  {
+    "id": "fe-2027-r16",
+    "seriesId": "fe",
+    "eventName": "Madrid E-Prix",
+    "round": 16,
+    "circuit": {
+      "name": "Circuito del Jarama",
+      "city": "San Sebastián de los Reyes",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 40.6172,
+      "lng": -3.5856
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "2027-06-26T07:30:00Z",
+        "endTimeUTC": "2027-06-26T08:15:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "2027-06-26T10:00:00Z",
+        "endTimeUTC": "2027-06-26T11:10:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "2027-06-26T15:00:00Z",
+        "endTimeUTC": "2027-06-26T16:00:00Z"
+      }
+    ],
+    "dateStart": "2027-06-26",
+    "dateEnd": "2027-06-26"
+  },
+  {
+    "id": "fe-2027-r17",
+    "seriesId": "fe",
+    "eventName": "Madrid E-Prix II",
+    "round": 17,
+    "circuit": {
+      "name": "Circuito del Jarama",
+      "city": "San Sebastián de los Reyes",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 40.6172,
+      "lng": -3.5856
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z",
+        "endTimeUTC": "2027-06-27T08:15:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z",
+        "endTimeUTC": "2027-06-27T11:10:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-06-27",
+    "dateEnd": "2027-06-27"
+  },
+  {
+    "id": "fe-2027-r18",
+    "seriesId": "fe",
+    "eventName": "Shanghai E-Prix",
+    "round": 18,
+    "circuit": {
+      "name": "Shanghai International Circuit",
+      "city": "Shanghai",
+      "country": "China",
+      "countryCode": "CN",
+      "lat": 31.3389,
+      "lng": 121.22,
+      "lengthKm": 3.051,
+      "lapRecord": {
+        "time": "1:10.564",
+        "driver": "Nick Cassidy",
+        "car": "Jaguar I-Type 7",
+        "year": 2025
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-07-10",
+    "dateEnd": "2027-07-10"
+  },
+  {
+    "id": "fe-2027-r19",
+    "seriesId": "fe",
+    "eventName": "Shanghai E-Prix II",
+    "round": 19,
+    "circuit": {
+      "name": "Shanghai International Circuit",
+      "city": "Shanghai",
+      "country": "China",
+      "countryCode": "CN",
+      "lat": 31.3389,
+      "lng": 121.22,
+      "lengthKm": 3.051,
+      "lapRecord": {
+        "time": "1:10.564",
+        "driver": "Nick Cassidy",
+        "car": "Jaguar I-Type 7",
+        "year": 2025
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-07-11",
+    "dateEnd": "2027-07-11"
+  },
+  {
+    "id": "fe-2027-r20",
+    "seriesId": "fe",
+    "eventName": "Tokyo E-Prix",
+    "round": 20,
+    "circuit": {
+      "name": "Tokyo Street Circuit",
+      "city": "Tokyo",
+      "country": "Japan",
+      "countryCode": "JP",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "lengthKm": 2.575,
+      "lapRecord": {
+        "time": "1:13.251",
+        "driver": "Dan Ticktum",
+        "car": "Porsche 99X Electric",
+        "year": 2026
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-07-24",
+    "dateEnd": "2027-07-24"
+  },
+  {
+    "id": "fe-2027-r21",
+    "seriesId": "fe",
+    "eventName": "Tokyo E-Prix II",
+    "round": 21,
+    "circuit": {
+      "name": "Tokyo Street Circuit",
+      "city": "Tokyo",
+      "country": "Japan",
+      "countryCode": "JP",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "lengthKm": 2.575,
+      "lapRecord": {
+        "time": "1:13.251",
+        "driver": "Dan Ticktum",
+        "car": "Porsche 99X Electric",
+        "year": 2026
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-07-25",
+    "dateEnd": "2027-07-25"
   }
 ]

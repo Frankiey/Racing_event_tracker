@@ -4,9 +4,11 @@ from pipeline.config import SEASON_YEAR
 from pipeline.session_taxonomy import get_session_type_map
 
 from .common import (
+    PLACEHOLDER_TIME,
     build_circuit,
     build_event,
     build_mapped_sessions,
+    build_single_session,
     convert_sessions_from_local_time,
     derive_event_dates,
     realign_sessions_to_event_start,
@@ -20,9 +22,8 @@ _SERIES_LABELS = {
 }
 
 
-def transform(bronze_events: list, series_id: str) -> list[dict]:
+def transform(bronze_events: list, series_id: str, year: int = SEASON_YEAR) -> list[dict]:
     """Transform Pulselive support-class events into silver-layer format."""
-    year = SEASON_YEAR
     label = _SERIES_LABELS[series_id]
     events: list[dict] = []
 
@@ -33,7 +34,7 @@ def transform(bronze_events: list, series_id: str) -> list[dict]:
             convert_sessions_from_local_time(raw_sessions, country_code),
             _SESSION_TYPES,
             number_repeats=True,
-        )
+        ) or build_single_session(PLACEHOLDER_TIME)  # timetable not published yet
 
         sessions = realign_sessions_to_event_start(sessions, event.get("date_start", ""), country_code, event.get("status"))
 

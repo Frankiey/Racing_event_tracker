@@ -298,5 +298,305 @@
     ],
     "dateStart": "2026-10-16",
     "dateEnd": "2026-10-18"
+  },
+  {
+    "id": "wsbk-2027-r01",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Phillip Island",
+    "round": 1,
+    "circuit": {
+      "name": "Phillip Island Circuit",
+      "city": "Phillip Island",
+      "country": "Australia",
+      "countryCode": "AU",
+      "lat": -38.7597,
+      "lng": 145.5715
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-02-19",
+    "dateEnd": "2027-02-21"
+  },
+  {
+    "id": "wsbk-2027-r02",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Portimão",
+    "round": 2,
+    "circuit": {
+      "name": "Autodromo Internacional do Algarve",
+      "city": "Portimão",
+      "country": "Portugal",
+      "countryCode": "PT",
+      "lat": 37.2314,
+      "lng": -8.5003
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-03-19",
+    "dateEnd": "2027-03-21"
+  },
+  {
+    "id": "wsbk-2027-r03",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Valencia",
+    "round": 3,
+    "circuit": {
+      "name": "Circuit Ricardo Tormo",
+      "city": "Cheste",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 39.4886,
+      "lng": -0.6268
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-04-02",
+    "dateEnd": "2027-04-04"
+  },
+  {
+    "id": "wsbk-2027-r04",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Assen",
+    "round": 4,
+    "circuit": {
+      "name": "TT Circuit Assen",
+      "city": "Assen",
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "lat": 52.9622,
+      "lng": 6.5244
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-04-16",
+    "dateEnd": "2027-04-18"
+  },
+  {
+    "id": "wsbk-2027-r05",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Aragón",
+    "round": 5,
+    "circuit": {
+      "name": "MotorLand Aragón",
+      "city": "Alcañiz",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 41.1274,
+      "lng": -0.2519
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-05-21",
+    "dateEnd": "2027-05-23"
+  },
+  {
+    "id": "wsbk-2027-r06",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Most",
+    "round": 6,
+    "circuit": {
+      "name": "Autodrom Most",
+      "city": "Most",
+      "country": "Czech Republic",
+      "countryCode": "CZ",
+      "lat": 50.5225,
+      "lng": 13.6006
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-06-04",
+    "dateEnd": "2027-06-06"
+  },
+  {
+    "id": "wsbk-2027-r07",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Misano",
+    "round": 7,
+    "circuit": {
+      "name": "Misano World Circuit Marco Simoncelli",
+      "city": "Misano Adriatico",
+      "country": "Italy",
+      "countryCode": "IT",
+      "lat": 43.9647,
+      "lng": 12.6839
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-06-18",
+    "dateEnd": "2027-06-20"
+  },
+  {
+    "id": "wsbk-2027-r08",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Donington Park",
+    "round": 8,
+    "circuit": {
+      "name": "Donington Park",
+      "city": "Castle Donington",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 52.8302,
+      "lng": -1.3751
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-07-09",
+    "dateEnd": "2027-07-11"
+  },
+  {
+    "id": "wsbk-2027-r09",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Magny-Cours",
+    "round": 9,
+    "circuit": {
+      "name": "Circuit de Nevers Magny-Cours",
+      "city": "Magny-Cours",
+      "country": "France",
+      "countryCode": "FR",
+      "lat": 46.8642,
+      "lng": 3.1636
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-09-03",
+    "dateEnd": "2027-09-05"
+  },
+  {
+    "id": "wsbk-2027-r10",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Cremona",
+    "round": 10,
+    "circuit": {
+      "name": "Cremona Circuit",
+      "city": "Cremona",
+      "country": "Italy",
+      "countryCode": "IT",
+      "lat": 45.1333,
+      "lng": 10.0261
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-09-24",
+    "dateEnd": "2027-09-26"
+  },
+  {
+    "id": "wsbk-2027-r11",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Estoril",
+    "round": 11,
+    "circuit": {
+      "name": "Circuito do Estoril",
+      "city": "Estoril",
+      "country": "Portugal",
+      "countryCode": "PT",
+      "lat": 38.7506,
+      "lng": -9.3937
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-10-15",
+    "dateEnd": "2027-10-17"
+  },
+  {
+    "id": "wsbk-2027-r12",
+    "seriesId": "wsbk",
+    "eventName": "WorldSBK Shanghai",
+    "round": 12,
+    "circuit": {
+      "name": "Shanghai International Circuit",
+      "city": "Shanghai",
+      "country": "China",
+      "countryCode": "CN",
+      "lat": 31.3389,
+      "lng": 121.2197
+    },
+    "sessions": [
+      { "type": "Practice 1",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Practice 2",     "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole",      "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole Race", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2",         "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-10-29",
+    "dateEnd": "2027-10-31"
   }
 ]

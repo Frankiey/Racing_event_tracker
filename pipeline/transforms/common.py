@@ -7,6 +7,17 @@ from zoneinfo import ZoneInfo
 from pipeline.utils import to_date, to_iso
 
 
+# "Date known, time to be confirmed": the UI shows these as TBC and never counts down to them.
+PLACEHOLDER_TIME = "1900-01-01T00:00:00Z"
+
+
+def season_of(event: dict) -> str:
+    """Season from the event id ("fe-2027-r01" -> "2027"). Not dateStart: Formula E's
+    2026-27 season starts in the calendar year before."""
+    parts = (event.get("id") or "").split("-")
+    return parts[1] if len(parts) > 1 else ""
+
+
 COUNTRY_TIMEZONES = {
     "AR": "America/Argentina/Buenos_Aires",
     "AT": "Europe/Vienna",
@@ -146,6 +157,8 @@ def local_time_to_utc(dt_str: str, timezone_name: str) -> str:
     except ValueError:
         return dt_str
 
+    if local_time.tzinfo:  # carries a real offset ("+0700"): trust it over the country default
+        return local_time.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     return local_time.replace(tzinfo=ZoneInfo(timezone_name)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 

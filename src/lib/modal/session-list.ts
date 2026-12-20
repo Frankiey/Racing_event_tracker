@@ -67,7 +67,7 @@ export function renderModalSessionViewModel(event: RaceEvent, accentColor: strin
       ${event.circuit.city ? `<span class="text-zinc-600">·</span><span>${escapeHtml(event.circuit.city)}</span>` : ''}
       ${event.circuit.country ? `<span class="text-zinc-600">·</span><span>${escapeHtml(event.circuit.country)}</span>` : ''}
     `,
-    sessionsHtml,
+    sessionsHtml: sessionsHtml || '<p class="py-3 text-sm text-zinc-500">Session times to be confirmed</p>',
     isPastEvent: isPastEvent(event.dateEnd, event.sessions),
   };
 }

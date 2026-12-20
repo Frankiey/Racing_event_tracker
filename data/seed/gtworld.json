@@ -265,5 +265,272 @@
     ],
     "dateStart": "2026-10-17",
     "dateEnd": "2026-10-18"
+  },
+  {
+    "id": "gtworld-2027-r01",
+    "seriesId": "gtworld",
+    "eventName": "GT World Circuit Paul Ricard",
+    "round": 1,
+    "circuit": {
+      "name": "Circuit Paul Ricard",
+      "city": "Le Castellet",
+      "country": "France",
+      "countryCode": "FR",
+      "lat": 43.2506,
+      "lng": 5.7917,
+      "lengthKm": 5.842,
+      "lapRecord": { "time": "1:32.740", "driver": "Sebastian Vettel", "car": "Ferrari SF90", "year": 2019 }
+    },
+    "sessions": [
+      { "type": "Free Practice 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Free Practice 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 3", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race", "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-04-15",
+    "dateEnd": "2027-04-18"
+  },
+  {
+    "id": "gtworld-2027-r02",
+    "seriesId": "gtworld",
+    "eventName": "GT World Brands Hatch",
+    "round": 2,
+    "circuit": {
+      "name": "Brands Hatch",
+      "city": "West Kingsdown",
+      "country": "Great Britain",
+      "countryCode": "GB",
+      "lat": 51.3569,
+      "lng": 0.2631,
+      "lengthKm": 3.916,
+      "lapRecord": { "time": "1:12.276", "driver": "Adam Carroll", "car": "A1GP Ferrari", "year": 2009 }
+    },
+    "sessions": [
+      { "type": "Free Practice 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Free Practice 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2", "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-05-01",
+    "dateEnd": "2027-05-02"
+  },
+  {
+    "id": "gtworld-2027-r03",
+    "seriesId": "gtworld",
+    "eventName": "GT World Imola",
+    "round": 3,
+    "circuit": {
+      "name": "Autodromo Enzo e Dino Ferrari",
+      "city": "Imola",
+      "country": "Italy",
+      "countryCode": "IT",
+      "lat": 44.3439,
+      "lng": 11.7167,
+      "lengthKm": 4.909,
+      "lapRecord": { "time": "1:15.484", "driver": "Lewis Hamilton", "car": "Mercedes-AMG F1 W11 EQ Performance", "year": 2020 }
+    },
+    "sessions": [
+      { "type": "Free Practice 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Free Practice 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race", "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-05-21",
+    "dateEnd": "2027-05-23"
+  },
+  {
+    "id": "gtworld-2027-r04",
+    "seriesId": "gtworld",
+    "eventName": "GT World 24 Hours of Spa",
+    "round": 4,
+    "circuit": {
+      "name": "Circuit de Spa-Francorchamps",
+      "city": "Stavelot",
+      "country": "Belgium",
+      "countryCode": "BE",
+      "lat": 50.4372,
+      "lng": 5.9714,
+      "lengthKm": 7.004,
+      "lapRecord": { "time": "1:44.701", "driver": "Sergio Pérez", "car": "Red Bull Racing RB20", "year": 2024 }
+    },
+    "sessions": [
+      { "type": "Free Practice 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Free Practice 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 3", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 4", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Combined Qualifying", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Night Practice", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superpole", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Warm Up", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race", "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-06-24",
+    "dateEnd": "2027-06-27"
+  },
+  {
+    "id": "gtworld-2027-r05",
+    "seriesId": "gtworld",
+    "eventName": "GT World Misano",
+    "round": 5,
+    "circuit": {
+      "name": "Misano World Circuit Marco Simoncelli",
+      "city": "Misano Adriatico",
+      "country": "Italy",
+      "countryCode": "IT",
+      "lat": 43.9628,
+      "lng": 12.6836,
+      "lengthKm": 4.226,
+      "lapRecord": { "time": "1:20.042", "driver": "Haralds Šlēgelmilhs", "car": "Dallara T12 (BOSS GP/Formula Renault 3.5)", "year": 2024 }
+    },
+    "sessions": [
+      { "type": "Free Practice 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Free Practice 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1 - Group A", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1 - Group B", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2 - Group A", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2 - Group B", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2", "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-07-16",
+    "dateEnd": "2027-07-18"
+  },
+  {
+    "id": "gtworld-2027-r06",
+    "seriesId": "gtworld",
+    "eventName": "GT World Magny-Cours",
+    "round": 6,
+    "circuit": {
+      "name": "Circuit de Nevers Magny-Cours",
+      "city": "Magny-Cours",
+      "country": "France",
+      "countryCode": "FR",
+      "lat": 46.8642,
+      "lng": 3.1636,
+      "lengthKm": 4.411,
+      "lapRecord": { "time": "1:15.377", "driver": "Michael Schumacher", "car": "Ferrari F2004", "year": 2004 }
+    },
+    "sessions": [
+      { "type": "Free Practice 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Free Practice 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1 - Group A", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1 - Group B", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2 - Group A", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2 - Group B", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2", "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-07-30",
+    "dateEnd": "2027-08-01"
+  },
+  {
+    "id": "gtworld-2027-r07",
+    "seriesId": "gtworld",
+    "eventName": "GT World Nürburgring",
+    "round": 7,
+    "circuit": {
+      "name": "Nürburgring GP-Strecke",
+      "city": "Nürburg",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 50.3356,
+      "lng": 6.9475,
+      "lengthKm": 5.148,
+      "lapRecord": { "time": "1:28.139", "driver": "Max Verstappen", "car": "Red Bull Racing RB16", "year": 2020 }
+    },
+    "sessions": [
+      { "type": "Free Practice 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Free Practice 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race", "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-08-27",
+    "dateEnd": "2027-08-29"
+  },
+  {
+    "id": "gtworld-2027-r08",
+    "seriesId": "gtworld",
+    "eventName": "GT World Zandvoort",
+    "round": 8,
+    "circuit": {
+      "name": "Circuit Zandvoort",
+      "city": "Zandvoort",
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "lat": 52.3888,
+      "lng": 4.5409,
+      "lengthKm": 4.259,
+      "lapRecord": { "time": "1:11.097", "driver": "Lewis Hamilton", "car": "Mercedes-AMG F1 W12 E Performance", "year": 2021 }
+    },
+    "sessions": [
+      { "type": "Free Practice 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Free Practice 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1 - Group A", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1 - Group B", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2 - Group A", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2 - Group B", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2", "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-09-17",
+    "dateEnd": "2027-09-19"
+  },
+  {
+    "id": "gtworld-2027-r09",
+    "seriesId": "gtworld",
+    "eventName": "GT World Hungaroring",
+    "round": 9,
+    "circuit": {
+      "name": "Hungaroring",
+      "city": "Budapest",
+      "country": "Hungary",
+      "countryCode": "HU",
+      "lat": 47.5789,
+      "lng": 19.2486,
+      "lengthKm": 4.381,
+      "lapRecord": { "time": "1:16.627", "driver": "Lewis Hamilton", "car": "Mercedes-AMG F1 W11 EQ Performance", "year": 2020 }
+    },
+    "sessions": [
+      { "type": "Free Practice 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Free Practice 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1 - Group A", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 1 - Group B", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2 - Group A", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2 - Group B", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race 2", "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-10-01",
+    "dateEnd": "2027-10-03"
+  },
+  {
+    "id": "gtworld-2027-r10",
+    "seriesId": "gtworld",
+    "eventName": "GT World Barcelona",
+    "round": 10,
+    "circuit": {
+      "name": "Circuit de Barcelona-Catalunya",
+      "city": "Montmeló",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 41.57,
+      "lng": 2.2611,
+      "lengthKm": 4.657,
+      "lapRecord": { "time": "1:15.743", "driver": "Oscar Piastri", "car": "McLaren MCL39", "year": 2025 }
+    },
+    "sessions": [
+      { "type": "Free Practice 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Free Practice 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Race", "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-10-22",
+    "dateEnd": "2027-10-24"
   }
 ]

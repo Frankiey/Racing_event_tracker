@@ -360,5 +360,387 @@
     ],
     "dateStart": "2026-09-11",
     "dateEnd": "2026-09-13"
+  },
+  {
+    "id": "f3-2027-r01",
+    "seriesId": "f3",
+    "eventName": "Bahrain",
+    "round": 1,
+    "circuit": {
+      "name": "Bahrain International Circuit",
+      "city": "Sakhir",
+      "country": "Bahrain",
+      "countryCode": "BH",
+      "lat": 26.0325,
+      "lng": 50.5106
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Sprint Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Feature Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-03-12",
+    "dateEnd": "2027-03-14"
+  },
+  {
+    "id": "f3-2027-r02",
+    "seriesId": "f3",
+    "eventName": "Saudi Arabia",
+    "round": 2,
+    "circuit": {
+      "name": "Jeddah Corniche Circuit",
+      "city": "Jeddah",
+      "country": "Saudi Arabia",
+      "countryCode": "SA",
+      "lat": 21.6319,
+      "lng": 39.1044
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Sprint Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Feature Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-03-19",
+    "dateEnd": "2027-03-21"
+  },
+  {
+    "id": "f3-2027-r03",
+    "seriesId": "f3",
+    "eventName": "Australia",
+    "round": 3,
+    "circuit": {
+      "name": "Albert Park Circuit",
+      "city": "Melbourne",
+      "country": "Australia",
+      "countryCode": "AU",
+      "lat": -37.8497,
+      "lng": 144.968,
+      "lengthKm": 5.278,
+      "lapRecord": {
+        "time": "1:19.813",
+        "driver": "Charles Leclerc",
+        "car": "Ferrari SF-24",
+        "year": 2024
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Sprint Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Feature Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-04-02",
+    "dateEnd": "2027-04-04"
+  },
+  {
+    "id": "f3-2027-r04",
+    "seriesId": "f3",
+    "eventName": "Canada",
+    "round": 4,
+    "circuit": {
+      "name": "Circuit Gilles Villeneuve",
+      "city": "Montreal",
+      "country": "Canada",
+      "countryCode": "CA",
+      "lat": 45.5,
+      "lng": -73.5228,
+      "lengthKm": 4.361,
+      "lapRecord": {
+        "time": "1:13.078",
+        "driver": "Valtteri Bottas",
+        "car": "Mercedes-AMG F1 W10 EQ Power+",
+        "year": 2019
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Sprint Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Feature Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-20",
+    "dateEnd": "2027-05-23"
+  },
+  {
+    "id": "f3-2027-r05",
+    "seriesId": "f3",
+    "eventName": "Monaco",
+    "round": 5,
+    "circuit": {
+      "name": "Circuit de Monaco",
+      "city": "Monte Carlo",
+      "country": "Monaco",
+      "countryCode": "MC",
+      "lat": 43.7347,
+      "lng": 7.4206,
+      "lengthKm": 3.337,
+      "lapRecord": {
+        "time": "1:12.909",
+        "driver": "Lewis Hamilton",
+        "car": "Mercedes-AMG F1 W12 E Performance",
+        "year": 2021
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Sprint Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Feature Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-06-03",
+    "dateEnd": "2027-06-06"
+  },
+  {
+    "id": "f3-2027-r06",
+    "seriesId": "f3",
+    "eventName": "Great Britain",
+    "round": 6,
+    "circuit": {
+      "name": "Silverstone Circuit",
+      "city": "Silverstone",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 52.0786,
+      "lng": -1.0169,
+      "lengthKm": 5.891,
+      "lapRecord": {
+        "time": "1:27.097",
+        "driver": "Max Verstappen",
+        "car": "Red Bull RB16",
+        "year": 2020
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Sprint Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Feature Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-07-02",
+    "dateEnd": "2027-07-04"
+  },
+  {
+    "id": "f3-2027-r07",
+    "seriesId": "f3",
+    "eventName": "Austria",
+    "round": 7,
+    "circuit": {
+      "name": "Red Bull Ring",
+      "city": "Spielberg",
+      "country": "Austria",
+      "countryCode": "AT",
+      "lat": 47.2197,
+      "lng": 14.7647,
+      "lengthKm": 4.326,
+      "lapRecord": {
+        "time": "1:07.924",
+        "driver": "Oscar Piastri",
+        "car": "McLaren MCL39",
+        "year": 2025
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Sprint Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Feature Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-07-09",
+    "dateEnd": "2027-07-11"
+  },
+  {
+    "id": "f3-2027-r08",
+    "seriesId": "f3",
+    "eventName": "Italy",
+    "round": 8,
+    "circuit": {
+      "name": "Autodromo Nazionale Monza",
+      "city": "Monza",
+      "country": "Italy",
+      "countryCode": "IT",
+      "lat": 45.6156,
+      "lng": 9.2811,
+      "lengthKm": 5.793,
+      "lapRecord": {
+        "time": "1:20.901",
+        "driver": "Lando Norris",
+        "car": "McLaren MCL39",
+        "year": 2025
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Sprint Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Feature Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-09-03",
+    "dateEnd": "2027-09-05"
+  },
+  {
+    "id": "f3-2027-r09",
+    "seriesId": "f3",
+    "eventName": "Madrid",
+    "round": 9,
+    "circuit": {
+      "name": "Madring",
+      "city": "Madrid",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 40.4653,
+      "lng": -3.6153
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Sprint Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Feature Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-09-10",
+    "dateEnd": "2027-09-12"
+  },
+  {
+    "id": "f3-2027-r10",
+    "seriesId": "f3",
+    "eventName": "Turkey",
+    "round": 10,
+    "circuit": {
+      "name": "Istanbul Park",
+      "city": "Istanbul",
+      "country": "Turkey",
+      "countryCode": "TR",
+      "lat": 40.9517,
+      "lng": 29.405
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Sprint Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Feature Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-10-01",
+    "dateEnd": "2027-10-03"
   }
 ]

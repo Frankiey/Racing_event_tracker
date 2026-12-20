@@ -6,7 +6,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from pipeline.config import SILVER_DIR, GOLD_DIR, SEED_DIR, SERIES_IDS
-from pipeline.transforms.common import local_date_from_utc
+from pipeline.transforms.common import local_date_from_utc, season_of
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ISO_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
@@ -115,13 +115,14 @@ def validate_series_calendar(events: list, name: str) -> list[str]:
     """
     errors: list[str] = []
 
-    by_series: dict[str, list[dict]] = {}
+    # Per season: a seed file can hold this year's and next year's calendar.
+    by_series: dict[tuple[str, str], list[dict]] = {}
     for event in events:
         if isinstance(event, dict) and event.get("seriesId"):
-            by_series.setdefault(event["seriesId"], []).append(event)
+            by_series.setdefault((event["seriesId"], season_of(event)), []).append(event)
 
-    for sid, rounds in by_series.items():
-        prefix = f"{name}[{sid}]"
+    for (sid, season), rounds in by_series.items():
+        prefix = f"{name}[{sid} {season}]"
 
         # Round numbers should be unique and contiguous from 1.
         numbers = [e.get("round") for e in rounds if isinstance(e.get("round"), int)]

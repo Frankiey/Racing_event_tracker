@@ -61,18 +61,17 @@ class UpcomingIntegrityTests(unittest.TestCase):
                 f"No upcoming events found for series '{series}'",
             )
 
-    def test_no_placeholder_times_on_upcoming_sessions(self):
-        """No upcoming event should have a placeholder session time (year 1900)."""
+    def test_placeholder_times_are_all_or_nothing(self):
+        """Unpublished timetable: every session is TBC (year 1900). A mix means a missed session."""
         bad = []
         for ev in self.events:
-            for session in ev.get("sessions", []):
-                utc = session.get("startTimeUTC", "")
-                if utc.startswith("1900-"):
-                    bad.append((ev["id"], session["type"], utc))
+            tbc = [s["startTimeUTC"].startswith("1900-") for s in ev.get("sessions", [])]
+            if any(tbc) and not all(tbc):
+                bad.append(ev["id"])
         self.assertEqual(
             bad,
             [],
-            f"Upcoming events with placeholder session times: {bad}",
+            f"Upcoming events mixing real and placeholder times: {bad}",
         )
 
     def test_event_count_matches_metadata(self):

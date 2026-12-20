@@ -37,10 +37,16 @@ class TestVerifyDates(unittest.TestCase):
 
     def test_placeholder_time_flagged_only_when_upcoming(self):
         upcoming = [
-            _event("e1", 1, "2026-07-01", "2026-07-02", [
+            _event("e1", 1, "2026-06-10", "2026-06-11", [
                 {"type": "Race", "startTimeUTC": "1900-01-01T00:00:00Z"},
             ])
         ]
+        far_off = [
+            _event("e1", 1, "2026-09-01", "2026-09-02", [
+                {"type": "Race", "startTimeUTC": "1900-01-01T00:00:00Z"},
+            ])
+        ]
+        self.assertEqual(check_events(far_off, "test.json", today="2026-06-01"), [])
         past = [
             _event("e1", 1, "2026-01-01", "2026-01-02", [
                 {"type": "Race", "startTimeUTC": "1900-01-01T00:00:00Z"},

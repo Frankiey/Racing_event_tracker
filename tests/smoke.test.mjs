@@ -98,7 +98,8 @@ console.log('\n📅 Calendar (/calendar)...');
 const calendarHtml = readFileSync(resolve(DIST, 'calendar/index.html'), 'utf-8');
 const calendarEvents = extractJsonScript(calendarHtml, 'all-events-data') ?? [];
 
-assert(calendarHtml.includes('2026 Calendar'), 'Contains calendar title');
+const { season } = JSON.parse(readFileSync(resolve(ROOT, 'data/gold/calendar.json'), 'utf-8'));
+assert(calendarHtml.includes(`${season} Calendar`), `Contains calendar title for ${season}`);
 assert(calendarHtml.includes('id="cal-filter"'), 'Contains calendar filter container');
 assert(calendarHtml.includes('id="cal-grid"'), 'Contains calendar grid');
 assert(calendarHtml.includes('Season Activity'), 'Contains season activity heatmap');

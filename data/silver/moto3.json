@@ -926,5 +926,509 @@
     ],
     "dateStart": "2026-11-27",
     "dateEnd": "2026-11-29"
+  },
+  {
+    "id": "moto3-2027-r01",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Thailand",
+    "round": 1,
+    "circuit": {
+      "name": "Chang International Circuit",
+      "city": "Buriram",
+      "country": "Thailand",
+      "countryCode": "TH",
+      "lat": 14.9618,
+      "lng": 103.0851
+    },
+    "sessions": [
+      {
+        "type": "FP1",
+        "startTimeUTC": "2027-03-05T03:15:00Z"
+      },
+      {
+        "type": "FP2",
+        "startTimeUTC": "2027-03-05T06:30:00Z"
+      },
+      {
+        "type": "FP3",
+        "startTimeUTC": "2027-03-06T03:00:00Z"
+      },
+      {
+        "type": "Q1",
+        "startTimeUTC": "2027-03-06T06:45:00Z"
+      },
+      {
+        "type": "Q2",
+        "startTimeUTC": "2027-03-06T07:10:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "2027-03-07T05:00:00Z"
+      }
+    ],
+    "dateStart": "2027-03-05",
+    "dateEnd": "2027-03-07"
+  },
+  {
+    "id": "moto3-2027-r02",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Qatar",
+    "round": 2,
+    "circuit": {
+      "name": "Lusail International Circuit",
+      "city": "Lusail",
+      "country": "Qatar",
+      "countryCode": "QA",
+      "lat": 25.49,
+      "lng": 51.4542
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-03-12",
+    "dateEnd": "2027-03-14"
+  },
+  {
+    "id": "moto3-2027-r03",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Brazil",
+    "round": 3,
+    "circuit": {
+      "name": "Autódromo Internacional de Goiânia – Ayrton Senna",
+      "city": "Goiânia",
+      "country": "Brazil",
+      "countryCode": "BR",
+      "lat": -16.7186,
+      "lng": -49.2456
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-04-02",
+    "dateEnd": "2027-04-04"
+  },
+  {
+    "id": "moto3-2027-r04",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Argentina",
+    "round": 4,
+    "circuit": {
+      "name": "Autódromo Oscar y Juan Gálvez",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "lat": -34.6943,
+      "lng": -58.4593
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-04-09",
+    "dateEnd": "2027-04-11"
+  },
+  {
+    "id": "moto3-2027-r05",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of The United States",
+    "round": 5,
+    "circuit": {
+      "name": "Circuit Of The Americas",
+      "city": "Austin",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 30.1328,
+      "lng": -97.6411
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-04-23",
+    "dateEnd": "2027-04-25"
+  },
+  {
+    "id": "moto3-2027-r06",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Spain",
+    "round": 6,
+    "circuit": {
+      "name": "Circuito de Jerez - Ángel Nieto",
+      "city": "Jerez de la Frontera",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 36.7083,
+      "lng": -6.034
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-07",
+    "dateEnd": "2027-05-09"
+  },
+  {
+    "id": "moto3-2027-r07",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of France",
+    "round": 7,
+    "circuit": {
+      "name": "Le Mans",
+      "city": "Le Mans",
+      "country": "France",
+      "countryCode": "FR",
+      "lat": 47.956,
+      "lng": 0.2075
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-14",
+    "dateEnd": "2027-05-16"
+  },
+  {
+    "id": "moto3-2027-r08",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Italy",
+    "round": 8,
+    "circuit": {
+      "name": "Autodromo Internazionale del Mugello",
+      "city": "Scarperia",
+      "country": "Italy",
+      "countryCode": "IT",
+      "lat": 43.9975,
+      "lng": 11.3719
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-28",
+    "dateEnd": "2027-05-30"
+  },
+  {
+    "id": "moto3-2027-r09",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Catalonia",
+    "round": 9,
+    "circuit": {
+      "name": "Circuit de Barcelona-Catalunya",
+      "city": "Montmeló",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 41.57,
+      "lng": 2.2611
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-06-11",
+    "dateEnd": "2027-06-13"
+  },
+  {
+    "id": "moto3-2027-r10",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of The Netherlands",
+    "round": 10,
+    "circuit": {
+      "name": "TT Circuit Assen",
+      "city": "Assen",
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "lat": 52.9614,
+      "lng": 6.5228
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-06-25",
+    "dateEnd": "2027-06-27"
+  },
+  {
+    "id": "moto3-2027-r11",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Germany",
+    "round": 11,
+    "circuit": {
+      "name": "Sachsenring",
+      "city": "Hohenstein-Ernstthal",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 50.7911,
+      "lng": 12.6886
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-07-09",
+    "dateEnd": "2027-07-11"
+  },
+  {
+    "id": "moto3-2027-r12",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Czechia",
+    "round": 12,
+    "circuit": {
+      "name": "CREDITAS Autodrom Brno",
+      "city": "Brno",
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "lat": 49.2036,
+      "lng": 16.4317
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-07-16",
+    "dateEnd": "2027-07-18"
+  },
+  {
+    "id": "moto3-2027-r13",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Great Britain",
+    "round": 13,
+    "circuit": {
+      "name": "Silverstone Circuit",
+      "city": "Silverstone",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 52.0713,
+      "lng": -1.0147
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-08-13",
+    "dateEnd": "2027-08-15"
+  },
+  {
+    "id": "moto3-2027-r14",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Austria",
+    "round": 14,
+    "circuit": {
+      "name": "Red Bull Ring - Spielberg",
+      "city": "Spielberg",
+      "country": "Austria",
+      "countryCode": "AT",
+      "lat": 47.2197,
+      "lng": 14.7647
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-08-27",
+    "dateEnd": "2027-08-29"
+  },
+  {
+    "id": "moto3-2027-r15",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of San Marino And The Rimini Riviera",
+    "round": 15,
+    "circuit": {
+      "name": "Misano World Circuit Marco Simoncelli",
+      "city": "Misano Adriatico",
+      "country": "Italy",
+      "countryCode": "SM",
+      "lat": 43.9628,
+      "lng": 12.6836
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-09-10",
+    "dateEnd": "2027-09-12"
+  },
+  {
+    "id": "moto3-2027-r16",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Aragon",
+    "round": 16,
+    "circuit": {
+      "name": "MotorLand Aragón",
+      "city": "Alcañiz",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 40.9417,
+      "lng": -0.1688
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-09-17",
+    "dateEnd": "2027-09-19"
+  },
+  {
+    "id": "moto3-2027-r17",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Portugal",
+    "round": 17,
+    "circuit": {
+      "name": "Autódromo Internacional do Algarve",
+      "city": "Portimão",
+      "country": "Portugal",
+      "countryCode": "PT",
+      "lat": 37.2294,
+      "lng": -8.6267
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-10-01",
+    "dateEnd": "2027-10-03"
+  },
+  {
+    "id": "moto3-2027-r18",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Japan",
+    "round": 18,
+    "circuit": {
+      "name": "Mobility Resort Motegi",
+      "city": "Motegi",
+      "country": "Japan",
+      "countryCode": "JP",
+      "lat": 36.5322,
+      "lng": 140.2281
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-10-15",
+    "dateEnd": "2027-10-17"
+  },
+  {
+    "id": "moto3-2027-r19",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Malaysia",
+    "round": 19,
+    "circuit": {
+      "name": "Petronas Sepang International Circuit",
+      "city": "Sepang",
+      "country": "Malaysia",
+      "countryCode": "MY",
+      "lat": 2.7606,
+      "lng": 101.7381
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-10-22",
+    "dateEnd": "2027-10-24"
+  },
+  {
+    "id": "moto3-2027-r20",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Indonesia",
+    "round": 20,
+    "circuit": {
+      "name": "Pertamina Mandalika International Circuit",
+      "city": "Lombok",
+      "country": "Indonesia",
+      "countryCode": "ID",
+      "lat": -8.895,
+      "lng": 116.2975
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-10-29",
+    "dateEnd": "2027-10-31"
+  },
+  {
+    "id": "moto3-2027-r21",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Australia",
+    "round": 21,
+    "circuit": {
+      "name": "Adelaide Street Circuit",
+      "city": "Adelaide",
+      "country": "Australia",
+      "countryCode": "AU",
+      "lat": -34.9275,
+      "lng": 138.6172
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-11-12",
+    "dateEnd": "2027-11-14"
+  },
+  {
+    "id": "moto3-2027-r22",
+    "seriesId": "moto3",
+    "eventName": "Moto3 Grand Prix Of Valencia",
+    "round": 22,
+    "circuit": {
+      "name": "Circuit Ricardo Tormo",
+      "city": "Cheste",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 39.4886,
+      "lng": -0.6268
+    },
+    "sessions": [
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-11-26",
+    "dateEnd": "2027-11-28"
   }
 ]

@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import SeriesBadge from '../components/SeriesBadge.astro';
 import { getSeriesMeta } from '../lib/series';
-import { countryFlag, isPlaceholderTime } from '../lib/time';
+import { countryFlag, isPlaceholderTime, seasonOf } from '../lib/time';
 import { formatKioskRound } from '../lib/kiosk/state';
 import { SESSION_ABBR } from '../lib/sessions';
 
@@ -33,7 +33,7 @@ const heroSessions = nextEvent
 // events still to run, so counting it gives "Round 12 / 3"). Only this tiny map is embedded.
 const roundTotals: Record<string, number> = {};
 // Keyed per season: the feed can carry next season's calendar too. Testing (round 0) isn't a round.
-const roundKey = (e: { seriesId: string; dateStart: string }) => `${e.seriesId}-${e.dateStart.slice(0, 4)}`;
+const roundKey = (e: { id: string; seriesId: string }) => `${e.seriesId}-${seasonOf(e)}`;
 for (const e of (calendarData as EventFeed).events) if (e.round) roundTotals[roundKey(e)] = (roundTotals[roundKey(e)] ?? 0) + 1;
 
 // Off-season hint for the empty state: first calendar event that hasn't finished yet at build time
@@ -293,7 +293,7 @@ const nextCalendarHint = nextCalendarEvent
 
   <script>
     import { SERIES_META, SERIES_ORDER } from '../lib/series-client';
-    import { formatDateRange, isPlaceholderTime } from '../lib/time';
+    import { formatDateRange, isPastEvent, isPlaceholderTime, seasonOf } from '../lib/time';
     import { countryFlag, readFavorites } from '../lib/client-utils';
     import { SESSION_ABBR, getSessionEstimatedEndTime, isRaceType, isSessionLiveAt, isSessionPastAt } from '../lib/sessions';
     import {
@@ -639,7 +639,7 @@ const nextCalendarHint = nextCalendarEvent
       // Round badge
       const roundBadge = document.getElementById('kiosk-round-badge');
       if (roundBadge) {
-        roundBadge.textContent = formatKioskRound(event.round, roundTotals[`${event.seriesId}-${event.dateStart.slice(0, 4)}`]);
+        roundBadge.textContent = formatKioskRound(event.round, roundTotals[`${event.seriesId}-${seasonOf(event)}`]);
         roundBadge.style.display = mode === 'weekend' ? 'none' : '';
       }
       const weekendBadge = document.getElementById('kiosk-weekend-badge');
@@ -834,12 +834,20 @@ const nextCalendarHint = nextCalendarEvent
     }
 
     // ── Sidebar ──────────────────────────────────────────────────────────────
+    // Events with times TBC are listed by date; they just can't be the countdown hero yet.
+    function isStillToCome(event: KioskEvent, now: number): boolean {
+      const timed = event.sessions.filter(s => !isPlaceholderTime(s.startTimeUTC));
+      return timed.length > 0
+        ? timed.some(s => new Date(s.startTimeUTC).getTime() > now)
+        : !isPastEvent(event.dateEnd, [], new Date(now));
+    }
+
     function renderSidebar(events: KioskEvent[], heroId: string | null) {
       const listEl = document.getElementById('kiosk-sidebar-list');
       if (!listEl) return;
       const now = Date.now();
       const upcoming = events
-        .filter(e => e.id !== heroId && e.sessions.some(s => !isPlaceholderTime(s.startTimeUTC) && new Date(s.startTimeUTC).getTime() > now))
+        .filter(e => e.id !== heroId && isStillToCome(e, now))
         .slice(0, SIDEBAR_EVENT_COUNT);
 
       const scrollTop = listEl.scrollTop;
@@ -850,8 +858,10 @@ const nextCalendarHint = nextCalendarEvent
         // dateStart/dateEnd are circuit-local dates: same helper as the SSR markup (parses at noon UTC).
         const dateStr = formatDateRange(event.dateStart, event.dateEnd);
         const isActive = event.id === manualEventId;
+        // No time means nothing to count down to, so it can't be picked as the hero.
+        const isTbc = event.sessions.every(s => isPlaceholderTime(s.startTimeUTC));
         return `
-          <button class="kiosk-sidebar-event${isActive ? ' kiosk-sidebar-active' : ''} w-full text-left flex items-center gap-3 px-3 py-3 rounded-xl border ${isActive ? 'border-zinc-600/50 bg-zinc-900/80' : 'border-transparent hover:border-zinc-700/40 hover:bg-zinc-900/60'}" data-event-id="${event.id}">
+          <button ${isTbc ? 'disabled title="Times to be confirmed"' : ''} class="kiosk-sidebar-event${isActive ? ' kiosk-sidebar-active' : ''} w-full text-left flex items-center gap-3 px-3 py-3 rounded-xl border ${isActive ? 'border-zinc-600/50 bg-zinc-900/80' : 'border-transparent hover:border-zinc-700/40 hover:bg-zinc-900/60'}" data-event-id="${event.id}">
             <span class="shrink-0 text-sm font-black px-1.5 py-0.5 rounded leading-tight" style="background:${color};color:${getReadableTextColor(color)};">${short}</span>
             <div class="min-w-0 flex-1">
               <p class="text-base font-semibold leading-tight truncate text-zinc-200">${event.eventName}</p>
@@ -863,7 +873,7 @@ const nextCalendarHint = nextCalendarEvent
       listEl.scrollTop = scrollTop;
 
       // Re-attach click handlers
-      listEl.querySelectorAll<HTMLButtonElement>('.kiosk-sidebar-event').forEach(btn => {
+      listEl.querySelectorAll<HTMLButtonElement>('.kiosk-sidebar-event:not([disabled])').forEach(btn => {
         btn.addEventListener('click', () => {
           const id = btn.dataset.eventId;
           if (!id) return;

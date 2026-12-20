@@ -131,6 +131,12 @@ export function isPlaceholderTime(utc: string): boolean {
   return !utc || utc.startsWith('1900-');
 }
 
+/** Season from the event id ("fe-2027-r01" → "2027"). Not dateStart: Formula E's 2026-27
+ * season starts in the calendar year before. Mirrors season_of() in the pipeline. */
+export function seasonOf(event: { id: string }): string {
+  return event.id.split('-')[1] ?? '';
+}
+
 // ── Session helpers ─────────────────────────────────────────────────────────
 
 /** Get the main race session from an event's sessions array.

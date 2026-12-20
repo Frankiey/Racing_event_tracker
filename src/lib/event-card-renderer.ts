@@ -56,6 +56,9 @@ export function renderClientEventCard(event: RaceEvent, options: RenderClientEve
   const past = isPastEvent(event.dateEnd, event.sessions ?? []);
   const flag = countryFlag(event.circuit?.countryCode ?? '');
   const validSessions = (options.sessions ?? event.sessions ?? []).filter((session) => !isPlaceholderTime(session.startTimeUTC));
+  // Only when the whole event is unconfirmed: a calendar day can simply have no sessions.
+  const timesTbc = !past && (event.sessions ?? []).every((session) => isPlaceholderTime(session.startTimeUTC))
+    ? '<p class="text-xs text-zinc-500">Times TBC</p>' : '';
   const sessionsHtml = renderSessionsHtml(
     validSessions,
     meta.color,
@@ -81,7 +84,7 @@ export function renderClientEventCard(event: RaceEvent, options: RenderClientEve
         <div class="flex items-center gap-1.5 text-xs text-zinc-500 ${validSessions.length > 0 ? 'mb-2' : ''}">
           ${flag ? `<span class="text-sm">${flag}</span>` : ''}<span>${escapeHtml(event.circuit?.name ?? '')}</span>
         </div>
-        ${validSessions.length > 0 ? `<div class="flex flex-wrap gap-x-3 gap-y-1">${sessionsHtml}</div>` : ''}
+        ${validSessions.length > 0 ? `<div class="flex flex-wrap gap-x-3 gap-y-1">${sessionsHtml}</div>` : timesTbc}
       </div>
     </article>`;
   }
@@ -114,7 +117,7 @@ export function renderClientEventCard(event: RaceEvent, options: RenderClientEve
         <span class="text-zinc-400">${escapeHtml(event.circuit?.name ?? '')}</span>
         ${event.circuit?.city ? `<span class="text-zinc-700">·</span><span>${escapeHtml(event.circuit.city)}</span>` : ''}
       </div>
-      ${validSessions.length > 0 ? `<div class="flex flex-wrap gap-x-4 gap-y-1.5 pt-2 border-t border-zinc-800/60">${sessionsHtml}</div>` : ''}
+      ${validSessions.length > 0 ? `<div class="flex flex-wrap gap-x-4 gap-y-1.5 pt-2 border-t border-zinc-800/60">${sessionsHtml}</div>` : timesTbc}
     </div>
   </article>`;
 }

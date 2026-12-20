@@ -277,5 +277,284 @@
     ],
     "dateStart": "2026-11-20",
     "dateEnd": "2026-11-22"
+  },
+  {
+    "id": "superformula-2027-e01",
+    "seriesId": "superformula",
+    "eventName": "Super Formula Rounds 1–2 – Suzuka",
+    "round": 1,
+    "circuit": {
+      "name": "Suzuka International Racing Course",
+      "city": "Suzuka",
+      "country": "Japan",
+      "countryCode": "JP",
+      "lat": 34.8431,
+      "lng": 136.5407,
+      "lengthKm": 5.807,
+      "lapRecord": {
+        "time": "1:30.965",
+        "driver": "Andrea Kimi Antonelli",
+        "car": "Mercedes AMG W16",
+        "year": 2025
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race 1",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race 2",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-03-12",
+    "dateEnd": "2027-03-14"
+  },
+  {
+    "id": "superformula-2027-e02",
+    "seriesId": "superformula",
+    "eventName": "Super Formula Rounds 3–4 – Motegi",
+    "round": 2,
+    "circuit": {
+      "name": "Mobility Resort Motegi",
+      "city": "Motegi",
+      "country": "Japan",
+      "countryCode": "JP",
+      "lat": 36.5403,
+      "lng": 140.1947,
+      "lengthKm": 4.801,
+      "lapRecord": {
+        "time": "1:31.379",
+        "driver": "Sena Sakaguchi",
+        "car": "Dallara SF23",
+        "year": 2026
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race 1",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race 2",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-04-16",
+    "dateEnd": "2027-04-18"
+  },
+  {
+    "id": "superformula-2027-e03",
+    "seriesId": "superformula",
+    "eventName": "Super Formula Round 5 – Autopolis",
+    "round": 3,
+    "circuit": {
+      "name": "Autopolis",
+      "city": "Kamitsue",
+      "country": "Japan",
+      "countryCode": "JP",
+      "lat": 33.0633,
+      "lng": 131.0747,
+      "lengthKm": 4.673,
+      "lapRecord": {
+        "time": "1:26.960",
+        "driver": "Naoki Yamamoto",
+        "car": "Dallara SF19",
+        "year": 2020
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-05-14",
+    "dateEnd": "2027-05-16"
+  },
+  {
+    "id": "superformula-2027-e04",
+    "seriesId": "superformula",
+    "eventName": "Super Formula Round 6 – Sugo",
+    "round": 4,
+    "circuit": {
+      "name": "Sports Land Sugo",
+      "city": "Murata",
+      "country": "Japan",
+      "countryCode": "JP",
+      "lat": 38.14,
+      "lng": 140.7197,
+      "lengthKm": 3.704,
+      "lapRecord": {
+        "time": "1:06.350",
+        "driver": "Nick Cassidy",
+        "car": "Dallara SF19",
+        "year": 2020
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-06-25",
+    "dateEnd": "2027-06-27"
+  },
+  {
+    "id": "superformula-2027-e05",
+    "seriesId": "superformula",
+    "eventName": "Super Formula Rounds 7–8 – Fuji",
+    "round": 5,
+    "circuit": {
+      "name": "Fuji Speedway",
+      "city": "Oyama",
+      "country": "Japan",
+      "countryCode": "JP",
+      "lat": 35.3717,
+      "lng": 138.9258,
+      "lengthKm": 4.563,
+      "lapRecord": {
+        "time": "1:21.391",
+        "driver": "Nirei Fukuzumi",
+        "car": "Dallara SF19",
+        "year": 2020
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race 1",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race 2",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-07-16",
+    "dateEnd": "2027-07-18"
+  },
+  {
+    "id": "superformula-2027-e06",
+    "seriesId": "superformula",
+    "eventName": "Super Formula Rounds 9–10 – Fuji",
+    "round": 6,
+    "circuit": {
+      "name": "Fuji Speedway",
+      "city": "Oyama",
+      "country": "Japan",
+      "countryCode": "JP",
+      "lat": 35.3717,
+      "lng": 138.9258,
+      "lengthKm": 4.563,
+      "lapRecord": {
+        "time": "1:21.391",
+        "driver": "Nirei Fukuzumi",
+        "car": "Dallara SF19",
+        "year": 2020
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race 1",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race 2",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-10-08",
+    "dateEnd": "2027-10-10"
+  },
+  {
+    "id": "superformula-2027-e07",
+    "seriesId": "superformula",
+    "eventName": "Super Formula Rounds 11–12 – Suzuka",
+    "round": 7,
+    "circuit": {
+      "name": "Suzuka International Racing Course",
+      "city": "Suzuka",
+      "country": "Japan",
+      "countryCode": "JP",
+      "lat": 34.8431,
+      "lng": 136.5407,
+      "lengthKm": 5.807,
+      "lapRecord": {
+        "time": "1:30.965",
+        "driver": "Andrea Kimi Antonelli",
+        "car": "Mercedes AMG W16",
+        "year": 2025
+      }
+    },
+    "sessions": [
+      {
+        "type": "Practice",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Qualifying",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race 1",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      },
+      {
+        "type": "Race 2",
+        "startTimeUTC": "1900-01-01T00:00:00Z"
+      }
+    ],
+    "dateStart": "2027-11-26",
+    "dateEnd": "2027-11-28"
   }
 ]

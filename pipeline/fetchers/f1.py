@@ -29,7 +29,14 @@ def fetch() -> list[dict]:
 
     ponytail: next season is best-effort; an outage there must not sink the current one.
     """
-    seasons = [fetch_year(SEASON_YEAR)]
+    seasons = []
+    try:
+        # Last season's circuits only: OpenF1 has no full names or coordinates, so until
+        # Jolpica publishes this season they come from there.
+        seasons.append({"circuits_only": True, "jolpica": fetch_json(f"{JOLPICA_BASE}/{SEASON_YEAR - 1}/races.json")})
+    except Exception as e:
+        print(f"  [F1] {SEASON_YEAR - 1} circuits not available: {e}")
+    seasons.append(fetch_year(SEASON_YEAR))
     try:
         seasons.append(fetch_year(SEASON_YEAR + 1))
     except Exception as e:

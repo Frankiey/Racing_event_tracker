@@ -35,10 +35,19 @@ export function sampleGold(now = Date.now()) {
       });
     });
   }
+  // One round with a confirmed date but no published timetable ("Times TBC").
+  const last = events.at(-1);
+  events.push({
+    ...last,
+    id: 'wec-sample-tbc',
+    seriesId: 'wec',
+    eventName: 'Sample round with times TBC',
+    sessions: [{ type: 'Race', startTimeUTC: '1900-01-01T00:00:00Z' }],
+  });
   const feed = list => ({ generated: iso(anchor), season: new Date(now).getUTCFullYear(), eventCount: list.length, sources: SERIES, events: list });
   return {
     calendar: feed(events),
-    upcoming: feed(events.filter(e => Date.parse(e.sessions.at(-1).endTimeUTC) > now)),
+    upcoming: feed(events.filter(e => Date.parse(e.sessions.at(-1).endTimeUTC ?? `${e.dateEnd}T23:59:59Z`) > now)),
   };
 }
 

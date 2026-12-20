@@ -190,3 +190,39 @@ class TestF1TransformSeasons(unittest.TestCase):
         self.assertEqual(test["sessions"][0], {"type": "Test Day 1", "startTimeUTC": "2027-02-24T04:00:00Z",
                                                "endTimeUTC": "2027-02-24T12:00:00Z"})
         self.assertEqual(test["circuit"]["countryCode"], "BH")
+
+    def test_last_season_supplies_circuits_but_no_events(self):
+        from pipeline.transforms.f1 import transform_seasons
+
+        last = {"circuits_only": True, "jolpica": _make_bronze([_make_race(locality="Melbourne")])["jolpica"]}
+        current = {"year": 2027, "jolpica": {}, "openf1_meetings": [
+            {"meeting_key": 2, "meeting_name": "Australian Grand Prix", "location": "Melbourne",
+             "country_code": "AUS", "circuit_short_name": "Melbourne",
+             "date_start": "2027-04-02T01:30:00+00:00", "date_end": "2027-04-04T06:00:00+00:00"}]}
+
+        events = transform_seasons([last, current])
+
+        self.assertEqual([e["id"] for e in events], ["f1-2027-r01"])
+        self.assertEqual(events[0]["circuit"]["name"], "Albert Park Grand Prix Circuit")
+
+    def test_testing_with_wrong_utc_offset_is_tbc(self):
+        from pipeline.transforms.f1 import transform_seasons
+
+        def season(test_offset):
+            base = {"location": "Sakhir", "country_code": "BRN", "circuit_key": 63}
+            return {"year": 2027, "jolpica": {}, "openf1_meetings": [
+                {**base, "meeting_key": 1, "meeting_name": "Pre-Season Testing", "gmt_offset": test_offset,
+                 "date_start": "2027-02-24T04:00:00+00:00", "date_end": "2027-02-24T12:00:00+00:00"},
+                {**base, "meeting_key": 2, "meeting_name": "Bahrain Grand Prix", "gmt_offset": "03:00:00",
+                 "date_start": "2027-03-12T11:30:00+00:00", "date_end": "2027-03-14T17:00:00+00:00"},
+            ], "openf1_sessions": [
+                {"meeting_key": 1, "session_name": "Day 1", "date_start": "2027-02-24T04:00:00+00:00"},
+            ]}
+
+        def testing(offset):
+            return next(e for e in transform_seasons([season(offset)]) if e["round"] == 0)
+
+        filler = testing("04:00:00")
+        self.assertEqual(filler["sessions"], [{"type": "Test Day 1", "startTimeUTC": "1900-01-01T00:00:00Z"}])
+        self.assertEqual(filler["dateStart"], "2027-02-24")
+        self.assertEqual(testing("03:00:00")["sessions"][0]["startTimeUTC"], "2027-02-24T04:00:00Z")

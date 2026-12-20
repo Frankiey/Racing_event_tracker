@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20T04:09:45Z",
+  "generated": "2026-12-20T14:26:31Z",
   "season": 2026,
-  "eventCount": 25,
+  "eventCount": 200,
   "sources": [
     "dtm",
     "f1",
@@ -23,6 +23,304 @@
   ],
   "events": [
     {
+      "id": "fe-2027-r01",
+      "seriesId": "fe",
+      "eventName": "Mexico City E-Prix",
+      "round": 1,
+      "circuit": {
+        "name": "Autódromo Hermanos Rodríguez",
+        "city": "Mexico City",
+        "country": "Mexico",
+        "countryCode": "MX",
+        "lat": 19.4042,
+        "lng": -99.0907
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "2027-01-15T22:15:00Z",
+          "endTimeUTC": "2027-01-15T23:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "2027-01-16T13:30:00Z",
+          "endTimeUTC": "2027-01-16T14:15:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-01-16T16:00:00Z",
+          "endTimeUTC": "2027-01-16T17:14:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-01-16T21:05:00Z",
+          "endTimeUTC": "2027-01-16T22:00:00Z"
+        }
+      ],
+      "dateStart": "2027-01-15",
+      "dateEnd": "2027-01-16"
+    },
+    {
+      "id": "imsa-2027-r01",
+      "seriesId": "imsa",
+      "eventName": "Rolex 24 At Daytona",
+      "round": 1,
+      "circuit": {
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 29.1847,
+        "lng": -81.0717,
+        "lengthKm": 5.729,
+        "lapRecord": {
+          "time": "1:33.724",
+          "driver": "Álex Palou",
+          "car": "Cadillac DPi-V.R",
+          "year": 2022
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "2027-01-28T14:55:00Z",
+          "endTimeUTC": "2027-01-28T16:25:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-01-28T19:10:00Z",
+          "endTimeUTC": "2027-01-28T20:25:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "2027-01-28T23:15:00Z",
+          "endTimeUTC": "2027-01-29T00:45:00Z"
+        },
+        {
+          "type": "Practice 3",
+          "startTimeUTC": "2027-01-29T16:20:00Z",
+          "endTimeUTC": "2027-01-29T17:20:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-01-30T18:40:00Z",
+          "endTimeUTC": "2027-01-31T18:40:00Z"
+        }
+      ],
+      "dateStart": "2027-01-28",
+      "dateEnd": "2027-01-30"
+    },
+    {
+      "id": "fe-2027-r02",
+      "seriesId": "fe",
+      "eventName": "Austin E-Prix",
+      "round": 2,
+      "circuit": {
+        "name": "Circuit of the Americas",
+        "city": "Austin",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 30.1328,
+        "lng": -97.6411
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "2027-02-05T22:15:00Z",
+          "endTimeUTC": "2027-02-05T23:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "2027-02-06T13:30:00Z",
+          "endTimeUTC": "2027-02-06T14:15:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-02-06T16:00:00Z",
+          "endTimeUTC": "2027-02-06T17:10:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-02-06T21:00:00Z",
+          "endTimeUTC": "2027-02-06T22:00:00Z"
+        }
+      ],
+      "dateStart": "2027-02-05",
+      "dateEnd": "2027-02-06"
+    },
+    {
+      "id": "nascar-2027-r01",
+      "seriesId": "nascar",
+      "eventName": "Wheatley Vodka Clash",
+      "round": 1,
+      "circuit": {
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 29.1872,
+        "lng": -81.0711
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-02-13",
+      "dateEnd": "2027-02-13"
+    },
+    {
+      "id": "nascar-2027-r02",
+      "seriesId": "nascar",
+      "eventName": "Duel 1 at DAYTONA",
+      "round": 2,
+      "circuit": {
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 29.1872,
+        "lng": -81.0711
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-02-18",
+      "dateEnd": "2027-02-18"
+    },
+    {
+      "id": "nascar-2027-r03",
+      "seriesId": "nascar",
+      "eventName": "Duel 2 at DAYTONA",
+      "round": 3,
+      "circuit": {
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 29.1872,
+        "lng": -81.0711
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-02-18",
+      "dateEnd": "2027-02-18"
+    },
+    {
+      "id": "wsbk-2027-r01",
+      "seriesId": "wsbk",
+      "eventName": "WorldSBK Phillip Island",
+      "round": 1,
+      "circuit": {
+        "name": "Phillip Island Circuit",
+        "city": "Phillip Island",
+        "country": "Australia",
+        "countryCode": "AU",
+        "lat": -38.7597,
+        "lng": 145.5715
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-02-19",
+      "dateEnd": "2027-02-21"
+    },
+    {
+      "id": "fe-2027-r03",
+      "seriesId": "fe",
+      "eventName": "Miami E-Prix",
+      "round": 3,
+      "circuit": {
+        "name": "Miami International Autodrome",
+        "city": "Miami",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 25.9581,
+        "lng": -80.2389
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "2027-02-19T21:15:00Z",
+          "endTimeUTC": "2027-02-19T22:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "2027-02-20T12:30:00Z",
+          "endTimeUTC": "2027-02-20T13:15:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-02-20T15:00:00Z",
+          "endTimeUTC": "2027-02-20T16:10:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-02-20T20:00:00Z",
+          "endTimeUTC": "2027-02-20T21:00:00Z"
+        }
+      ],
+      "dateStart": "2027-02-19",
+      "dateEnd": "2027-02-20"
+    },
+    {
+      "id": "nascar-2027-r04",
+      "seriesId": "nascar",
+      "eventName": "DAYTONA 500",
+      "round": 4,
+      "circuit": {
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 29.1872,
+        "lng": -81.0711
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-02-21",
+      "dateEnd": "2027-02-21"
+    },
+    {
       "id": "f1-2027-test",
       "seriesId": "f1",
       "eventName": "Pre-Season Testing",
@@ -38,28 +336,451 @@
       "sessions": [
         {
           "type": "Test Day 1",
-          "startTimeUTC": "2027-02-24T04:00:00Z",
-          "endTimeUTC": "2027-02-24T12:00:00Z"
+          "startTimeUTC": "1900-01-01T00:00:00Z"
         },
         {
           "type": "Test Day 2",
-          "startTimeUTC": "2027-02-25T04:00:00Z",
-          "endTimeUTC": "2027-02-25T12:00:00Z"
+          "startTimeUTC": "1900-01-01T00:00:00Z"
         },
         {
           "type": "Test Day 3",
-          "startTimeUTC": "2027-02-26T04:00:00Z",
-          "endTimeUTC": "2027-02-26T12:00:00Z"
+          "startTimeUTC": "1900-01-01T00:00:00Z"
         },
         {
           "type": "Test Day 4",
-          "startTimeUTC": "2027-02-27T04:00:00Z",
-          "endTimeUTC": "2027-02-27T12:00:00Z"
+          "startTimeUTC": "1900-01-01T00:00:00Z"
         }
       ],
       "dateStart": "2027-02-24",
       "dateEnd": "2027-02-27",
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Bahrain%20carbon.png"
+    },
+    {
+      "id": "nascar-2027-r05",
+      "seriesId": "nascar",
+      "eventName": "NASCAR Cup Series Race at Atlanta",
+      "round": 5,
+      "circuit": {
+        "name": "Atlanta Motor Speedway",
+        "city": "Hampton",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 33.3847,
+        "lng": -84.3131
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-02-28",
+      "dateEnd": "2027-02-28"
+    },
+    {
+      "id": "indycar-2027-r01",
+      "seriesId": "indycar",
+      "eventName": "Firestone Grand Prix of St. Petersburg",
+      "round": 1,
+      "circuit": {
+        "name": "Streets of St. Petersburg",
+        "city": "St. Petersburg",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 27.7676,
+        "lng": -82.6316,
+        "lengthKm": 2.897,
+        "lapRecord": {
+          "time": "1:00.6795",
+          "driver": "Josef Newgarden",
+          "car": "Dallara DW12",
+          "year": 2024
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-05",
+      "dateEnd": "2027-03-07"
+    },
+    {
+      "id": "moto3-2027-r01",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Thailand",
+      "round": 1,
+      "circuit": {
+        "name": "Chang International Circuit",
+        "city": "Buriram",
+        "country": "Thailand",
+        "countryCode": "TH",
+        "lat": 14.9618,
+        "lng": 103.0851
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-03-05T03:15:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-03-05T06:30:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-03-06T03:00:00Z"
+        },
+        {
+          "type": "Q1",
+          "startTimeUTC": "2027-03-06T06:45:00Z"
+        },
+        {
+          "type": "Q2",
+          "startTimeUTC": "2027-03-06T07:10:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-03-07T05:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-05",
+      "dateEnd": "2027-03-07"
+    },
+    {
+      "id": "moto2-2027-r01",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Thailand",
+      "round": 1,
+      "circuit": {
+        "name": "Chang International Circuit",
+        "city": "Buriram",
+        "country": "Thailand",
+        "countryCode": "TH",
+        "lat": 14.9618,
+        "lng": 103.0851
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-03-05T04:05:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-03-05T07:20:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-03-06T03:45:00Z"
+        },
+        {
+          "type": "Q1",
+          "startTimeUTC": "2027-03-06T07:40:00Z"
+        },
+        {
+          "type": "Q2",
+          "startTimeUTC": "2027-03-06T08:05:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-03-07T06:20:00Z"
+        }
+      ],
+      "dateStart": "2027-03-05",
+      "dateEnd": "2027-03-07"
+    },
+    {
+      "id": "motogp-2027-r01",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF THAILAND",
+      "round": 1,
+      "circuit": {
+        "name": "Chang International Circuit",
+        "city": "Buriram",
+        "country": "Thailand",
+        "countryCode": "TH",
+        "lat": 14.9618,
+        "lng": 103.0851
+      },
+      "sessions": [
+        {
+          "type": "FP1",
+          "startTimeUTC": "2027-03-05T05:00:00Z"
+        },
+        {
+          "type": "FP2",
+          "startTimeUTC": "2027-03-05T08:15:00Z"
+        },
+        {
+          "type": "Sprint Qualifying",
+          "startTimeUTC": "2027-03-05T09:00:00Z"
+        },
+        {
+          "type": "FP3",
+          "startTimeUTC": "2027-03-06T04:30:00Z"
+        },
+        {
+          "type": "Q1",
+          "startTimeUTC": "2027-03-06T05:00:00Z"
+        },
+        {
+          "type": "Q2",
+          "startTimeUTC": "2027-03-06T05:25:00Z"
+        },
+        {
+          "type": "Sprint",
+          "startTimeUTC": "2027-03-06T09:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-03-07T08:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-05",
+      "dateEnd": "2027-03-07"
+    },
+    {
+      "id": "nascar-2027-r06",
+      "seriesId": "nascar",
+      "eventName": "NASCAR Cup Series Race at COTA",
+      "round": 6,
+      "circuit": {
+        "name": "Circuit of The Americas",
+        "city": "Austin",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 30.1328,
+        "lng": -97.6411
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-07",
+      "dateEnd": "2027-03-07"
+    },
+    {
+      "id": "f2-2027-r01",
+      "seriesId": "f2",
+      "eventName": "Bahrain",
+      "round": 1,
+      "circuit": {
+        "name": "Bahrain International Circuit",
+        "city": "Sakhir",
+        "country": "Bahrain",
+        "countryCode": "BH",
+        "lat": 26.0325,
+        "lng": 50.5106
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-12",
+      "dateEnd": "2027-03-14"
+    },
+    {
+      "id": "f3-2027-r01",
+      "seriesId": "f3",
+      "eventName": "Bahrain",
+      "round": 1,
+      "circuit": {
+        "name": "Bahrain International Circuit",
+        "city": "Sakhir",
+        "country": "Bahrain",
+        "countryCode": "BH",
+        "lat": 26.0325,
+        "lng": 50.5106
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-12",
+      "dateEnd": "2027-03-14"
+    },
+    {
+      "id": "indycar-2027-r02",
+      "seriesId": "indycar",
+      "eventName": "Würth 250",
+      "round": 2,
+      "circuit": {
+        "name": "Phoenix Raceway",
+        "city": "Avondale",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 33.5731,
+        "lng": -112.089,
+        "lengthKm": 1.644,
+        "lapRecord": {
+          "time": "0:19.7379",
+          "driver": "Tony Kanaan",
+          "car": "Dallara DW12",
+          "year": 2016
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-12",
+      "dateEnd": "2027-03-13"
+    },
+    {
+      "id": "moto2-2027-r02",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Qatar",
+      "round": 2,
+      "circuit": {
+        "name": "Lusail International Circuit",
+        "city": "Lusail",
+        "country": "Qatar",
+        "countryCode": "QA",
+        "lat": 25.49,
+        "lng": 51.4542
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-12",
+      "dateEnd": "2027-03-14"
+    },
+    {
+      "id": "moto3-2027-r02",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Qatar",
+      "round": 2,
+      "circuit": {
+        "name": "Lusail International Circuit",
+        "city": "Lusail",
+        "country": "Qatar",
+        "countryCode": "QA",
+        "lat": 25.49,
+        "lng": 51.4542
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-12",
+      "dateEnd": "2027-03-14"
+    },
+    {
+      "id": "motogp-2027-r02",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF QATAR",
+      "round": 2,
+      "circuit": {
+        "name": "Lusail International Circuit",
+        "city": "Lusail",
+        "country": "Qatar",
+        "countryCode": "QA",
+        "lat": 25.49,
+        "lng": 51.4542
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-12",
+      "dateEnd": "2027-03-14"
+    },
+    {
+      "id": "superformula-2027-e01",
+      "seriesId": "superformula",
+      "eventName": "Super Formula Rounds 1–2 – Suzuka",
+      "round": 1,
+      "circuit": {
+        "name": "Suzuka International Racing Course",
+        "city": "Suzuka",
+        "country": "Japan",
+        "countryCode": "JP",
+        "lat": 34.8431,
+        "lng": 136.5407,
+        "lengthKm": 5.807,
+        "lapRecord": {
+          "time": "1:30.965",
+          "driver": "Andrea Kimi Antonelli",
+          "car": "Mercedes AMG W16",
+          "year": 2025
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-12",
+      "dateEnd": "2027-03-14"
     },
     {
       "id": "f1-2027-r01",
@@ -106,6 +827,265 @@
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Bahrain%20carbon.png"
     },
     {
+      "id": "fe-2027-r04",
+      "seriesId": "fe",
+      "eventName": "São Paulo E-Prix",
+      "round": 4,
+      "circuit": {
+        "name": "São Paulo Street Circuit",
+        "city": "São Paulo",
+        "country": "Brazil",
+        "countryCode": "BR",
+        "lat": -23.522,
+        "lng": -46.628,
+        "lengthKm": 2.933,
+        "lapRecord": {
+          "time": "1:12.239",
+          "driver": "Norman Nato",
+          "car": "Nissan e-4ORCE 05",
+          "year": 2025
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "2027-03-12T19:15:00Z",
+          "endTimeUTC": "2027-03-12T20:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "2027-03-13T10:30:00Z",
+          "endTimeUTC": "2027-03-13T11:15:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-03-13T13:00:00Z",
+          "endTimeUTC": "2027-03-13T14:10:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-03-13T18:00:00Z",
+          "endTimeUTC": "2027-03-13T19:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-12",
+      "dateEnd": "2027-03-13"
+    },
+    {
+      "id": "nascar-2027-r07",
+      "seriesId": "nascar",
+      "eventName": "Straight Talk Wireless 500",
+      "round": 7,
+      "circuit": {
+        "name": "Phoenix Raceway",
+        "city": "Avondale",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 33.3753,
+        "lng": -112.3108
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-14",
+      "dateEnd": "2027-03-14"
+    },
+    {
+      "id": "imsa-2027-r02",
+      "seriesId": "imsa",
+      "eventName": "Mobil 1 Twelve Hours of Sebring",
+      "round": 2,
+      "circuit": {
+        "name": "Sebring International Raceway",
+        "city": "Sebring",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 27.4542,
+        "lng": -81.349,
+        "lengthKm": 6.019,
+        "lapRecord": {
+          "time": "1:41.800",
+          "driver": "Kamui Kobayashi",
+          "car": "Toyota TS050 Hybrid",
+          "year": 2019
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-17",
+      "dateEnd": "2027-03-20"
+    },
+    {
+      "id": "f2-2027-r02",
+      "seriesId": "f2",
+      "eventName": "Saudi Arabia",
+      "round": 2,
+      "circuit": {
+        "name": "Jeddah Corniche Circuit",
+        "city": "Jeddah",
+        "country": "Saudi Arabia",
+        "countryCode": "SA",
+        "lat": 21.6319,
+        "lng": 39.1044
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-19",
+      "dateEnd": "2027-03-21"
+    },
+    {
+      "id": "f3-2027-r02",
+      "seriesId": "f3",
+      "eventName": "Saudi Arabia",
+      "round": 2,
+      "circuit": {
+        "name": "Jeddah Corniche Circuit",
+        "city": "Jeddah",
+        "country": "Saudi Arabia",
+        "countryCode": "SA",
+        "lat": 21.6319,
+        "lng": 39.1044
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-19",
+      "dateEnd": "2027-03-21"
+    },
+    {
+      "id": "indycar-2027-r03",
+      "seriesId": "indycar",
+      "eventName": "Java House Grand Prix of Arlington",
+      "round": 3,
+      "circuit": {
+        "name": "Streets of Arlington",
+        "city": "Arlington",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 32.7357,
+        "lng": -97.1081,
+        "lengthKm": 4.394,
+        "lapRecord": {
+          "time": "1:33.9902",
+          "driver": "Scott Dixon",
+          "car": "Dallara DW12",
+          "year": 2026
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-19",
+      "dateEnd": "2027-03-21"
+    },
+    {
+      "id": "wsbk-2027-r02",
+      "seriesId": "wsbk",
+      "eventName": "WorldSBK Portimão",
+      "round": 2,
+      "circuit": {
+        "name": "Autodromo Internacional do Algarve",
+        "city": "Portimão",
+        "country": "Portugal",
+        "countryCode": "PT",
+        "lat": 37.2314,
+        "lng": -8.5003
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-19",
+      "dateEnd": "2027-03-21"
+    },
+    {
       "id": "f1-2027-r02",
       "seriesId": "f1",
       "eventName": "Saudi Arabian Grand Prix",
@@ -148,6 +1128,341 @@
       "dateStart": "2027-03-19",
       "dateEnd": "2027-03-21",
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Saudi Arabia%20carbon.png"
+    },
+    {
+      "id": "nls-2027-r01",
+      "seriesId": "nls",
+      "eventName": "NLS 1",
+      "round": 1,
+      "circuit": {
+        "name": "Nürburgring Nordschleife",
+        "city": "Nürburg",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.3356,
+        "lng": 6.9475,
+        "lengthKm": 20.832,
+        "lapRecord": {
+          "time": "8:07.507",
+          "driver": "Marc Lieb / Arno Klasen",
+          "car": "Porsche 911 (997 II) GT3 R",
+          "year": 2010
+        }
+      },
+      "sessions": [
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-20",
+      "dateEnd": "2027-03-20"
+    },
+    {
+      "id": "nascar-2027-r08",
+      "seriesId": "nascar",
+      "eventName": "Pennzoil 400",
+      "round": 8,
+      "circuit": {
+        "name": "Las Vegas Motor Speedway",
+        "city": "Las Vegas",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 36.2719,
+        "lng": -115.0103
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-21",
+      "dateEnd": "2027-03-21"
+    },
+    {
+      "id": "wec-2027-r01",
+      "seriesId": "wec",
+      "eventName": "1812 km of Qatar",
+      "round": 1,
+      "circuit": {
+        "name": "Lusail International Circuit",
+        "city": "Lusail",
+        "country": "Qatar",
+        "countryCode": "QA",
+        "lat": 25.49,
+        "lng": 51.4542,
+        "lengthKm": 5.419,
+        "lapRecord": {
+          "time": "1:22.384",
+          "driver": "Lando Norris",
+          "car": "McLaren MCL38",
+          "year": 2024
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-03-25",
+      "dateEnd": "2027-03-27"
+    },
+    {
+      "id": "f2-2027-r03",
+      "seriesId": "f2",
+      "eventName": "Australia",
+      "round": 3,
+      "circuit": {
+        "name": "Albert Park Circuit",
+        "city": "Melbourne",
+        "country": "Australia",
+        "countryCode": "AU",
+        "lat": -37.8497,
+        "lng": 144.968,
+        "lengthKm": 5.278,
+        "lapRecord": {
+          "time": "1:19.813",
+          "driver": "Charles Leclerc",
+          "car": "Ferrari SF-24",
+          "year": 2024
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-02",
+      "dateEnd": "2027-04-04"
+    },
+    {
+      "id": "f3-2027-r03",
+      "seriesId": "f3",
+      "eventName": "Australia",
+      "round": 3,
+      "circuit": {
+        "name": "Albert Park Circuit",
+        "city": "Melbourne",
+        "country": "Australia",
+        "countryCode": "AU",
+        "lat": -37.8497,
+        "lng": 144.968,
+        "lengthKm": 5.278,
+        "lapRecord": {
+          "time": "1:19.813",
+          "driver": "Charles Leclerc",
+          "car": "Ferrari SF-24",
+          "year": 2024
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-02",
+      "dateEnd": "2027-04-04"
+    },
+    {
+      "id": "indycar-2027-r04",
+      "seriesId": "indycar",
+      "eventName": "Children's of Alabama Indy Grand Prix",
+      "round": 4,
+      "circuit": {
+        "name": "Barber Motorsports Park",
+        "city": "Birmingham",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 33.5394,
+        "lng": -86.6213,
+        "lengthKm": 3.83,
+        "lapRecord": {
+          "time": "1:06.8182",
+          "driver": "Pato O'Ward",
+          "car": "Dallara DW12",
+          "year": 2021
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-02",
+      "dateEnd": "2027-04-04"
+    },
+    {
+      "id": "moto2-2027-r03",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Brazil",
+      "round": 3,
+      "circuit": {
+        "name": "Autódromo Internacional de Goiânia – Ayrton Senna",
+        "city": "Goiânia",
+        "country": "Brazil",
+        "countryCode": "BR",
+        "lat": -16.7186,
+        "lng": -49.2456
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-02",
+      "dateEnd": "2027-04-04"
+    },
+    {
+      "id": "moto3-2027-r03",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Brazil",
+      "round": 3,
+      "circuit": {
+        "name": "Autódromo Internacional de Goiânia – Ayrton Senna",
+        "city": "Goiânia",
+        "country": "Brazil",
+        "countryCode": "BR",
+        "lat": -16.7186,
+        "lng": -49.2456
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-02",
+      "dateEnd": "2027-04-04"
+    },
+    {
+      "id": "motogp-2027-r03",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF BRAZIL",
+      "round": 3,
+      "circuit": {
+        "name": "Autódromo Internacional de Goiânia – Ayrton Senna",
+        "city": "Goiânia",
+        "country": "Brazil",
+        "countryCode": "BR",
+        "lat": -16.7186,
+        "lng": -49.2456
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-02",
+      "dateEnd": "2027-04-04"
+    },
+    {
+      "id": "wsbk-2027-r03",
+      "seriesId": "wsbk",
+      "eventName": "WorldSBK Valencia",
+      "round": 3,
+      "circuit": {
+        "name": "Circuit Ricardo Tormo",
+        "city": "Cheste",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 39.4886,
+        "lng": -0.6268
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-02",
+      "dateEnd": "2027-04-04"
     },
     {
       "id": "f1-2027-r03",
@@ -194,6 +1509,176 @@
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Australia%20carbon.png"
     },
     {
+      "id": "fe-2027-r05",
+      "seriesId": "fe",
+      "eventName": "Sanya E-Prix",
+      "round": 5,
+      "circuit": {
+        "name": "Sanya Street Circuit",
+        "city": "Sanya",
+        "country": "China",
+        "countryCode": "CN",
+        "lat": 18.355,
+        "lng": 109.7369,
+        "lengthKm": 2.52,
+        "lapRecord": {
+          "time": "1:08.455",
+          "driver": "Nyck de Vries",
+          "car": "Mahindra M12Electro",
+          "year": 2026
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-03",
+      "dateEnd": "2027-04-03"
+    },
+    {
+      "id": "nascar-2027-r09",
+      "seriesId": "nascar",
+      "eventName": "Goodyear 400",
+      "round": 9,
+      "circuit": {
+        "name": "Darlington Raceway",
+        "city": "Darlington",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 34.2953,
+        "lng": -79.9056
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-04",
+      "dateEnd": "2027-04-04"
+    },
+    {
+      "id": "moto2-2027-r04",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Argentina",
+      "round": 4,
+      "circuit": {
+        "name": "Autódromo Oscar y Juan Gálvez",
+        "city": "Buenos Aires",
+        "country": "Argentina",
+        "countryCode": "AR",
+        "lat": -34.6943,
+        "lng": -58.4593
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-09",
+      "dateEnd": "2027-04-11"
+    },
+    {
+      "id": "moto3-2027-r04",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Argentina",
+      "round": 4,
+      "circuit": {
+        "name": "Autódromo Oscar y Juan Gálvez",
+        "city": "Buenos Aires",
+        "country": "Argentina",
+        "countryCode": "AR",
+        "lat": -34.6943,
+        "lng": -58.4593
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-09",
+      "dateEnd": "2027-04-11"
+    },
+    {
+      "id": "motogp-2027-r04",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF ARGENTINA",
+      "round": 4,
+      "circuit": {
+        "name": "Autódromo Oscar y Juan Gálvez",
+        "city": "Buenos Aires",
+        "country": "Argentina",
+        "countryCode": "AR",
+        "lat": -34.6943,
+        "lng": -58.4593
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-09",
+      "dateEnd": "2027-04-11"
+    },
+    {
+      "id": "wec-2027-r02",
+      "seriesId": "wec",
+      "eventName": "6 Hours of Imola",
+      "round": 2,
+      "circuit": {
+        "name": "Autodromo Enzo e Dino Ferrari",
+        "city": "Imola",
+        "country": "Italy",
+        "countryCode": "IT",
+        "lat": 44.3439,
+        "lng": 11.7167,
+        "lengthKm": 4.909,
+        "lapRecord": {
+          "time": "1:15.484",
+          "driver": "Lewis Hamilton",
+          "car": "Mercedes-AMG F1 W11 EQ Performance",
+          "year": 2020
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-09",
+      "dateEnd": "2027-04-11"
+    },
+    {
       "id": "f1-2027-r04",
       "seriesId": "f1",
       "eventName": "Japanese Grand Prix",
@@ -236,6 +1721,279 @@
       "dateStart": "2027-04-09",
       "dateEnd": "2027-04-11",
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Japan%20carbon.png"
+    },
+    {
+      "id": "nascar-2027-r10",
+      "seriesId": "nascar",
+      "eventName": "Food City 500",
+      "round": 10,
+      "circuit": {
+        "name": "Bristol Motor Speedway",
+        "city": "Bristol",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 36.5158,
+        "lng": -82.2569
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-11",
+      "dateEnd": "2027-04-11"
+    },
+    {
+      "id": "gtworld-2027-r01",
+      "seriesId": "gtworld",
+      "eventName": "GT World Circuit Paul Ricard",
+      "round": 1,
+      "circuit": {
+        "name": "Circuit Paul Ricard",
+        "city": "Le Castellet",
+        "country": "France",
+        "countryCode": "FR",
+        "lat": 43.2506,
+        "lng": 5.7917,
+        "lengthKm": 5.842,
+        "lapRecord": {
+          "time": "1:32.740",
+          "driver": "Sebastian Vettel",
+          "car": "Ferrari SF90",
+          "year": 2019
+        }
+      },
+      "sessions": [
+        {
+          "type": "Free Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Free Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-15",
+      "dateEnd": "2027-04-18"
+    },
+    {
+      "id": "fe-2027-r06",
+      "seriesId": "fe",
+      "eventName": "Jeddah E-Prix",
+      "round": 6,
+      "circuit": {
+        "name": "Jeddah Corniche Circuit",
+        "city": "Jeddah",
+        "country": "Saudi Arabia",
+        "countryCode": "SA",
+        "lat": 21.5169,
+        "lng": 39.1364,
+        "lengthKm": 3.001,
+        "lapRecord": {
+          "time": "1:15.653",
+          "driver": "Jake Dennis",
+          "car": "Porsche 99X Electric",
+          "year": 2026
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-16",
+      "dateEnd": "2027-04-16"
+    },
+    {
+      "id": "imsa-2027-r03",
+      "seriesId": "imsa",
+      "eventName": "Acura Grand Prix of Long Beach",
+      "round": 3,
+      "circuit": {
+        "name": "Streets of Long Beach",
+        "city": "Long Beach",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 33.7623,
+        "lng": -118.1876,
+        "lengthKm": 3.167,
+        "lapRecord": {
+          "time": "1:07.2359",
+          "driver": "Álex Palou",
+          "car": "Dallara DW12",
+          "year": 2022
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-16",
+      "dateEnd": "2027-04-17"
+    },
+    {
+      "id": "indycar-2027-r05",
+      "seriesId": "indycar",
+      "eventName": "Acura Grand Prix of Long Beach",
+      "round": 5,
+      "circuit": {
+        "name": "Streets of Long Beach",
+        "city": "Long Beach",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 33.7623,
+        "lng": -118.1876,
+        "lengthKm": 3.167,
+        "lapRecord": {
+          "time": "1:07.2359",
+          "driver": "Álex Palou",
+          "car": "Dallara DW12",
+          "year": 2022
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-16",
+      "dateEnd": "2027-04-18"
+    },
+    {
+      "id": "superformula-2027-e02",
+      "seriesId": "superformula",
+      "eventName": "Super Formula Rounds 3–4 – Motegi",
+      "round": 2,
+      "circuit": {
+        "name": "Mobility Resort Motegi",
+        "city": "Motegi",
+        "country": "Japan",
+        "countryCode": "JP",
+        "lat": 36.5403,
+        "lng": 140.1947,
+        "lengthKm": 4.801,
+        "lapRecord": {
+          "time": "1:31.379",
+          "driver": "Sena Sakaguchi",
+          "car": "Dallara SF23",
+          "year": 2026
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-16",
+      "dateEnd": "2027-04-18"
+    },
+    {
+      "id": "wsbk-2027-r04",
+      "seriesId": "wsbk",
+      "eventName": "WorldSBK Assen",
+      "round": 4,
+      "circuit": {
+        "name": "TT Circuit Assen",
+        "city": "Assen",
+        "country": "Netherlands",
+        "countryCode": "NL",
+        "lat": 52.9622,
+        "lng": 6.5244
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-16",
+      "dateEnd": "2027-04-18"
     },
     {
       "id": "f1-2027-r05",
@@ -282,6 +2040,377 @@
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/China%20carbon.png"
     },
     {
+      "id": "fe-2027-r07",
+      "seriesId": "fe",
+      "eventName": "Jeddah E-Prix II",
+      "round": 7,
+      "circuit": {
+        "name": "Jeddah Corniche Circuit",
+        "city": "Jeddah",
+        "country": "Saudi Arabia",
+        "countryCode": "SA",
+        "lat": 21.5169,
+        "lng": 39.1364,
+        "lengthKm": 3.001,
+        "lapRecord": {
+          "time": "1:15.653",
+          "driver": "Jake Dennis",
+          "car": "Porsche 99X Electric",
+          "year": 2026
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-17",
+      "dateEnd": "2027-04-17"
+    },
+    {
+      "id": "nls-2027-r02",
+      "seriesId": "nls",
+      "eventName": "NLS 2",
+      "round": 2,
+      "circuit": {
+        "name": "Nürburgring Nordschleife",
+        "city": "Nürburg",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.3356,
+        "lng": 6.9475,
+        "lengthKm": 20.832,
+        "lapRecord": {
+          "time": "8:07.507",
+          "driver": "Marc Lieb / Arno Klasen",
+          "car": "Porsche 911 (997 II) GT3 R",
+          "year": 2010
+        }
+      },
+      "sessions": [
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-17",
+      "dateEnd": "2027-04-17"
+    },
+    {
+      "id": "nascar-2027-r11",
+      "seriesId": "nascar",
+      "eventName": "NASCAR Cup Series Race at Martinsville",
+      "round": 11,
+      "circuit": {
+        "name": "Martinsville Speedway",
+        "city": "Ridgeway",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 36.6342,
+        "lng": -79.8517
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-18",
+      "dateEnd": "2027-04-18"
+    },
+    {
+      "id": "dtm-2027-r01",
+      "seriesId": "dtm",
+      "eventName": "DTM Red Bull Ring",
+      "round": 1,
+      "circuit": {
+        "name": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "countryCode": "AT",
+        "lat": 47.2197,
+        "lng": 14.7647,
+        "lengthKm": 4.326,
+        "lapRecord": {
+          "time": "1:07.924",
+          "driver": "Oscar Piastri",
+          "car": "McLaren MCL39",
+          "year": 2025
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-23",
+      "dateEnd": "2027-04-25"
+    },
+    {
+      "id": "moto2-2027-r05",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of The United States",
+      "round": 5,
+      "circuit": {
+        "name": "Circuit Of The Americas",
+        "city": "Austin",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 30.1328,
+        "lng": -97.6411
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-23",
+      "dateEnd": "2027-04-25"
+    },
+    {
+      "id": "moto3-2027-r05",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of The United States",
+      "round": 5,
+      "circuit": {
+        "name": "Circuit Of The Americas",
+        "city": "Austin",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 30.1328,
+        "lng": -97.6411
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-23",
+      "dateEnd": "2027-04-25"
+    },
+    {
+      "id": "motogp-2027-r05",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF THE UNITED STATES",
+      "round": 5,
+      "circuit": {
+        "name": "Circuit Of The Americas",
+        "city": "Austin",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 30.1328,
+        "lng": -97.6411
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-23",
+      "dateEnd": "2027-04-25"
+    },
+    {
+      "id": "wec-2027-r03",
+      "seriesId": "wec",
+      "eventName": "6 Hours of Silverstone",
+      "round": 3,
+      "circuit": {
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "lat": 52.0786,
+        "lng": -1.0169,
+        "lengthKm": 5.891,
+        "lapRecord": {
+          "time": "1:27.097",
+          "driver": "Max Verstappen",
+          "car": "Red Bull RB16",
+          "year": 2020
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-23",
+      "dateEnd": "2027-04-25"
+    },
+    {
+      "id": "nascar-2027-r12",
+      "seriesId": "nascar",
+      "eventName": "NSCAR Cup Series Race at Talladega",
+      "round": 12,
+      "circuit": {
+        "name": "Talladega Superspeedway",
+        "city": "Lincoln",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 33.5669,
+        "lng": -86.0642
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-25",
+      "dateEnd": "2027-04-25"
+    },
+    {
+      "id": "imsa-2027-r04",
+      "seriesId": "imsa",
+      "eventName": "StubHub Monterey SportsCar Championship",
+      "round": 4,
+      "circuit": {
+        "name": "WeatherTech Raceway Laguna Seca",
+        "city": "Salinas",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 36.5841,
+        "lng": -121.7544,
+        "lengthKm": 3.602,
+        "lapRecord": {
+          "time": "1:14.196",
+          "driver": "Sébastien Bourdais",
+          "car": "Cadillac V-Series.R (LMDh)",
+          "year": 2024
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-30",
+      "dateEnd": "2027-05-02"
+    },
+    {
+      "id": "nls-2027-r03",
+      "seriesId": "nls",
+      "eventName": "ADAC 24h Nürburgring Qualifiers",
+      "round": 3,
+      "circuit": {
+        "name": "Nürburgring Gesamtstrecke",
+        "city": "Nürburg",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.3356,
+        "lng": 6.9475,
+        "lengthKm": 25.378,
+        "lapRecord": {
+          "time": "8:08.006",
+          "driver": "Daniel Keilwitz",
+          "car": "Ferrari 296 GT3",
+          "year": 2023
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "2027-04-30T07:00:00Z",
+          "endTimeUTC": "2027-04-30T10:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "2027-04-30T10:30:00Z",
+          "endTimeUTC": "2027-04-30T13:00:00Z"
+        },
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "2027-05-01T06:30:00Z",
+          "endTimeUTC": "2027-05-01T08:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "2027-05-01T15:30:00Z",
+          "endTimeUTC": "2027-05-01T19:30:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "2027-05-02T06:15:00Z",
+          "endTimeUTC": "2027-05-02T07:45:00Z"
+        },
+        {
+          "type": "Top Quali",
+          "startTimeUTC": "2027-05-02T08:40:00Z",
+          "endTimeUTC": "2027-05-02T09:40:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "2027-05-02T11:00:00Z",
+          "endTimeUTC": "2027-05-02T15:00:00Z"
+        }
+      ],
+      "dateStart": "2027-04-30",
+      "dateEnd": "2027-05-02"
+    },
+    {
       "id": "f1-2027-r06",
       "seriesId": "f1",
       "eventName": "Miami Grand Prix",
@@ -324,6 +2453,826 @@
       "dateStart": "2027-04-30",
       "dateEnd": "2027-05-02",
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Miami%20carbon.png"
+    },
+    {
+      "id": "gtworld-2027-r02",
+      "seriesId": "gtworld",
+      "eventName": "GT World Brands Hatch",
+      "round": 2,
+      "circuit": {
+        "name": "Brands Hatch",
+        "city": "West Kingsdown",
+        "country": "Great Britain",
+        "countryCode": "GB",
+        "lat": 51.3569,
+        "lng": 0.2631,
+        "lengthKm": 3.916,
+        "lapRecord": {
+          "time": "1:12.276",
+          "driver": "Adam Carroll",
+          "car": "A1GP Ferrari",
+          "year": 2009
+        }
+      },
+      "sessions": [
+        {
+          "type": "Free Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Free Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-01",
+      "dateEnd": "2027-05-02"
+    },
+    {
+      "id": "fe-2027-r08",
+      "seriesId": "fe",
+      "eventName": "Monaco E-Prix",
+      "round": 8,
+      "circuit": {
+        "name": "Circuit de Monaco",
+        "city": "Monte Carlo",
+        "country": "Monaco",
+        "countryCode": "MC",
+        "lat": 43.7347,
+        "lng": 7.4206,
+        "lengthKm": 3.337,
+        "lapRecord": {
+          "time": "1:12.909",
+          "driver": "Lewis Hamilton",
+          "car": "Mercedes-AMG F1 W12 E Performance",
+          "year": 2021
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "2027-05-01T05:30:00Z",
+          "endTimeUTC": "2027-05-01T06:15:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-05-01T08:00:00Z",
+          "endTimeUTC": "2027-05-01T09:10:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-05-01T13:00:00Z",
+          "endTimeUTC": "2027-05-01T14:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-01",
+      "dateEnd": "2027-05-01"
+    },
+    {
+      "id": "fe-2027-r09",
+      "seriesId": "fe",
+      "eventName": "Monaco E-Prix II",
+      "round": 9,
+      "circuit": {
+        "name": "Circuit de Monaco",
+        "city": "Monte Carlo",
+        "country": "Monaco",
+        "countryCode": "MC",
+        "lat": 43.7347,
+        "lng": 7.4206,
+        "lengthKm": 3.337,
+        "lapRecord": {
+          "time": "1:12.909",
+          "driver": "Lewis Hamilton",
+          "car": "Mercedes-AMG F1 W12 E Performance",
+          "year": 2021
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z",
+          "endTimeUTC": "2027-05-02T06:15:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z",
+          "endTimeUTC": "2027-05-02T09:10:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-02",
+      "dateEnd": "2027-05-02"
+    },
+    {
+      "id": "nascar-2027-r13",
+      "seriesId": "nascar",
+      "eventName": "NASCAR Cup Series Race at Texas",
+      "round": 13,
+      "circuit": {
+        "name": "Texas Motor Speedway",
+        "city": "Fort Worth",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 33.0372,
+        "lng": -97.2822
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-02",
+      "dateEnd": "2027-05-02"
+    },
+    {
+      "id": "dtm-2027-r02",
+      "seriesId": "dtm",
+      "eventName": "DTM Oschersleben",
+      "round": 2,
+      "circuit": {
+        "name": "Motorsport Arena Oschersleben",
+        "city": "Oschersleben",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 52.0278,
+        "lng": 11.2794,
+        "lengthKm": 3.696,
+        "lapRecord": {
+          "time": "1:18.846",
+          "driver": "Sergey Afanasyev",
+          "car": "Lola B05/52 (Auto GP)",
+          "year": 2011
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-07",
+      "dateEnd": "2027-05-09"
+    },
+    {
+      "id": "indycar-2027-r06",
+      "seriesId": "indycar",
+      "eventName": "Kansas Speedway",
+      "round": 6,
+      "circuit": {
+        "name": "Kansas Speedway",
+        "city": "Kansas City",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 39.1156,
+        "lng": -94.8311
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-07",
+      "dateEnd": "2027-05-08"
+    },
+    {
+      "id": "moto2-2027-r06",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Spain",
+      "round": 6,
+      "circuit": {
+        "name": "Circuito de Jerez - Ángel Nieto",
+        "city": "Jerez de la Frontera",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 36.7083,
+        "lng": -6.034
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-07",
+      "dateEnd": "2027-05-09"
+    },
+    {
+      "id": "moto3-2027-r06",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Spain",
+      "round": 6,
+      "circuit": {
+        "name": "Circuito de Jerez - Ángel Nieto",
+        "city": "Jerez de la Frontera",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 36.7083,
+        "lng": -6.034
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-07",
+      "dateEnd": "2027-05-09"
+    },
+    {
+      "id": "motogp-2027-r06",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF SPAIN",
+      "round": 6,
+      "circuit": {
+        "name": "Circuito de Jerez - Ángel Nieto",
+        "city": "Jerez de la Frontera",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 36.7083,
+        "lng": -6.034
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-07",
+      "dateEnd": "2027-05-09"
+    },
+    {
+      "id": "fe-2027-r10",
+      "seriesId": "fe",
+      "eventName": "Berlin E-Prix",
+      "round": 10,
+      "circuit": {
+        "name": "Tempelhof Airport Street Circuit",
+        "city": "Berlin",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 52.4727,
+        "lng": 13.4039,
+        "lengthKm": 2.343,
+        "lapRecord": {
+          "time": "0:58.648",
+          "driver": "Pascal Wehrlein",
+          "car": "Porsche 99X Electric",
+          "year": 2026
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-08",
+      "dateEnd": "2027-05-08"
+    },
+    {
+      "id": "fe-2027-r11",
+      "seriesId": "fe",
+      "eventName": "Berlin E-Prix II",
+      "round": 11,
+      "circuit": {
+        "name": "Tempelhof Airport Street Circuit",
+        "city": "Berlin",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 52.4727,
+        "lng": 13.4039,
+        "lengthKm": 2.343,
+        "lapRecord": {
+          "time": "0:58.648",
+          "driver": "Pascal Wehrlein",
+          "car": "Porsche 99X Electric",
+          "year": 2026
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-09",
+      "dateEnd": "2027-05-09"
+    },
+    {
+      "id": "nascar-2027-r14",
+      "seriesId": "nascar",
+      "eventName": "NASCAR Cup Series Race at Kansas",
+      "round": 14,
+      "circuit": {
+        "name": "Kansas Speedway",
+        "city": "Kansas City",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 39.1156,
+        "lng": -94.8311
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-09",
+      "dateEnd": "2027-05-09"
+    },
+    {
+      "id": "wec-2027-r04",
+      "seriesId": "wec",
+      "eventName": "6 Hours of Spa-Francorchamps",
+      "round": 4,
+      "circuit": {
+        "name": "Circuit de Spa-Francorchamps",
+        "city": "Stavelot",
+        "country": "Belgium",
+        "countryCode": "BE",
+        "lat": 50.4372,
+        "lng": 5.9714,
+        "lengthKm": 7.004,
+        "lapRecord": {
+          "time": "1:44.701",
+          "driver": "Sergio Pérez",
+          "car": "Red Bull Racing RB20",
+          "year": 2024
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-13",
+      "dateEnd": "2027-05-15"
+    },
+    {
+      "id": "indycar-2027-r07",
+      "seriesId": "indycar",
+      "eventName": "Sonsio Grand Prix at IMS",
+      "round": 7,
+      "circuit": {
+        "name": "Indianapolis Motor Speedway Road Course",
+        "city": "Indianapolis",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 39.7955,
+        "lng": -86.2347,
+        "lengthKm": 3.925,
+        "lapRecord": {
+          "time": "1:09.3888",
+          "driver": "Josef Newgarden",
+          "car": "Dallara DW12",
+          "year": 2017
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-14",
+      "dateEnd": "2027-05-15"
+    },
+    {
+      "id": "moto2-2027-r07",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of France",
+      "round": 7,
+      "circuit": {
+        "name": "Le Mans",
+        "city": "Le Mans",
+        "country": "France",
+        "countryCode": "FR",
+        "lat": 47.956,
+        "lng": 0.2075
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-14",
+      "dateEnd": "2027-05-16"
+    },
+    {
+      "id": "moto3-2027-r07",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of France",
+      "round": 7,
+      "circuit": {
+        "name": "Le Mans",
+        "city": "Le Mans",
+        "country": "France",
+        "countryCode": "FR",
+        "lat": 47.956,
+        "lng": 0.2075
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-14",
+      "dateEnd": "2027-05-16"
+    },
+    {
+      "id": "motogp-2027-r07",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF FRANCE",
+      "round": 7,
+      "circuit": {
+        "name": "Le Mans",
+        "city": "Le Mans",
+        "country": "France",
+        "countryCode": "FR",
+        "lat": 47.956,
+        "lng": 0.2075
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-14",
+      "dateEnd": "2027-05-16"
+    },
+    {
+      "id": "superformula-2027-e03",
+      "seriesId": "superformula",
+      "eventName": "Super Formula Round 5 – Autopolis",
+      "round": 3,
+      "circuit": {
+        "name": "Autopolis",
+        "city": "Kamitsue",
+        "country": "Japan",
+        "countryCode": "JP",
+        "lat": 33.0633,
+        "lng": 131.0747,
+        "lengthKm": 4.673,
+        "lapRecord": {
+          "time": "1:26.960",
+          "driver": "Naoki Yamamoto",
+          "car": "Dallara SF19",
+          "year": 2020
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-14",
+      "dateEnd": "2027-05-16"
+    },
+    {
+      "id": "nascar-2027-r15",
+      "seriesId": "nascar",
+      "eventName": "ECOSAVE 400",
+      "round": 15,
+      "circuit": {
+        "name": "Dover Motor Speedway",
+        "city": "Dover",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 39.19,
+        "lng": -75.5303
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-16",
+      "dateEnd": "2027-05-16"
+    },
+    {
+      "id": "indycar-2027-r08",
+      "seriesId": "indycar",
+      "eventName": "111th Running of the Indianapolis 500",
+      "round": 8,
+      "circuit": {
+        "name": "Indianapolis Motor Speedway",
+        "city": "Indianapolis",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 39.7955,
+        "lng": -86.2347,
+        "lengthKm": 4.023,
+        "lapRecord": {
+          "time": "0:37.895",
+          "driver": "Arie Luyendyk",
+          "car": "Reynard 95I-Ford Cosworth",
+          "year": 1996
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying Day 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying Day 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Carb Day",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-18",
+      "dateEnd": "2027-05-30"
+    },
+    {
+      "id": "f2-2027-r04",
+      "seriesId": "f2",
+      "eventName": "Canada",
+      "round": 4,
+      "circuit": {
+        "name": "Circuit Gilles Villeneuve",
+        "city": "Montreal",
+        "country": "Canada",
+        "countryCode": "CA",
+        "lat": 45.5,
+        "lng": -73.5228,
+        "lengthKm": 4.361,
+        "lapRecord": {
+          "time": "1:13.078",
+          "driver": "Valtteri Bottas",
+          "car": "Mercedes-AMG F1 W10 EQ Power+",
+          "year": 2019
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-20",
+      "dateEnd": "2027-05-23"
+    },
+    {
+      "id": "f3-2027-r04",
+      "seriesId": "f3",
+      "eventName": "Canada",
+      "round": 4,
+      "circuit": {
+        "name": "Circuit Gilles Villeneuve",
+        "city": "Montreal",
+        "country": "Canada",
+        "countryCode": "CA",
+        "lat": 45.5,
+        "lng": -73.5228,
+        "lengthKm": 4.361,
+        "lapRecord": {
+          "time": "1:13.078",
+          "driver": "Valtteri Bottas",
+          "car": "Mercedes-AMG F1 W10 EQ Power+",
+          "year": 2019
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-20",
+      "dateEnd": "2027-05-23"
+    },
+    {
+      "id": "gtworld-2027-r03",
+      "seriesId": "gtworld",
+      "eventName": "GT World Imola",
+      "round": 3,
+      "circuit": {
+        "name": "Autodromo Enzo e Dino Ferrari",
+        "city": "Imola",
+        "country": "Italy",
+        "countryCode": "IT",
+        "lat": 44.3439,
+        "lng": 11.7167,
+        "lengthKm": 4.909,
+        "lapRecord": {
+          "time": "1:15.484",
+          "driver": "Lewis Hamilton",
+          "car": "Mercedes-AMG F1 W11 EQ Performance",
+          "year": 2020
+        }
+      },
+      "sessions": [
+        {
+          "type": "Free Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Free Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-21",
+      "dateEnd": "2027-05-23"
+    },
+    {
+      "id": "wsbk-2027-r05",
+      "seriesId": "wsbk",
+      "eventName": "WorldSBK Aragón",
+      "round": 5,
+      "circuit": {
+        "name": "MotorLand Aragón",
+        "city": "Alcañiz",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 41.1274,
+        "lng": -0.2519
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-21",
+      "dateEnd": "2027-05-23"
     },
     {
       "id": "f1-2027-r07",
@@ -370,6 +3319,524 @@
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Canada%20carbon.png"
     },
     {
+      "id": "nascar-2027-r16",
+      "seriesId": "nascar",
+      "eventName": "NASCAR Cup Series All-Star Race",
+      "round": 16,
+      "circuit": {
+        "name": "North Wilkesboro Speedway",
+        "city": "North Wilkesboro",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 36.1611,
+        "lng": -81.1022
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-23",
+      "dateEnd": "2027-05-23"
+    },
+    {
+      "id": "nls-2027-24h",
+      "seriesId": "nls",
+      "eventName": "ADAC RAVENOL 24h Nürburgring",
+      "round": 4,
+      "circuit": {
+        "name": "Nürburgring Gesamtstrecke",
+        "city": "Nürburg",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.3356,
+        "lng": 6.9475,
+        "lengthKm": 25.378,
+        "lapRecord": {
+          "time": "8:08.006",
+          "driver": "Daniel Keilwitz",
+          "car": "Ferrari 296 GT3",
+          "year": 2023
+        }
+      },
+      "sessions": [
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "2027-05-27T11:15:00Z",
+          "endTimeUTC": "2027-05-27T13:15:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "2027-05-27T18:00:00Z",
+          "endTimeUTC": "2027-05-27T21:30:00Z"
+        },
+        {
+          "type": "Top Quali 1",
+          "startTimeUTC": "2027-05-28T08:15:00Z",
+          "endTimeUTC": "2027-05-28T08:45:00Z"
+        },
+        {
+          "type": "Top Quali 2",
+          "startTimeUTC": "2027-05-28T09:05:00Z",
+          "endTimeUTC": "2027-05-28T09:35:00Z"
+        },
+        {
+          "type": "Qualifying 3",
+          "startTimeUTC": "2027-05-28T10:00:00Z",
+          "endTimeUTC": "2027-05-28T11:05:00Z"
+        },
+        {
+          "type": "Top Quali 3",
+          "startTimeUTC": "2027-05-28T11:45:00Z",
+          "endTimeUTC": "2027-05-28T12:35:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "2027-05-29T08:00:00Z",
+          "endTimeUTC": "2027-05-29T09:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-05-29T13:00:00Z",
+          "endTimeUTC": "2027-05-30T13:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-27",
+      "dateEnd": "2027-05-29"
+    },
+    {
+      "id": "moto2-2027-r08",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Italy",
+      "round": 8,
+      "circuit": {
+        "name": "Autodromo Internazionale del Mugello",
+        "city": "Scarperia",
+        "country": "Italy",
+        "countryCode": "IT",
+        "lat": 43.9975,
+        "lng": 11.3719
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-28",
+      "dateEnd": "2027-05-30"
+    },
+    {
+      "id": "moto3-2027-r08",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Italy",
+      "round": 8,
+      "circuit": {
+        "name": "Autodromo Internazionale del Mugello",
+        "city": "Scarperia",
+        "country": "Italy",
+        "countryCode": "IT",
+        "lat": 43.9975,
+        "lng": 11.3719
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-28",
+      "dateEnd": "2027-05-30"
+    },
+    {
+      "id": "motogp-2027-r08",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF ITALY",
+      "round": 8,
+      "circuit": {
+        "name": "Autodromo Internazionale del Mugello",
+        "city": "Scarperia",
+        "country": "Italy",
+        "countryCode": "IT",
+        "lat": 43.9975,
+        "lng": 11.3719
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-28",
+      "dateEnd": "2027-05-30"
+    },
+    {
+      "id": "fe-2027-r12",
+      "seriesId": "fe",
+      "eventName": "British E-Prix",
+      "round": 12,
+      "circuit": {
+        "name": "Brands Hatch",
+        "city": "West Kingsdown",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "lat": 51.3569,
+        "lng": 0.2631
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-29",
+      "dateEnd": "2027-05-29"
+    },
+    {
+      "id": "fe-2027-r13",
+      "seriesId": "fe",
+      "eventName": "British E-Prix II",
+      "round": 13,
+      "circuit": {
+        "name": "Brands Hatch",
+        "city": "West Kingsdown",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "lat": 51.3569,
+        "lng": 0.2631
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-30",
+      "dateEnd": "2027-05-30"
+    },
+    {
+      "id": "nascar-2027-r17",
+      "seriesId": "nascar",
+      "eventName": "Coca-Cola 600",
+      "round": 17,
+      "circuit": {
+        "name": "Charlotte Motor Speedway",
+        "city": "Concord",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 35.3522,
+        "lng": -80.6831
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-30",
+      "dateEnd": "2027-05-30"
+    },
+    {
+      "id": "iomtt-2027",
+      "seriesId": "iomtt",
+      "eventName": "Isle of Man TT 2027",
+      "round": 1,
+      "circuit": {
+        "name": "Snaefell Mountain Course",
+        "city": "Douglas",
+        "country": "Isle of Man",
+        "countryCode": "IM",
+        "lat": 54.1857,
+        "lng": -4.5305,
+        "lengthKm": 60.72,
+        "lapRecord": {
+          "time": "16:36.114",
+          "driver": "Peter Hickman",
+          "car": "BMW M1000RR (Superstock)",
+          "year": 2023
+        }
+      },
+      "sessions": [
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 4",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superbike TT",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Supersport TT Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superstock TT",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sidecar TT Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Supersport TT Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sportbike TT Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Senior TT",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sidecar TT Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sportbike TT Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-05-31",
+      "dateEnd": "2027-06-12"
+    },
+    {
+      "id": "f2-2027-r05",
+      "seriesId": "f2",
+      "eventName": "Monaco",
+      "round": 5,
+      "circuit": {
+        "name": "Circuit de Monaco",
+        "city": "Monte Carlo",
+        "country": "Monaco",
+        "countryCode": "MC",
+        "lat": 43.7347,
+        "lng": 7.4206,
+        "lengthKm": 3.337,
+        "lapRecord": {
+          "time": "1:12.909",
+          "driver": "Lewis Hamilton",
+          "car": "Mercedes-AMG F1 W12 E Performance",
+          "year": 2021
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-03",
+      "dateEnd": "2027-06-06"
+    },
+    {
+      "id": "f3-2027-r05",
+      "seriesId": "f3",
+      "eventName": "Monaco",
+      "round": 5,
+      "circuit": {
+        "name": "Circuit de Monaco",
+        "city": "Monte Carlo",
+        "country": "Monaco",
+        "countryCode": "MC",
+        "lat": 43.7347,
+        "lng": 7.4206,
+        "lengthKm": 3.337,
+        "lapRecord": {
+          "time": "1:12.909",
+          "driver": "Lewis Hamilton",
+          "car": "Mercedes-AMG F1 W12 E Performance",
+          "year": 2021
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-03",
+      "dateEnd": "2027-06-06"
+    },
+    {
+      "id": "imsa-2027-r05",
+      "seriesId": "imsa",
+      "eventName": "Chevrolet Detroit Sports Car Classic",
+      "round": 5,
+      "circuit": {
+        "name": "Detroit Grand Prix Street Circuit",
+        "city": "Detroit",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 42.3314,
+        "lng": -83.0458,
+        "lengthKm": 2.647,
+        "lapRecord": {
+          "time": "1:01.9410",
+          "driver": "Kyle Kirkwood",
+          "car": "Dallara DW12",
+          "year": 2023
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-04",
+      "dateEnd": "2027-06-05"
+    },
+    {
+      "id": "indycar-2027-r09",
+      "seriesId": "indycar",
+      "eventName": "Chevrolet Detroit Grand Prix",
+      "round": 9,
+      "circuit": {
+        "name": "Streets of Detroit",
+        "city": "Detroit",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 42.3293,
+        "lng": -83.0458,
+        "lengthKm": 2.647,
+        "lapRecord": {
+          "time": "1:01.9410",
+          "driver": "Kyle Kirkwood",
+          "car": "Dallara DW12",
+          "year": 2023
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-04",
+      "dateEnd": "2027-06-06"
+    },
+    {
+      "id": "wsbk-2027-r06",
+      "seriesId": "wsbk",
+      "eventName": "WorldSBK Most",
+      "round": 6,
+      "circuit": {
+        "name": "Autodrom Most",
+        "city": "Most",
+        "country": "Czech Republic",
+        "countryCode": "CZ",
+        "lat": 50.5225,
+        "lng": 13.6006
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-04",
+      "dateEnd": "2027-06-06"
+    },
+    {
       "id": "f1-2027-r08",
       "seriesId": "f1",
       "eventName": "Monaco Grand Prix",
@@ -412,6 +3879,335 @@
       "dateStart": "2027-06-04",
       "dateEnd": "2027-06-06",
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Monaco%20carbon.png"
+    },
+    {
+      "id": "nascar-2027-r18",
+      "seriesId": "nascar",
+      "eventName": "Cracker Barrel 400",
+      "round": 18,
+      "circuit": {
+        "name": "Nashville Superspeedway",
+        "city": "Lebanon",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 36.0467,
+        "lng": -86.3861
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-06",
+      "dateEnd": "2027-06-06"
+    },
+    {
+      "id": "wec-2027-r05",
+      "seriesId": "wec",
+      "eventName": "24 Hours of Le Mans",
+      "round": 5,
+      "circuit": {
+        "name": "Circuit de la Sarthe",
+        "city": "Le Mans",
+        "country": "France",
+        "countryCode": "FR",
+        "lat": 47.9562,
+        "lng": 0.2075,
+        "lengthKm": 13.626,
+        "lapRecord": {
+          "time": "3:17.297",
+          "driver": "Mike Conway",
+          "car": "Toyota TS050 Hybrid (LMP1)",
+          "year": 2019
+        }
+      },
+      "sessions": [
+        {
+          "type": "Test Day",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Hyperpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-06",
+      "dateEnd": "2027-06-13"
+    },
+    {
+      "id": "moto2-2027-r09",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Catalonia",
+      "round": 9,
+      "circuit": {
+        "name": "Circuit de Barcelona-Catalunya",
+        "city": "Montmeló",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 41.57,
+        "lng": 2.2611
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-11",
+      "dateEnd": "2027-06-13"
+    },
+    {
+      "id": "moto3-2027-r09",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Catalonia",
+      "round": 9,
+      "circuit": {
+        "name": "Circuit de Barcelona-Catalunya",
+        "city": "Montmeló",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 41.57,
+        "lng": 2.2611
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-11",
+      "dateEnd": "2027-06-13"
+    },
+    {
+      "id": "motogp-2027-r09",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF CATALONIA",
+      "round": 9,
+      "circuit": {
+        "name": "Circuit de Barcelona-Catalunya",
+        "city": "Montmeló",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 41.57,
+        "lng": 2.2611
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-11",
+      "dateEnd": "2027-06-13"
+    },
+    {
+      "id": "indycar-2027-r10",
+      "seriesId": "indycar",
+      "eventName": "Bommarito Automotive Group 500",
+      "round": 10,
+      "circuit": {
+        "name": "World Wide Technology Raceway",
+        "city": "Madison",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 38.6459,
+        "lng": -90.1363,
+        "lengthKm": 2.012,
+        "lapRecord": {
+          "time": "0:24.6317",
+          "driver": "Josef Newgarden",
+          "car": "Dallara DW12",
+          "year": 2017
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-12",
+      "dateEnd": "2027-06-13"
+    },
+    {
+      "id": "nascar-2027-r19",
+      "seriesId": "nascar",
+      "eventName": "NASCAR Cup Series Race at Pocono",
+      "round": 19,
+      "circuit": {
+        "name": "Pocono Raceway",
+        "city": "Long Pond",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 41.0556,
+        "lng": -75.5097
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-13",
+      "dateEnd": "2027-06-13"
+    },
+    {
+      "id": "dtm-2027-r03",
+      "seriesId": "dtm",
+      "eventName": "DTM Lausitzring",
+      "round": 3,
+      "circuit": {
+        "name": "Dekra Lausitzring",
+        "city": "Klettwitz",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 51.5233,
+        "lng": 13.9361,
+        "lengthKm": 4.345,
+        "lapRecord": {
+          "time": "1:32.059",
+          "driver": "Scott Mansell",
+          "car": "Benetton B197 (EuroBOSS)",
+          "year": 2004
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-18",
+      "dateEnd": "2027-06-20"
+    },
+    {
+      "id": "fe-2027-r14",
+      "seriesId": "fe",
+      "eventName": "Zandvoort E-Prix",
+      "round": 14,
+      "circuit": {
+        "name": "Circuit Zandvoort",
+        "city": "Zandvoort",
+        "country": "Netherlands",
+        "countryCode": "NL",
+        "lat": 52.3888,
+        "lng": 4.5409
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-18",
+      "dateEnd": "2027-06-18"
+    },
+    {
+      "id": "wsbk-2027-r07",
+      "seriesId": "wsbk",
+      "eventName": "WorldSBK Misano",
+      "round": 7,
+      "circuit": {
+        "name": "Misano World Circuit Marco Simoncelli",
+        "city": "Misano Adriatico",
+        "country": "Italy",
+        "countryCode": "IT",
+        "lat": 43.9647,
+        "lng": 12.6839
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-18",
+      "dateEnd": "2027-06-20"
     },
     {
       "id": "f1-2027-r09",
@@ -458,6 +4254,571 @@
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Portugal%20carbon.png"
     },
     {
+      "id": "fe-2027-r15",
+      "seriesId": "fe",
+      "eventName": "Zandvoort E-Prix II",
+      "round": 15,
+      "circuit": {
+        "name": "Circuit Zandvoort",
+        "city": "Zandvoort",
+        "country": "Netherlands",
+        "countryCode": "NL",
+        "lat": 52.3888,
+        "lng": 4.5409
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-19",
+      "dateEnd": "2027-06-19"
+    },
+    {
+      "id": "nascar-2027-r20",
+      "seriesId": "nascar",
+      "eventName": "Firekeepers Casino 400",
+      "round": 20,
+      "circuit": {
+        "name": "Michigan International Speedway",
+        "city": "Brooklyn",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 42.0689,
+        "lng": -84.2403
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-20",
+      "dateEnd": "2027-06-20"
+    },
+    {
+      "id": "gtworld-2027-r04",
+      "seriesId": "gtworld",
+      "eventName": "GT World 24 Hours of Spa",
+      "round": 4,
+      "circuit": {
+        "name": "Circuit de Spa-Francorchamps",
+        "city": "Stavelot",
+        "country": "Belgium",
+        "countryCode": "BE",
+        "lat": 50.4372,
+        "lng": 5.9714,
+        "lengthKm": 7.004,
+        "lapRecord": {
+          "time": "1:44.701",
+          "driver": "Sergio Pérez",
+          "car": "Red Bull Racing RB20",
+          "year": 2024
+        }
+      },
+      "sessions": [
+        {
+          "type": "Free Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Free Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 4",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Combined Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Night Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-24",
+      "dateEnd": "2027-06-27"
+    },
+    {
+      "id": "imsa-2027-r06",
+      "seriesId": "imsa",
+      "eventName": "Sahlen's Six Hours of The Glen",
+      "round": 6,
+      "circuit": {
+        "name": "Watkins Glen International",
+        "city": "Watkins Glen",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 42.3369,
+        "lng": -76.9271,
+        "lengthKm": 5.552,
+        "lapRecord": {
+          "time": "1:29.657",
+          "driver": "Olivier Pla",
+          "car": "Mazda RT24-P (DPi)",
+          "year": 2019
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-24",
+      "dateEnd": "2027-06-27"
+    },
+    {
+      "id": "indycar-2027-r11",
+      "seriesId": "indycar",
+      "eventName": "XPEL Grand Prix at Road America",
+      "round": 11,
+      "circuit": {
+        "name": "Road America",
+        "city": "Elkhart Lake",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 43.7978,
+        "lng": -87.9893,
+        "lengthKm": 6.515,
+        "lapRecord": {
+          "time": "1:49.676",
+          "driver": "Filipe Albuquerque",
+          "car": "Acura ARX-06 (LMDh)",
+          "year": 2023
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-25",
+      "dateEnd": "2027-06-27"
+    },
+    {
+      "id": "moto2-2027-r10",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of The Netherlands",
+      "round": 10,
+      "circuit": {
+        "name": "TT Circuit Assen",
+        "city": "Assen",
+        "country": "Netherlands",
+        "countryCode": "NL",
+        "lat": 52.9614,
+        "lng": 6.5228
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-25",
+      "dateEnd": "2027-06-27"
+    },
+    {
+      "id": "moto3-2027-r10",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of The Netherlands",
+      "round": 10,
+      "circuit": {
+        "name": "TT Circuit Assen",
+        "city": "Assen",
+        "country": "Netherlands",
+        "countryCode": "NL",
+        "lat": 52.9614,
+        "lng": 6.5228
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-25",
+      "dateEnd": "2027-06-27"
+    },
+    {
+      "id": "motogp-2027-r10",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF THE NETHERLANDS",
+      "round": 10,
+      "circuit": {
+        "name": "TT Circuit Assen",
+        "city": "Assen",
+        "country": "Netherlands",
+        "countryCode": "NL",
+        "lat": 52.9614,
+        "lng": 6.5228
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-25",
+      "dateEnd": "2027-06-27"
+    },
+    {
+      "id": "superformula-2027-e04",
+      "seriesId": "superformula",
+      "eventName": "Super Formula Round 6 – Sugo",
+      "round": 4,
+      "circuit": {
+        "name": "Sports Land Sugo",
+        "city": "Murata",
+        "country": "Japan",
+        "countryCode": "JP",
+        "lat": 38.14,
+        "lng": 140.7197,
+        "lengthKm": 3.704,
+        "lapRecord": {
+          "time": "1:06.350",
+          "driver": "Nick Cassidy",
+          "car": "Dallara SF19",
+          "year": 2020
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-25",
+      "dateEnd": "2027-06-27"
+    },
+    {
+      "id": "fe-2027-r16",
+      "seriesId": "fe",
+      "eventName": "Madrid E-Prix",
+      "round": 16,
+      "circuit": {
+        "name": "Circuito del Jarama",
+        "city": "San Sebastián de los Reyes",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 40.6172,
+        "lng": -3.5856
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "2027-06-26T07:30:00Z",
+          "endTimeUTC": "2027-06-26T08:15:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "2027-06-26T10:00:00Z",
+          "endTimeUTC": "2027-06-26T11:10:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "2027-06-26T15:00:00Z",
+          "endTimeUTC": "2027-06-26T16:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-26",
+      "dateEnd": "2027-06-26"
+    },
+    {
+      "id": "fe-2027-r17",
+      "seriesId": "fe",
+      "eventName": "Madrid E-Prix II",
+      "round": 17,
+      "circuit": {
+        "name": "Circuito del Jarama",
+        "city": "San Sebastián de los Reyes",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 40.6172,
+        "lng": -3.5856
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z",
+          "endTimeUTC": "2027-06-27T08:15:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z",
+          "endTimeUTC": "2027-06-27T11:10:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-27",
+      "dateEnd": "2027-06-27"
+    },
+    {
+      "id": "nascar-2027-r21",
+      "seriesId": "nascar",
+      "eventName": "eero 400",
+      "round": 21,
+      "circuit": {
+        "name": "Chicagoland Speedway",
+        "city": "Joliet",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 41.475,
+        "lng": -88.0581
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-06-27",
+      "dateEnd": "2027-06-27"
+    },
+    {
+      "id": "dtm-2027-r04",
+      "seriesId": "dtm",
+      "eventName": "DTM Norisring",
+      "round": 4,
+      "circuit": {
+        "name": "Norisring",
+        "city": "Nuremberg",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 49.4478,
+        "lng": 11.0553,
+        "lengthKm": 2.3,
+        "lapRecord": {
+          "time": "0:46.618",
+          "driver": "Nico Müller",
+          "car": "Audi RS5 Turbo DTM",
+          "year": 2019
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-02",
+      "dateEnd": "2027-07-04"
+    },
+    {
+      "id": "f2-2027-r06",
+      "seriesId": "f2",
+      "eventName": "Great Britain",
+      "round": 6,
+      "circuit": {
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "lat": 52.0786,
+        "lng": -1.0169,
+        "lengthKm": 5.891,
+        "lapRecord": {
+          "time": "1:27.097",
+          "driver": "Max Verstappen",
+          "car": "Red Bull RB16",
+          "year": 2020
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-02",
+      "dateEnd": "2027-07-04"
+    },
+    {
+      "id": "f3-2027-r06",
+      "seriesId": "f3",
+      "eventName": "Great Britain",
+      "round": 6,
+      "circuit": {
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "lat": 52.0786,
+        "lng": -1.0169,
+        "lengthKm": 5.891,
+        "lapRecord": {
+          "time": "1:27.097",
+          "driver": "Max Verstappen",
+          "car": "Red Bull RB16",
+          "year": 2020
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-02",
+      "dateEnd": "2027-07-04"
+    },
+    {
+      "id": "indycar-2027-r12",
+      "seriesId": "indycar",
+      "eventName": "Honda Indy 200 at Mid-Ohio",
+      "round": 12,
+      "circuit": {
+        "name": "Mid-Ohio Sports Car Course",
+        "city": "Lexington",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 40.6828,
+        "lng": -82.6368,
+        "lengthKm": 3.634,
+        "lapRecord": {
+          "time": "1:10.034",
+          "driver": "Marco Werner",
+          "car": "Audi R10 TDI (LMP1)",
+          "year": 2008
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-02",
+      "dateEnd": "2027-07-04"
+    },
+    {
       "id": "f1-2027-r10",
       "seriesId": "f1",
       "eventName": "British Grand Prix",
@@ -500,6 +4861,337 @@
       "dateStart": "2027-07-02",
       "dateEnd": "2027-07-04",
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Great Britain%20carbon.png"
+    },
+    {
+      "id": "nls-2027-r04",
+      "seriesId": "nls",
+      "eventName": "NLS 3",
+      "round": 5,
+      "circuit": {
+        "name": "Nürburgring Nordschleife",
+        "city": "Nürburg",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.3356,
+        "lng": 6.9475,
+        "lengthKm": 20.832,
+        "lapRecord": {
+          "time": "8:07.507",
+          "driver": "Marc Lieb / Arno Klasen",
+          "car": "Porsche 911 (997 II) GT3 R",
+          "year": 2010
+        }
+      },
+      "sessions": [
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-03",
+      "dateEnd": "2027-07-03"
+    },
+    {
+      "id": "nascar-2027-r22",
+      "seriesId": "nascar",
+      "eventName": "Iowa Corn 350 Powered by Ethanol",
+      "round": 22,
+      "circuit": {
+        "name": "Iowa Speedway",
+        "city": "Newton",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 41.6781,
+        "lng": -93.0128
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-04",
+      "dateEnd": "2027-07-04"
+    },
+    {
+      "id": "f2-2027-r07",
+      "seriesId": "f2",
+      "eventName": "Austria",
+      "round": 7,
+      "circuit": {
+        "name": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "countryCode": "AT",
+        "lat": 47.2197,
+        "lng": 14.7647,
+        "lengthKm": 4.326,
+        "lapRecord": {
+          "time": "1:07.924",
+          "driver": "Oscar Piastri",
+          "car": "McLaren MCL39",
+          "year": 2025
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-09",
+      "dateEnd": "2027-07-11"
+    },
+    {
+      "id": "f3-2027-r07",
+      "seriesId": "f3",
+      "eventName": "Austria",
+      "round": 7,
+      "circuit": {
+        "name": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria",
+        "countryCode": "AT",
+        "lat": 47.2197,
+        "lng": 14.7647,
+        "lengthKm": 4.326,
+        "lapRecord": {
+          "time": "1:07.924",
+          "driver": "Oscar Piastri",
+          "car": "McLaren MCL39",
+          "year": 2025
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-09",
+      "dateEnd": "2027-07-11"
+    },
+    {
+      "id": "imsa-2027-r07",
+      "seriesId": "imsa",
+      "eventName": "Chevrolet Grand Prix",
+      "round": 7,
+      "circuit": {
+        "name": "Canadian Tire Motorsport Park",
+        "city": "Bowmanville",
+        "country": "Canada",
+        "countryCode": "CA",
+        "lat": 43.9444,
+        "lng": -78.6733,
+        "lengthKm": 3.957,
+        "lapRecord": {
+          "time": "1:05.823",
+          "driver": "Marco Werner",
+          "car": "Audi R10 TDI (LMP1)",
+          "year": 2008
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-09",
+      "dateEnd": "2027-07-11"
+    },
+    {
+      "id": "moto2-2027-r11",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Germany",
+      "round": 11,
+      "circuit": {
+        "name": "Sachsenring",
+        "city": "Hohenstein-Ernstthal",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.7911,
+        "lng": 12.6886
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-09",
+      "dateEnd": "2027-07-11"
+    },
+    {
+      "id": "moto3-2027-r11",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Germany",
+      "round": 11,
+      "circuit": {
+        "name": "Sachsenring",
+        "city": "Hohenstein-Ernstthal",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.7911,
+        "lng": 12.6886
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-09",
+      "dateEnd": "2027-07-11"
+    },
+    {
+      "id": "motogp-2027-r11",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF GERMANY",
+      "round": 11,
+      "circuit": {
+        "name": "Sachsenring",
+        "city": "Hohenstein-Ernstthal",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.7911,
+        "lng": 12.6886
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-09",
+      "dateEnd": "2027-07-11"
+    },
+    {
+      "id": "wec-2027-r06",
+      "seriesId": "wec",
+      "eventName": "6 Hours of São Paulo",
+      "round": 6,
+      "circuit": {
+        "name": "Autodromo Jose Carlos Pace",
+        "city": "São Paulo",
+        "country": "Brazil",
+        "countryCode": "BR",
+        "lat": -23.7014,
+        "lng": -46.6969,
+        "lengthKm": 4.309,
+        "lapRecord": {
+          "time": "1:10.540",
+          "driver": "Valtteri Bottas",
+          "car": "Mercedes AMG F1 W09 EQ Power+",
+          "year": 2018
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-09",
+      "dateEnd": "2027-07-11"
+    },
+    {
+      "id": "wsbk-2027-r08",
+      "seriesId": "wsbk",
+      "eventName": "WorldSBK Donington Park",
+      "round": 8,
+      "circuit": {
+        "name": "Donington Park",
+        "city": "Castle Donington",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "lat": 52.8302,
+        "lng": -1.3751
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-09",
+      "dateEnd": "2027-07-11"
     },
     {
       "id": "f1-2027-r11",
@@ -546,6 +5238,329 @@
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Austria%20carbon.png"
     },
     {
+      "id": "fe-2027-r18",
+      "seriesId": "fe",
+      "eventName": "Shanghai E-Prix",
+      "round": 18,
+      "circuit": {
+        "name": "Shanghai International Circuit",
+        "city": "Shanghai",
+        "country": "China",
+        "countryCode": "CN",
+        "lat": 31.3389,
+        "lng": 121.22,
+        "lengthKm": 3.051,
+        "lapRecord": {
+          "time": "1:10.564",
+          "driver": "Nick Cassidy",
+          "car": "Jaguar I-Type 7",
+          "year": 2025
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-10",
+      "dateEnd": "2027-07-10"
+    },
+    {
+      "id": "fe-2027-r19",
+      "seriesId": "fe",
+      "eventName": "Shanghai E-Prix II",
+      "round": 19,
+      "circuit": {
+        "name": "Shanghai International Circuit",
+        "city": "Shanghai",
+        "country": "China",
+        "countryCode": "CN",
+        "lat": 31.3389,
+        "lng": 121.22,
+        "lengthKm": 3.051,
+        "lapRecord": {
+          "time": "1:10.564",
+          "driver": "Nick Cassidy",
+          "car": "Jaguar I-Type 7",
+          "year": 2025
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-11",
+      "dateEnd": "2027-07-11"
+    },
+    {
+      "id": "nascar-2027-r23",
+      "seriesId": "nascar",
+      "eventName": "Toyota / Save Mart 350",
+      "round": 23,
+      "circuit": {
+        "name": "Sonoma Raceway",
+        "city": "Sonoma",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 38.1611,
+        "lng": -122.4553
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-11",
+      "dateEnd": "2027-07-11"
+    },
+    {
+      "id": "gtworld-2027-r05",
+      "seriesId": "gtworld",
+      "eventName": "GT World Misano",
+      "round": 5,
+      "circuit": {
+        "name": "Misano World Circuit Marco Simoncelli",
+        "city": "Misano Adriatico",
+        "country": "Italy",
+        "countryCode": "IT",
+        "lat": 43.9628,
+        "lng": 12.6836,
+        "lengthKm": 4.226,
+        "lapRecord": {
+          "time": "1:20.042",
+          "driver": "Haralds Šlēgelmilhs",
+          "car": "Dallara T12 (BOSS GP/Formula Renault 3.5)",
+          "year": 2024
+        }
+      },
+      "sessions": [
+        {
+          "type": "Free Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Free Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1 - Group A",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1 - Group B",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2 - Group A",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2 - Group B",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-16",
+      "dateEnd": "2027-07-18"
+    },
+    {
+      "id": "indycar-2027-r13",
+      "seriesId": "indycar",
+      "eventName": "INDYCAR Grand Prix of Barcelona",
+      "round": 13,
+      "circuit": {
+        "name": "Circuit de Barcelona-Catalunya",
+        "city": "Barcelona",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 41.57,
+        "lng": 2.2611,
+        "lengthKm": 4.657,
+        "lapRecord": {
+          "time": "1:15.743",
+          "driver": "Oscar Piastri",
+          "car": "McLaren MCL39",
+          "year": 2025
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-16",
+      "dateEnd": "2027-07-18"
+    },
+    {
+      "id": "moto2-2027-r12",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Czechia",
+      "round": 12,
+      "circuit": {
+        "name": "CREDITAS Autodrom Brno",
+        "city": "Brno",
+        "country": "Czechia",
+        "countryCode": "CZ",
+        "lat": 49.2036,
+        "lng": 16.4317
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-16",
+      "dateEnd": "2027-07-18"
+    },
+    {
+      "id": "moto3-2027-r12",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Czechia",
+      "round": 12,
+      "circuit": {
+        "name": "CREDITAS Autodrom Brno",
+        "city": "Brno",
+        "country": "Czechia",
+        "countryCode": "CZ",
+        "lat": 49.2036,
+        "lng": 16.4317
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-16",
+      "dateEnd": "2027-07-18"
+    },
+    {
+      "id": "motogp-2027-r12",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF CZECHIA",
+      "round": 12,
+      "circuit": {
+        "name": "CREDITAS Autodrom Brno",
+        "city": "Brno",
+        "country": "Czechia",
+        "countryCode": "CZ",
+        "lat": 49.2036,
+        "lng": 16.4317
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-16",
+      "dateEnd": "2027-07-18"
+    },
+    {
+      "id": "superformula-2027-e05",
+      "seriesId": "superformula",
+      "eventName": "Super Formula Rounds 7–8 – Fuji",
+      "round": 5,
+      "circuit": {
+        "name": "Fuji Speedway",
+        "city": "Oyama",
+        "country": "Japan",
+        "countryCode": "JP",
+        "lat": 35.3717,
+        "lng": 138.9258,
+        "lengthKm": 4.563,
+        "lapRecord": {
+          "time": "1:21.391",
+          "driver": "Nirei Fukuzumi",
+          "car": "Dallara SF19",
+          "year": 2020
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-16",
+      "dateEnd": "2027-07-18"
+    },
+    {
+      "id": "nascar-2027-r24",
+      "seriesId": "nascar",
+      "eventName": "NASCAR Cup Series Race at Atlanta",
+      "round": 24,
+      "circuit": {
+        "name": "Atlanta Motor Speedway",
+        "city": "Hampton",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 33.3847,
+        "lng": -84.3131
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-18",
+      "dateEnd": "2027-07-18"
+    },
+    {
       "id": "f1-2027-r12",
       "seriesId": "f1",
       "eventName": "Belgian Grand Prix",
@@ -588,6 +5603,200 @@
       "dateStart": "2027-07-23",
       "dateEnd": "2027-07-25",
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Belgium%20carbon.png"
+    },
+    {
+      "id": "fe-2027-r20",
+      "seriesId": "fe",
+      "eventName": "Tokyo E-Prix",
+      "round": 20,
+      "circuit": {
+        "name": "Tokyo Street Circuit",
+        "city": "Tokyo",
+        "country": "Japan",
+        "countryCode": "JP",
+        "lat": 35.6762,
+        "lng": 139.6503,
+        "lengthKm": 2.575,
+        "lapRecord": {
+          "time": "1:13.251",
+          "driver": "Dan Ticktum",
+          "car": "Porsche 99X Electric",
+          "year": 2026
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-24",
+      "dateEnd": "2027-07-24"
+    },
+    {
+      "id": "fe-2027-r21",
+      "seriesId": "fe",
+      "eventName": "Tokyo E-Prix II",
+      "round": 21,
+      "circuit": {
+        "name": "Tokyo Street Circuit",
+        "city": "Tokyo",
+        "country": "Japan",
+        "countryCode": "JP",
+        "lat": 35.6762,
+        "lng": 139.6503,
+        "lengthKm": 2.575,
+        "lapRecord": {
+          "time": "1:13.251",
+          "driver": "Dan Ticktum",
+          "car": "Porsche 99X Electric",
+          "year": 2026
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-25",
+      "dateEnd": "2027-07-25"
+    },
+    {
+      "id": "nascar-2027-r25",
+      "seriesId": "nascar",
+      "eventName": "NASCAR Cup Series Race at Indianapolis",
+      "round": 25,
+      "circuit": {
+        "name": "Indianapolis Motor Speedway",
+        "city": "Indianapolis",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 39.795,
+        "lng": -86.2353
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-25",
+      "dateEnd": "2027-07-25"
+    },
+    {
+      "id": "gtworld-2027-r06",
+      "seriesId": "gtworld",
+      "eventName": "GT World Magny-Cours",
+      "round": 6,
+      "circuit": {
+        "name": "Circuit de Nevers Magny-Cours",
+        "city": "Magny-Cours",
+        "country": "France",
+        "countryCode": "FR",
+        "lat": 46.8642,
+        "lng": 3.1636,
+        "lengthKm": 4.411,
+        "lapRecord": {
+          "time": "1:15.377",
+          "driver": "Michael Schumacher",
+          "car": "Ferrari F2004",
+          "year": 2004
+        }
+      },
+      "sessions": [
+        {
+          "type": "Free Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Free Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1 - Group A",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1 - Group B",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2 - Group A",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2 - Group B",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-30",
+      "dateEnd": "2027-08-01"
+    },
+    {
+      "id": "indycar-2027-r14",
+      "seriesId": "indycar",
+      "eventName": "OnlyBulls Grand Prix of Portland",
+      "round": 14,
+      "circuit": {
+        "name": "Portland International Raceway",
+        "city": "Portland",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 45.5949,
+        "lng": -122.6894,
+        "lengthKm": 3.166,
+        "lapRecord": {
+          "time": "0:58.7403",
+          "driver": "Carlos Muñoz",
+          "car": "Dallara DW12",
+          "year": 2018
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-07-30",
+      "dateEnd": "2027-08-01"
     },
     {
       "id": "f1-2027-r13",
@@ -634,6 +5843,750 @@
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Hungary%20carbon.png"
     },
     {
+      "id": "nascar-2027-r26",
+      "seriesId": "nascar",
+      "eventName": "Anduril 250 Race the Base",
+      "round": 26,
+      "circuit": {
+        "name": "San Diego Street Course",
+        "city": "San Diego",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 32.7069,
+        "lng": -117.1628
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-01",
+      "dateEnd": "2027-08-01"
+    },
+    {
+      "id": "imsa-2027-r08",
+      "seriesId": "imsa",
+      "eventName": "Motul SportsCar Endurance Grand Prix",
+      "round": 8,
+      "circuit": {
+        "name": "Road America",
+        "city": "Elkhart Lake",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 43.7975,
+        "lng": -87.99,
+        "lengthKm": 6.515,
+        "lapRecord": {
+          "time": "1:49.676",
+          "driver": "Filipe Albuquerque",
+          "car": "Acura ARX-06 (LMDh)",
+          "year": 2023
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-05",
+      "dateEnd": "2027-08-08"
+    },
+    {
+      "id": "dtm-2027-r05",
+      "seriesId": "dtm",
+      "eventName": "DTM Zandvoort",
+      "round": 5,
+      "circuit": {
+        "name": "Circuit Zandvoort",
+        "city": "Zandvoort",
+        "country": "Netherlands",
+        "countryCode": "NL",
+        "lat": 52.3888,
+        "lng": 4.5409,
+        "lengthKm": 4.259,
+        "lapRecord": {
+          "time": "1:11.097",
+          "driver": "Lewis Hamilton",
+          "car": "Mercedes-AMG F1 W12 E Performance",
+          "year": 2021
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-06",
+      "dateEnd": "2027-08-08"
+    },
+    {
+      "id": "nls-2027-r05",
+      "seriesId": "nls",
+      "eventName": "NLS 4",
+      "round": 6,
+      "circuit": {
+        "name": "Nürburgring Nordschleife",
+        "city": "Nürburg",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.3356,
+        "lng": 6.9475,
+        "lengthKm": 20.832,
+        "lapRecord": {
+          "time": "8:07.507",
+          "driver": "Marc Lieb / Arno Klasen",
+          "car": "Porsche 911 (997 II) GT3 R",
+          "year": 2010
+        }
+      },
+      "sessions": [
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-07",
+      "dateEnd": "2027-08-07"
+    },
+    {
+      "id": "indycar-2027-r15",
+      "seriesId": "indycar",
+      "eventName": "Ontario Honda Dealers Indy at Markham",
+      "round": 15,
+      "circuit": {
+        "name": "Streets of Markham",
+        "city": "Markham",
+        "country": "Canada",
+        "countryCode": "CA",
+        "lat": 43.8561,
+        "lng": -79.337,
+        "lengthKm": 3.52
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-13",
+      "dateEnd": "2027-08-15"
+    },
+    {
+      "id": "moto2-2027-r13",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Great Britain",
+      "round": 13,
+      "circuit": {
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "lat": 52.0713,
+        "lng": -1.0147
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-13",
+      "dateEnd": "2027-08-15"
+    },
+    {
+      "id": "moto3-2027-r13",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Great Britain",
+      "round": 13,
+      "circuit": {
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "lat": 52.0713,
+        "lng": -1.0147
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-13",
+      "dateEnd": "2027-08-15"
+    },
+    {
+      "id": "motogp-2027-r13",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF GREAT BRITAIN",
+      "round": 13,
+      "circuit": {
+        "name": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "United Kingdom",
+        "countryCode": "GB",
+        "lat": 52.0713,
+        "lng": -1.0147
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-13",
+      "dateEnd": "2027-08-15"
+    },
+    {
+      "id": "nascar-2027-r27",
+      "seriesId": "nascar",
+      "eventName": "Bristol Night Race",
+      "round": 27,
+      "circuit": {
+        "name": "Bristol Motor Speedway",
+        "city": "Bristol",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 36.5158,
+        "lng": -82.2569
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-14",
+      "dateEnd": "2027-08-14"
+    },
+    {
+      "id": "dtm-2027-r06",
+      "seriesId": "dtm",
+      "eventName": "DTM Nürburgring",
+      "round": 6,
+      "circuit": {
+        "name": "Nürburgring",
+        "city": "Nürburg",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.3356,
+        "lng": 6.9475,
+        "lengthKm": 5.148,
+        "lapRecord": {
+          "time": "1:28.139",
+          "driver": "Max Verstappen",
+          "car": "Red Bull Racing RB16",
+          "year": 2020
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-20",
+      "dateEnd": "2027-08-22"
+    },
+    {
+      "id": "imsa-2027-r09",
+      "seriesId": "imsa",
+      "eventName": "Michelin GT Challenge at VIR",
+      "round": 9,
+      "circuit": {
+        "name": "Virginia International Raceway",
+        "city": "Alton",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 36.5487,
+        "lng": -79.2082,
+        "lengthKm": 5.262,
+        "lapRecord": {
+          "time": "1:36.112",
+          "driver": "Lucas Luhr",
+          "car": "HPD ARX-03a (LMP1)",
+          "year": 2012
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-20",
+      "dateEnd": "2027-08-22"
+    },
+    {
+      "id": "nascar-2027-r28",
+      "seriesId": "nascar",
+      "eventName": "NASCAR Cup Series Race at WWTR",
+      "round": 28,
+      "circuit": {
+        "name": "World Wide Technology Raceway",
+        "city": "Madison",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 38.6258,
+        "lng": -90.1306
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-22",
+      "dateEnd": "2027-08-22"
+    },
+    {
+      "id": "gtworld-2027-r07",
+      "seriesId": "gtworld",
+      "eventName": "GT World Nürburgring",
+      "round": 7,
+      "circuit": {
+        "name": "Nürburgring GP-Strecke",
+        "city": "Nürburg",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.3356,
+        "lng": 6.9475,
+        "lengthKm": 5.148,
+        "lapRecord": {
+          "time": "1:28.139",
+          "driver": "Max Verstappen",
+          "car": "Red Bull Racing RB16",
+          "year": 2020
+        }
+      },
+      "sessions": [
+        {
+          "type": "Free Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Free Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-27",
+      "dateEnd": "2027-08-29"
+    },
+    {
+      "id": "indycar-2027-r16",
+      "seriesId": "indycar",
+      "eventName": "Snap-on INDYCAR Weekend Race 1",
+      "round": 16,
+      "circuit": {
+        "name": "Milwaukee Mile",
+        "city": "West Allis",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 43.0469,
+        "lng": -88.0373,
+        "lengthKm": 1.633,
+        "lapRecord": {
+          "time": "0:21.519",
+          "driver": "Scott Pruett",
+          "car": "Reynard 97I",
+          "year": 1998
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-27",
+      "dateEnd": "2027-08-28"
+    },
+    {
+      "id": "moto2-2027-r14",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of Austria",
+      "round": 14,
+      "circuit": {
+        "name": "Red Bull Ring - Spielberg",
+        "city": "Spielberg",
+        "country": "Austria",
+        "countryCode": "AT",
+        "lat": 47.2197,
+        "lng": 14.7647
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-27",
+      "dateEnd": "2027-08-29"
+    },
+    {
+      "id": "moto3-2027-r14",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of Austria",
+      "round": 14,
+      "circuit": {
+        "name": "Red Bull Ring - Spielberg",
+        "city": "Spielberg",
+        "country": "Austria",
+        "countryCode": "AT",
+        "lat": 47.2197,
+        "lng": 14.7647
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-27",
+      "dateEnd": "2027-08-29"
+    },
+    {
+      "id": "motogp-2027-r14",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF AUSTRIA",
+      "round": 14,
+      "circuit": {
+        "name": "Red Bull Ring - Spielberg",
+        "city": "Spielberg",
+        "country": "Austria",
+        "countryCode": "AT",
+        "lat": 47.2197,
+        "lng": 14.7647
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-27",
+      "dateEnd": "2027-08-29"
+    },
+    {
+      "id": "nascar-2027-r29",
+      "seriesId": "nascar",
+      "eventName": "Coke Zero Sugar 400",
+      "round": 29,
+      "circuit": {
+        "name": "Daytona International Speedway",
+        "city": "Daytona Beach",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 29.1872,
+        "lng": -81.0711
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-28",
+      "dateEnd": "2027-08-28"
+    },
+    {
+      "id": "indycar-2027-r17",
+      "seriesId": "indycar",
+      "eventName": "Snap-on INDYCAR Weekend Race 2",
+      "round": 17,
+      "circuit": {
+        "name": "Milwaukee Mile",
+        "city": "West Allis",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 43.0469,
+        "lng": -88.0373,
+        "lengthKm": 1.633,
+        "lapRecord": {
+          "time": "0:21.519",
+          "driver": "Scott Pruett",
+          "car": "Reynard 97I",
+          "year": 1998
+        }
+      },
+      "sessions": [
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-08-29",
+      "dateEnd": "2027-08-29"
+    },
+    {
+      "id": "f2-2027-r08",
+      "seriesId": "f2",
+      "eventName": "Italy",
+      "round": 8,
+      "circuit": {
+        "name": "Autodromo Nazionale Monza",
+        "city": "Monza",
+        "country": "Italy",
+        "countryCode": "IT",
+        "lat": 45.6156,
+        "lng": 9.2811,
+        "lengthKm": 5.793,
+        "lapRecord": {
+          "time": "1:20.901",
+          "driver": "Lando Norris",
+          "car": "McLaren MCL39",
+          "year": 2025
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-03",
+      "dateEnd": "2027-09-05"
+    },
+    {
+      "id": "f3-2027-r08",
+      "seriesId": "f3",
+      "eventName": "Italy",
+      "round": 8,
+      "circuit": {
+        "name": "Autodromo Nazionale Monza",
+        "city": "Monza",
+        "country": "Italy",
+        "countryCode": "IT",
+        "lat": 45.6156,
+        "lng": 9.2811,
+        "lengthKm": 5.793,
+        "lapRecord": {
+          "time": "1:20.901",
+          "driver": "Lando Norris",
+          "car": "McLaren MCL39",
+          "year": 2025
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-03",
+      "dateEnd": "2027-09-05"
+    },
+    {
+      "id": "indycar-2027-r18",
+      "seriesId": "indycar",
+      "eventName": "INDYCAR Grand Prix of Monterey",
+      "round": 18,
+      "circuit": {
+        "name": "WeatherTech Raceway Laguna Seca",
+        "city": "Monterey",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 36.5841,
+        "lng": -121.7534,
+        "lengthKm": 3.602,
+        "lapRecord": {
+          "time": "1:14.196",
+          "driver": "Sébastien Bourdais",
+          "car": "Cadillac V-Series.R (LMDh)",
+          "year": 2024
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-03",
+      "dateEnd": "2027-09-05"
+    },
+    {
+      "id": "wsbk-2027-r09",
+      "seriesId": "wsbk",
+      "eventName": "WorldSBK Magny-Cours",
+      "round": 9,
+      "circuit": {
+        "name": "Circuit de Nevers Magny-Cours",
+        "city": "Magny-Cours",
+        "country": "France",
+        "countryCode": "FR",
+        "lat": 46.8642,
+        "lng": 3.1636
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Warm Up",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Superpole Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-03",
+      "dateEnd": "2027-09-05"
+    },
+    {
       "id": "f1-2027-r14",
       "seriesId": "f1",
       "eventName": "Italian Grand Prix",
@@ -676,6 +6629,207 @@
       "dateStart": "2027-09-03",
       "dateEnd": "2027-09-05",
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Italy%20carbon.png"
+    },
+    {
+      "id": "nascar-2027-r30",
+      "seriesId": "nascar",
+      "eventName": "Cook Out Southern 500",
+      "round": 30,
+      "circuit": {
+        "name": "Darlington Raceway",
+        "city": "Darlington",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 34.2953,
+        "lng": -79.9056
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-05",
+      "dateEnd": "2027-09-05"
+    },
+    {
+      "id": "f2-2027-r09",
+      "seriesId": "f2",
+      "eventName": "Madrid",
+      "round": 9,
+      "circuit": {
+        "name": "Madring",
+        "city": "Madrid",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 40.4653,
+        "lng": -3.6153
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-10",
+      "dateEnd": "2027-09-12"
+    },
+    {
+      "id": "f3-2027-r09",
+      "seriesId": "f3",
+      "eventName": "Madrid",
+      "round": 9,
+      "circuit": {
+        "name": "Madring",
+        "city": "Madrid",
+        "country": "Spain",
+        "countryCode": "ES",
+        "lat": 40.4653,
+        "lng": -3.6153
+      },
+      "sessions": [
+        {
+          "type": "Practice",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Sprint Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Feature Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-10",
+      "dateEnd": "2027-09-12"
+    },
+    {
+      "id": "moto2-2027-r15",
+      "seriesId": "moto2",
+      "eventName": "Moto2 Grand Prix Of San Marino And The Rimini Riviera",
+      "round": 15,
+      "circuit": {
+        "name": "Misano World Circuit Marco Simoncelli",
+        "city": "Misano Adriatico",
+        "country": "Italy",
+        "countryCode": "SM",
+        "lat": 43.9628,
+        "lng": 12.6836
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-10",
+      "dateEnd": "2027-09-12"
+    },
+    {
+      "id": "moto3-2027-r15",
+      "seriesId": "moto3",
+      "eventName": "Moto3 Grand Prix Of San Marino And The Rimini Riviera",
+      "round": 15,
+      "circuit": {
+        "name": "Misano World Circuit Marco Simoncelli",
+        "city": "Misano Adriatico",
+        "country": "Italy",
+        "countryCode": "SM",
+        "lat": 43.9628,
+        "lng": 12.6836
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-10",
+      "dateEnd": "2027-09-12"
+    },
+    {
+      "id": "motogp-2027-r15",
+      "seriesId": "motogp",
+      "eventName": "GRAND PRIX OF SAN MARINO AND THE RIMINI RIVIERA",
+      "round": 15,
+      "circuit": {
+        "name": "Misano World Circuit Marco Simoncelli",
+        "city": "Misano Adriatico",
+        "country": "Italy",
+        "countryCode": "SM",
+        "lat": 43.9628,
+        "lng": 12.6836
+      },
+      "sessions": [
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-10",
+      "dateEnd": "2027-09-12"
+    },
+    {
+      "id": "wec-2027-r07",
+      "seriesId": "wec",
+      "eventName": "Lone Star Le Mans",
+      "round": 7,
+      "circuit": {
+        "name": "Circuit of the Americas",
+        "city": "Austin",
+        "country": "United States",
+        "countryCode": "US",
+        "lat": 30.1328,
+        "lng": -97.6411,
+        "lengthKm": 5.513,
+        "lapRecord": {
+          "time": "1:36.169",
+          "driver": "Charles Leclerc",
+          "car": "Ferrari SF90",
+          "year": 2019
+        }
+      },
+      "sessions": [
+        {
+          "type": "Practice 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Practice 3",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Qualifying",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        },
+        {
+          "type": "Race",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
+        }
+      ],
+      "dateStart": "2027-09-10",
+      "dateEnd": "2027-09-12"
     },
     {
       "id": "f1-2027-r15",
@@ -722,400 +6876,67 @@
       "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Spain%20carbon.png"
     },
     {
-      "id": "f1-2027-r16",
-      "seriesId": "f1",
-      "eventName": "Azerbaijan Grand Prix",
-      "round": 16,
+      "id": "nascar-2027-r31",
+      "seriesId": "nascar",
+      "eventName": "Cook Out 400",
+      "round": 31,
       "circuit": {
-        "name": "Baku City Circuit",
-        "city": "Baku",
-        "country": "Azerbaijan",
-        "countryCode": "AZ",
-        "lat": 40.3725,
-        "lng": 49.8533
-      },
-      "sessions": [
-        {
-          "type": "FP1",
-          "startTimeUTC": "2027-09-24T08:30:00Z",
-          "endTimeUTC": "2027-09-24T09:30:00Z"
-        },
-        {
-          "type": "FP2",
-          "startTimeUTC": "2027-09-24T12:00:00Z",
-          "endTimeUTC": "2027-09-24T13:00:00Z"
-        },
-        {
-          "type": "FP3",
-          "startTimeUTC": "2027-09-25T08:30:00Z",
-          "endTimeUTC": "2027-09-25T09:30:00Z"
-        },
-        {
-          "type": "Qualifying",
-          "startTimeUTC": "2027-09-25T12:00:00Z",
-          "endTimeUTC": "2027-09-25T13:00:00Z"
-        },
-        {
-          "type": "Race",
-          "startTimeUTC": "2027-09-26T11:00:00Z",
-          "endTimeUTC": "2027-09-26T13:00:00Z"
-        }
-      ],
-      "dateStart": "2027-09-24",
-      "dateEnd": "2027-09-26",
-      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Azerbaijan%20carbon.png"
-    },
-    {
-      "id": "f1-2027-r17",
-      "seriesId": "f1",
-      "eventName": "Turkish Grand Prix",
-      "round": 17,
-      "circuit": {
-        "name": "Istanbul Park",
-        "city": "Istanbul",
-        "country": "Turkey",
-        "countryCode": "TR",
-        "lat": 40.9517,
-        "lng": 29.405
-      },
-      "sessions": [
-        {
-          "type": "FP1",
-          "startTimeUTC": "2027-10-01T10:30:00Z",
-          "endTimeUTC": "2027-10-01T11:30:00Z"
-        },
-        {
-          "type": "FP2",
-          "startTimeUTC": "2027-10-01T14:00:00Z",
-          "endTimeUTC": "2027-10-01T15:00:00Z"
-        },
-        {
-          "type": "FP3",
-          "startTimeUTC": "2027-10-02T09:30:00Z",
-          "endTimeUTC": "2027-10-02T10:30:00Z"
-        },
-        {
-          "type": "Qualifying",
-          "startTimeUTC": "2027-10-02T13:00:00Z",
-          "endTimeUTC": "2027-10-02T14:00:00Z"
-        },
-        {
-          "type": "Race",
-          "startTimeUTC": "2027-10-03T12:00:00Z",
-          "endTimeUTC": "2027-10-03T14:00:00Z"
-        }
-      ],
-      "dateStart": "2027-10-01",
-      "dateEnd": "2027-10-03",
-      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Türkiye%20carbon.png"
-    },
-    {
-      "id": "f1-2027-r18",
-      "seriesId": "f1",
-      "eventName": "Singapore Grand Prix",
-      "round": 18,
-      "circuit": {
-        "name": "Marina Bay Street Circuit",
-        "city": "Marina Bay",
-        "country": "Singapore",
-        "countryCode": "SG",
-        "lat": 1.2914,
-        "lng": 103.864
-      },
-      "sessions": [
-        {
-          "type": "FP1",
-          "startTimeUTC": "2027-10-08T09:30:00Z",
-          "endTimeUTC": "2027-10-08T10:30:00Z"
-        },
-        {
-          "type": "FP2",
-          "startTimeUTC": "2027-10-08T13:00:00Z",
-          "endTimeUTC": "2027-10-08T14:00:00Z"
-        },
-        {
-          "type": "FP3",
-          "startTimeUTC": "2027-10-09T09:30:00Z",
-          "endTimeUTC": "2027-10-09T10:30:00Z"
-        },
-        {
-          "type": "Qualifying",
-          "startTimeUTC": "2027-10-09T13:00:00Z",
-          "endTimeUTC": "2027-10-09T14:00:00Z"
-        },
-        {
-          "type": "Race",
-          "startTimeUTC": "2027-10-10T12:00:00Z",
-          "endTimeUTC": "2027-10-10T14:00:00Z"
-        }
-      ],
-      "dateStart": "2027-10-08",
-      "dateEnd": "2027-10-10",
-      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Singapore%20carbon.png"
-    },
-    {
-      "id": "f1-2027-r19",
-      "seriesId": "f1",
-      "eventName": "United States Grand Prix",
-      "round": 19,
-      "circuit": {
-        "name": "Circuit of the Americas",
-        "city": "Austin",
-        "country": "USA",
+        "name": "Richmond Raceway",
+        "city": "Richmond",
+        "country": "United States",
         "countryCode": "US",
-        "lat": 30.1328,
-        "lng": -97.6411
+        "lat": 37.5928,
+        "lng": -77.4197
       },
       "sessions": [
         {
-          "type": "FP1",
-          "startTimeUTC": "2027-10-22T17:30:00Z",
-          "endTimeUTC": "2027-10-22T18:30:00Z"
-        },
-        {
-          "type": "FP2",
-          "startTimeUTC": "2027-10-22T21:00:00Z",
-          "endTimeUTC": "2027-10-22T22:00:00Z"
-        },
-        {
-          "type": "FP3",
-          "startTimeUTC": "2027-10-23T17:30:00Z",
-          "endTimeUTC": "2027-10-23T18:30:00Z"
-        },
-        {
-          "type": "Qualifying",
-          "startTimeUTC": "2027-10-23T21:00:00Z",
-          "endTimeUTC": "2027-10-23T22:00:00Z"
-        },
-        {
           "type": "Race",
-          "startTimeUTC": "2027-10-24T20:00:00Z",
-          "endTimeUTC": "2027-10-24T22:00:00Z"
+          "startTimeUTC": "1900-01-01T00:00:00Z"
         }
       ],
-      "dateStart": "2027-10-22",
-      "dateEnd": "2027-10-24",
-      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/United States%20carbon.png"
+      "dateStart": "2027-09-11",
+      "dateEnd": "2027-09-11"
     },
     {
-      "id": "f1-2027-r20",
-      "seriesId": "f1",
-      "eventName": "Mexican Grand Prix",
-      "round": 20,
+      "id": "nls-2027-r06",
+      "seriesId": "nls",
+      "eventName": "NLS 5+6",
+      "round": 7,
       "circuit": {
-        "name": "Autódromo Hermanos Rodríguez",
-        "city": "Mexico City",
-        "country": "Mexico",
-        "countryCode": "MX",
-        "lat": 19.4042,
-        "lng": -99.0907
+        "name": "Nürburgring Nordschleife",
+        "city": "Nürburg",
+        "country": "Germany",
+        "countryCode": "DE",
+        "lat": 50.3356,
+        "lng": 6.9475,
+        "lengthKm": 20.832,
+        "lapRecord": {
+          "time": "8:07.507",
+          "driver": "Marc Lieb / Arno Klasen",
+          "car": "Porsche 911 (997 II) GT3 R",
+          "year": 2010
+        }
       },
       "sessions": [
         {
-          "type": "FP1",
-          "startTimeUTC": "2027-10-29T17:30:00Z",
-          "endTimeUTC": "2027-10-29T18:30:00Z"
+          "type": "Qualifying 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
         },
         {
-          "type": "FP2",
-          "startTimeUTC": "2027-10-29T21:00:00Z",
-          "endTimeUTC": "2027-10-29T21:00:00Z"
+          "type": "Race 1",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
         },
         {
-          "type": "FP3",
-          "startTimeUTC": "2027-10-30T17:30:00Z",
-          "endTimeUTC": "2027-10-30T18:30:00Z"
+          "type": "Qualifying 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
         },
         {
-          "type": "Qualifying",
-          "startTimeUTC": "2027-10-30T21:00:00Z",
-          "endTimeUTC": "2027-10-30T22:00:00Z"
-        },
-        {
-          "type": "Race",
-          "startTimeUTC": "2027-10-31T20:00:00Z",
-          "endTimeUTC": "2027-10-31T22:00:00Z"
+          "type": "Race 2",
+          "startTimeUTC": "1900-01-01T00:00:00Z"
         }
       ],
-      "dateStart": "2027-10-29",
-      "dateEnd": "2027-10-31",
-      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Mexico%20carbon.png"
-    },
-    {
-      "id": "f1-2027-r21",
-      "seriesId": "f1",
-      "eventName": "São Paulo Grand Prix",
-      "round": 21,
-      "circuit": {
-        "name": "Autódromo José Carlos Pace",
-        "city": "São Paulo",
-        "country": "Brazil",
-        "countryCode": "BR",
-        "lat": -23.7036,
-        "lng": -46.6997
-      },
-      "sessions": [
-        {
-          "type": "FP1",
-          "startTimeUTC": "2027-11-05T14:30:00Z",
-          "endTimeUTC": "2027-11-05T15:30:00Z"
-        },
-        {
-          "type": "Sprint Qualifying",
-          "startTimeUTC": "2027-11-05T18:30:00Z",
-          "endTimeUTC": "2027-11-05T19:14:00Z"
-        },
-        {
-          "type": "Sprint",
-          "startTimeUTC": "2027-11-06T14:00:00Z",
-          "endTimeUTC": "2027-11-06T15:00:00Z"
-        },
-        {
-          "type": "Qualifying",
-          "startTimeUTC": "2027-11-06T18:00:00Z",
-          "endTimeUTC": "2027-11-06T19:00:00Z"
-        },
-        {
-          "type": "Race",
-          "startTimeUTC": "2027-11-07T17:00:00Z",
-          "endTimeUTC": "2027-11-07T19:00:00Z"
-        }
-      ],
-      "dateStart": "2027-11-05",
-      "dateEnd": "2027-11-07",
-      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Brazil%20carbon.png"
-    },
-    {
-      "id": "f1-2027-r22",
-      "seriesId": "f1",
-      "eventName": "Las Vegas Grand Prix",
-      "round": 22,
-      "circuit": {
-        "name": "Las Vegas Strip Street Circuit",
-        "city": "Las Vegas",
-        "country": "USA",
-        "countryCode": "US",
-        "lat": 36.1147,
-        "lng": -115.173
-      },
-      "sessions": [
-        {
-          "type": "FP1",
-          "startTimeUTC": "2027-11-19T00:30:00Z",
-          "endTimeUTC": "2027-11-19T01:30:00Z"
-        },
-        {
-          "type": "FP2",
-          "startTimeUTC": "2027-11-19T04:00:00Z",
-          "endTimeUTC": "2027-11-19T05:00:00Z"
-        },
-        {
-          "type": "FP3",
-          "startTimeUTC": "2027-11-20T00:30:00Z",
-          "endTimeUTC": "2027-11-20T01:30:00Z"
-        },
-        {
-          "type": "Qualifying",
-          "startTimeUTC": "2027-11-20T04:00:00Z",
-          "endTimeUTC": "2027-11-20T05:00:00Z"
-        },
-        {
-          "type": "Race",
-          "startTimeUTC": "2027-11-21T04:00:00Z",
-          "endTimeUTC": "2027-11-21T06:00:00Z"
-        }
-      ],
-      "dateStart": "2027-11-18",
-      "dateEnd": "2027-11-20",
-      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Las Vegas%20carbon.png"
-    },
-    {
-      "id": "f1-2027-r23",
-      "seriesId": "f1",
-      "eventName": "Qatar Grand Prix",
-      "round": 23,
-      "circuit": {
-        "name": "Lusail International Circuit",
-        "city": "Lusail",
-        "country": "Qatar",
-        "countryCode": "QA",
-        "lat": 25.49,
-        "lng": 51.4542
-      },
-      "sessions": [
-        {
-          "type": "FP1",
-          "startTimeUTC": "2027-12-03T13:30:00Z",
-          "endTimeUTC": "2027-12-03T14:30:00Z"
-        },
-        {
-          "type": "Sprint Qualifying",
-          "startTimeUTC": "2027-12-03T17:30:00Z",
-          "endTimeUTC": "2027-12-03T18:14:00Z"
-        },
-        {
-          "type": "Sprint",
-          "startTimeUTC": "2027-12-04T14:00:00Z",
-          "endTimeUTC": "2027-12-04T15:00:00Z"
-        },
-        {
-          "type": "Qualifying",
-          "startTimeUTC": "2027-12-04T18:00:00Z",
-          "endTimeUTC": "2027-12-04T19:00:00Z"
-        },
-        {
-          "type": "Race",
-          "startTimeUTC": "2027-12-05T16:00:00Z",
-          "endTimeUTC": "2027-12-05T18:00:00Z"
-        }
-      ],
-      "dateStart": "2027-12-03",
-      "dateEnd": "2027-12-05",
-      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Qatar%20carbon.png"
-    },
-    {
-      "id": "f1-2027-r24",
-      "seriesId": "f1",
-      "eventName": "Abu Dhabi Grand Prix",
-      "round": 24,
-      "circuit": {
-        "name": "Yas Marina Circuit",
-        "city": "Abu Dhabi",
-        "country": "UAE",
-        "countryCode": "AE",
-        "lat": 24.4672,
-        "lng": 54.6031
-      },
-      "sessions": [
-        {
-          "type": "FP1",
-          "startTimeUTC": "2027-12-10T09:30:00Z",
-          "endTimeUTC": "2027-12-10T10:30:00Z"
-        },
-        {
-          "type": "Sprint Qualifying",
-          "startTimeUTC": "2027-12-10T13:30:00Z",
-          "endTimeUTC": "2027-12-10T14:14:00Z"
-        },
-        {
-          "type": "Sprint",
-          "startTimeUTC": "2027-12-11T10:00:00Z",
-          "endTimeUTC": "2027-12-11T11:00:00Z"
-        },
-        {
-          "type": "Qualifying",
-          "startTimeUTC": "2027-12-11T14:00:00Z",
-          "endTimeUTC": "2027-12-11T15:00:00Z"
-        },
-        {
-          "type": "Race",
-          "startTimeUTC": "2027-12-12T13:00:00Z",
-          "endTimeUTC": "2027-12-12T15:00:00Z"
-        }
-      ],
-      "dateStart": "2027-12-10",
-      "dateEnd": "2027-12-12",
-      "circuitImage": "https://media.formula1.com/content/dam/fom-website/2018-redesign-assets/Track%20icons%204x3/Abu Dhabi%20carbon.png"
+      "dateStart": "2027-09-11",
+      "dateEnd": "2027-09-12"
     }
   ]
 }

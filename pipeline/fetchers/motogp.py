@@ -3,6 +3,8 @@
 from pipeline.config import MOTOGP_BASE, BRONZE_DIR, SEASON_YEAR
 from pipeline.utils import fetch_json, write_json
 
+from .motogp_schedule import with_full_calendar
+
 # MotoGP category UUID — consistent across events/seasons
 MOTOGP_CATEGORY_UUID = "e8c110ad-64aa-4e8e-8a86-f2f152f6a942"
 
@@ -28,9 +30,8 @@ def _fetch_sessions(event_id: str) -> list:
         return []
 
 
-def fetch() -> list:
+def fetch(year: int = SEASON_YEAR) -> list:
     """Fetch MotoGP calendar and session schedules, write to bronze layer."""
-    year = SEASON_YEAR
     print(f"[MotoGP] Fetching {year} season...")
 
     season_uuid = _get_season_uuid(year)
@@ -48,5 +49,6 @@ def fetch() -> list:
     for event in race_events:
         event["_sessions"] = _fetch_sessions(event["id"])
 
-    write_json(BRONZE_DIR / f"motogp-{year}.json", all_events)
-    return all_events
+    race_events = with_full_calendar(race_events, year, "MGP")
+    write_json(BRONZE_DIR / f"motogp-{year}.json", race_events)
+    return race_events

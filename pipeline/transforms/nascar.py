@@ -2,18 +2,16 @@
 
 from pipeline.config import SEASON_YEAR
 
-from .common import build_circuit, build_event, build_single_session, derive_event_dates
+from .common import PLACEHOLDER_TIME, build_circuit, build_event, build_single_session, derive_event_dates
 from pipeline.utils import to_date, to_iso
 
 
-def transform(bronze_data: dict | list) -> list[dict]:
+def transform(bronze_data: dict | list, year: int = SEASON_YEAR) -> list[dict]:
     """Transform NASCAR CDN data into silver-layer format.
 
     CDN returns {"series_1": [...], "series_2": [...], "series_3": [...]}.
     We use series_1 (Cup Series).
     """
-    year = SEASON_YEAR
-
     # Handle both dict (actual) and list (legacy) formats
     if isinstance(bronze_data, dict):
         races = bronze_data.get("series_1", [])
@@ -57,7 +55,9 @@ def transform(bronze_data: dict | list) -> list[dict]:
                 "type": "Qualifying",
                 "startTimeUTC": qualifying_time,
             })
-        sessions.extend(build_single_session(race_date))
+        # Before the timetable is published the CDN gives midnight: a date, not a time.
+        is_tbc = not race_time and (race_date or "").endswith("T00:00:00")
+        sessions.extend(build_single_session(PLACEHOLDER_TIME if is_tbc else race_date))
 
         date_start, date_end = derive_event_dates(sessions, race_date or "", race_date or "")
         prev_date_start = date_start
@@ -67,7 +67,7 @@ def transform(bronze_data: dict | list) -> list[dict]:
                 series_id="nascar",
                 year=year,
                 round_number=idx,
-                event_name=race.get("race_name", f"Race {idx}"),
+                event_name=race.get("race_name", f"Race {idx}").strip(),
                 circuit=build_circuit(
                     name=race.get("track_name", ""),
                     country="United States",

@@ -21,7 +21,7 @@ Seed files (`data/seed/<seriesId>.json`) are the source of truth for series with
   "id": "dtm-2026-r01",      // unique across ALL seed files
   "seriesId": "dtm",
   "eventName": "...",
-  "round": 1,                // sequential, no gaps
+  "round": 1,                // sequential per season, no gaps; a file may hold two seasons
   "circuit": { "name", "city", "country",
     "countryCode": "de" },   // alpha-2 ONLY — alpha-3 = empty flag
   "sessions": [{ "type": "race", "startTimeUTC": "2026-05-10T13:00:00Z", "endTimeUTC": "…" }],
@@ -35,7 +35,7 @@ No `status` field — real seed files don't carry one; status is derived downstr
 ## Time rules
 
 - **ISO 8601 UTC** (`...Z`) only; browser localizes — never store local times.
-- Unconfirmed → `T00:00:00Z` placeholder (`isPlaceholderTime()`); never invent times.
+- Unconfirmed → `1900-01-01T00:00:00Z` for every session of the event (`isPlaceholderTime()`, shown as "Times TBC"), with the official `dateStart`/`dateEnd`; never invent times. Midnight on the real date is treated as a real time.
 - Moto2/Moto3 race ≈ MotoGP−2h / −4h.
 
 ## After every edit

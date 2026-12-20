@@ -69,8 +69,12 @@ test.describe('Dashboard correctness', () => {
     startOfToday.setHours(0, 0, 0, 0);
 
     for (const card of cards) {
-      // Every upcoming card must have at least one non-placeholder session,
-      // and its last real session must not be in the past.
+      // A card either says its times are TBC, or has real sessions of which
+      // the last one must not be in the past.
+      if (card.cardText.includes('Times TBC')) {
+        expect(card.sessionUtcs, `event ${card.eventId} is TBC but lists session times`).toEqual([]);
+        continue;
+      }
       const validUtcs = card.sessionUtcs.filter(u => u && !u.startsWith('1900-'));
       expect(validUtcs.length, `event ${card.eventId} has no valid sessions`).toBeGreaterThan(0);
       const lastSession = new Date(Math.max(...validUtcs.map(u => new Date(u).getTime())));
@@ -79,6 +83,13 @@ test.describe('Dashboard correctness', () => {
         `event ${card.eventId} (${card.seriesId}) has a last session in the past: ${lastSession.toISOString()}`,
       ).toBeGreaterThanOrEqual(startOfToday.getTime());
     }
+  });
+
+  test('an event without a published timetable is listed as Times TBC', async ({ page }) => {
+    await page.goto('./');
+    const card = page.locator('[data-event-id="wec-sample-tbc"]');
+    await expect(card).toHaveCount(1);
+    await expect(card.locator('[data-times-tbc]')).toHaveText('Times TBC');
   });
 
   test('event cards are in chronological order', async ({ page }) => {

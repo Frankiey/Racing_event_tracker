@@ -12,12 +12,15 @@ from __future__ import annotations
 
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from pipeline.config import SEED_DIR, SILVER_DIR
+from pipeline.transforms.common import season_of
 
 PLACEHOLDER_PREFIX = "1900-"
+# Timetables come out a few weeks ahead; a TBC time is only a problem once it's this close.
+PLACEHOLDER_WARN_DAYS = 21
 
 
 def _today() -> str:
@@ -32,8 +35,10 @@ def check_events(events: list[dict], source: str, today: str | None = None) -> l
     def add(event_id, kind, detail):
         issues.append({"file": source, "eventId": event_id, "type": kind, "detail": detail})
 
-    # (round, dateStart) pairs, in file order, for the round-sequencing checks below
-    round_dates: list[tuple[int, str]] = []
+    warn_until = (date.fromisoformat(today) + timedelta(days=PLACEHOLDER_WARN_DAYS)).isoformat()
+
+    # (round, dateStart) pairs per season, in file order, for the round-sequencing checks below
+    seasons: dict[str, list[tuple[int, str]]] = {}
 
     for event in events:
         eid = event.get("id", "?")
@@ -49,8 +54,8 @@ def check_events(events: list[dict], source: str, today: str | None = None) -> l
                 add(eid, "envelope_mismatch", f"dateEnd '{de}' != latest session date '{max(real_dates)}'")
 
         # Silver/seed files hold the whole season, so past rounds legitimately
-        # have a past dateEnd — only flag placeholders on rounds still ahead of us.
-        if de and de >= today:
+        # have a past dateEnd — only flag placeholders on rounds coming up soon.
+        if de and de >= today and ds <= warn_until:
             for s in sessions:
                 if s.get("startTimeUTC", "").startswith(PLACEHOLDER_PREFIX):
                     add(eid, "placeholder_time", f"session '{s.get('type')}' still placeholder on an upcoming event (dateEnd {de})")
@@ -63,10 +68,10 @@ def check_events(events: list[dict], source: str, today: str | None = None) -> l
             add(eid, "sessions_out_of_order", "sessions are not sorted by startTimeUTC")
 
         rnd = event.get("round")
-        if isinstance(rnd, int) and ds:
-            round_dates.append((rnd, ds))
+        if isinstance(rnd, int) and rnd and ds:  # round 0 is pre-season testing
+            seasons.setdefault(season_of(event), []).append((rnd, ds))
 
-    if round_dates:
+    for round_dates in seasons.values():
         rounds = [r for r, _ in round_dates]
         expected = list(range(1, len(rounds) + 1))
         if sorted(rounds) != expected:

@@ -66,6 +66,17 @@ class GoldTransformTests(unittest.TestCase):
         self.assertEqual(upcoming["eventCount"], 1)
         self.assertEqual([event["id"] for event in upcoming["events"]], ["future"])
 
+    def test_build_upcoming_keeps_future_events_with_unconfirmed_times(self):
+        events = []
+        for event_id, day in (("tbc-future", "2026-06-01"), ("tbc-today", "2026-05-01"), ("tbc-past", "2026-04-01")):
+            event = make_event(event_id, "1900-01-01T00:00:00Z")
+            events.append({**event, "dateStart": day, "dateEnd": day})
+
+        with patch("pipeline.transforms.gold.datetime", FrozenDateTime):
+            upcoming = build_upcoming(events)
+
+        self.assertEqual([event["id"] for event in upcoming["events"]], ["tbc-today", "tbc-future"])
+
     def test_build_upcoming_respects_limit(self):
         events = [
             make_event("future-a", "2026-06-01T10:00:00Z"),
@@ -196,6 +207,62 @@ class SeriesTransformTests(unittest.TestCase):
         )
         self.assertEqual(moto2_events[0]["dateStart"], "2026-05-08")
         self.assertEqual(moto2_events[0]["dateEnd"], "2026-05-10")
+
+    def test_nascar_midnight_without_schedule_is_tbc(self):
+        race = {"race_name": "DAYTONA 500", "track_name": "Daytona", "date_scheduled": "2027-02-21T00:00:00", "schedule": []}
+
+        event = nascar_transform.transform({"series_1": [race]}, 2027)[0]
+
+        self.assertEqual(event["id"], "nascar-2027-r01")
+        self.assertEqual(event["sessions"], [{"type": "Race", "startTimeUTC": "1900-01-01T00:00:00Z"}])
+        self.assertEqual((event["dateStart"], event["dateEnd"]), ("2027-02-21", "2027-02-21"))
+
+    def test_motogp_announced_calendar_fills_in_for_results_api(self):
+        from pipeline.fetchers import motogp_schedule
+
+        def gp(name, start, end, broadcasts=()):
+            return {"kind": "GP", "name": name, "date_start": start, "date_end": end, "country": "AU",
+                    "circuit": {"name": "Adelaide"}, "broadcasts": list(broadcasts)}
+
+        def session(code, category, start):
+            return {"type": "SESSION", "shortname": code, "category": {"acronym": category}, "date_start": start}
+
+        calendar = [
+            gp("LATER", "2027-11-12T07:30:00+10:30", "2027-11-14T17:30:00+10:30"),
+            gp("FIRST ", "2027-03-05T08:00:00+10:30", "2027-03-07T18:00:00+10:30", [
+                session("SPQ", "MGP", "2027-03-05T16:00:00+1030"),
+                session("RAC", "MT3", "2027-03-07T12:00:00+1030"),
+                session("RAC", "MGP", "2027-03-07T15:00:00+1030"),
+            ]),
+            {"kind": "TEST", "name": "SEPANG TEST", "date_start": "2027-01-31"},
+        ]
+        with patch.object(motogp_schedule, "_fetch_events", return_value=calendar):
+            bronze = motogp_schedule.with_full_calendar([], 2027, "MGP")
+            complete = [{"name": "a"}, {"name": "b"}]
+            self.assertIs(motogp_schedule.with_full_calendar(complete, 2027, "MGP"), complete)
+
+        first, later = motogp_transform.transform(bronze, 2027)
+        self.assertEqual((first["id"], first["eventName"]), ("motogp-2027-r01", "FIRST"))
+        # The source's own offset (+10:30) wins over the country default (Melbourne, +11).
+        self.assertEqual(first["sessions"], [
+            {"type": "Sprint Qualifying", "startTimeUTC": "2027-03-05T05:30:00Z"},
+            {"type": "Race", "startTimeUTC": "2027-03-07T04:30:00Z"},
+        ])
+        self.assertEqual(later["sessions"], [{"type": "Race", "startTimeUTC": "1900-01-01T00:00:00Z"}])
+        self.assertEqual((later["dateStart"], later["dateEnd"]), ("2027-11-12", "2027-11-14"))
+
+    def test_two_seasons_refuses_empty_current_season(self):
+        from pipeline.run import SEASON_YEAR, _two_seasons
+
+        def transform(data, year):
+            return [f"{year}-{item}" for item in data]
+
+        fetch, combine = _two_seasons(lambda year: ["a"], transform)
+        self.assertEqual(combine(fetch()), [f"{SEASON_YEAR}-a", f"{SEASON_YEAR + 1}-a"])
+
+        fetch, combine = _two_seasons(lambda year: [] if year == SEASON_YEAR else ["a"], transform)
+        with self.assertRaises(ValueError):
+            combine(fetch())
 
     def test_nascar_transform_prefers_schedule_utc_times(self):
         bronze_data = {

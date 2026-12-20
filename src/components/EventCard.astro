@@ -218,6 +218,9 @@ const activeDayKey = sessionGroups.find(g => !isDayDone(g))?.dayKey ?? null;
         ))}
       </div>
     )}
+    {validSessions.length === 0 && !past && (
+      <p class="pt-2 border-t border-zinc-800/60 text-xs text-zinc-500" data-times-tbc>Times TBC</p>
+    )}
   </div>
 </article>
 

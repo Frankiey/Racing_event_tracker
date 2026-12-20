@@ -34,5 +34,38 @@
     ],
     "dateStart": "2026-05-25",
     "dateEnd": "2026-06-06"
+  },
+  {
+    "id": "iomtt-2027",
+    "seriesId": "iomtt",
+    "eventName": "Isle of Man TT 2027",
+    "round": 1,
+    "circuit": {
+      "name": "Snaefell Mountain Course",
+      "city": "Douglas",
+      "country": "Isle of Man",
+      "countryCode": "IM",
+      "lat": 54.1857,
+      "lng": -4.5305,
+      "lengthKm": 60.72,
+      "lapRecord": { "time": "16:36.114", "driver": "Peter Hickman", "car": "BMW M1000RR (Superstock)", "year": 2023 }
+    },
+    "sessions": [
+      { "type": "Qualifying 1",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 2",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 3",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Qualifying 4",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superbike TT",         "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Supersport TT Race 1", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Superstock TT",        "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Sidecar TT Race 1",    "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Supersport TT Race 2", "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Sportbike TT Race 1",  "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Senior TT",            "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Sidecar TT Race 2",    "startTimeUTC": "1900-01-01T00:00:00Z" },
+      { "type": "Sportbike TT Race 2",  "startTimeUTC": "1900-01-01T00:00:00Z" }
+    ],
+    "dateStart": "2027-05-31",
+    "dateEnd": "2027-06-12"
   }
 ]

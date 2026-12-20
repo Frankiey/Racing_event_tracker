@@ -4,6 +4,7 @@ from pipeline.config import SEASON_YEAR
 from pipeline.session_taxonomy import get_session_type_map
 
 from .common import (
+    PLACEHOLDER_TIME,
     build_circuit,
     build_event,
     build_mapped_sessions,
@@ -33,9 +34,8 @@ _CALENDAR_OVERRIDES_2026 = {
     },
 }
 
-def transform(bronze_events: list) -> list[dict]:
+def transform(bronze_events: list, year: int = SEASON_YEAR) -> list[dict]:
     """Transform Pulselive API events into silver-layer format."""
-    year = SEASON_YEAR
     events = []
 
     # Filter out test events
@@ -48,9 +48,7 @@ def transform(bronze_events: list) -> list[dict]:
         if raw_sessions:
             sessions = _build_sessions(raw_sessions, country_code)
         else:
-            # Fallback: single Race session from event dates
-            race_time = event.get("date_end") or event.get("date_start")
-            sessions = build_single_session(race_time)
+            sessions = build_single_session(PLACEHOLDER_TIME)  # timetable not published yet
 
         sessions = realign_sessions_to_event_start(sessions, event.get("date_start", ""), country_code, event.get("status"))
 
